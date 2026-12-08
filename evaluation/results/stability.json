@@ -1,0 +1,333 @@
+{
+  "FP6-T1": {
+    "n_samples": 4,
+    "dates": [
+      "10-17-2026-06-46-58",
+      "10-17-2026-06-46-14",
+      "10-16-2026-18-16-52",
+      "10-16-2026-18-15-11"
+    ],
+    "dec_text_similarity": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dec_structure_identical": true,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      null
+    ],
+    "E2E_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "FP6-T2": {
+    "n_samples": 4,
+    "dates": [
+      "10-17-2026-06-46-58",
+      "10-17-2026-06-46-14",
+      "10-16-2026-18-16-52",
+      "10-16-2026-18-15-11"
+    ],
+    "dec_text_similarity": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dec_structure_identical": true,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      null
+    ],
+    "E2E_range": [
+      0.667,
+      0.667
+    ]
+  },
+  "FP6-T3": {
+    "n_samples": 4,
+    "dates": [
+      "10-17-2026-06-46-58",
+      "10-17-2026-06-46-14",
+      "10-16-2026-18-16-52",
+      "10-16-2026-18-15-11"
+    ],
+    "dec_text_similarity": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dec_structure_identical": true,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 0,
+        "TC": 0,
+        "GCR": 0.0,
+        "RU": 1.0,
+        "Exe": 0.75,
+        "E2E": 0.583
+      },
+      {
+        "SR": 0,
+        "TC": 0,
+        "GCR": 0.0,
+        "RU": 1.0,
+        "Exe": 0.75,
+        "E2E": 0.583
+      },
+      {
+        "SR": 0,
+        "TC": 0,
+        "GCR": 0.0,
+        "RU": 1.0,
+        "Exe": 0.75,
+        "E2E": 0.583
+      },
+      null
+    ],
+    "E2E_range": [
+      0.583,
+      0.583
+    ]
+  },
+  "FP15-T1": {
+    "n_samples": 2,
+    "dates": [
+      "10-17-2026-06-45-33",
+      "10-16-2026-18-29-12"
+    ],
+    "dec_text_similarity": [
+      1.0
+    ],
+    "dec_structure_identical": true,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    ],
+    "E2E_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "FP15-T2": {
+    "n_samples": 2,
+    "dates": [
+      "10-17-2026-06-45-33",
+      "10-16-2026-18-29-12"
+    ],
+    "dec_text_similarity": [
+      1.0
+    ],
+    "dec_structure_identical": true,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      }
+    ],
+    "E2E_range": [
+      0.667,
+      0.667
+    ]
+  },
+  "FP15-T3": {
+    "n_samples": 2,
+    "dates": [
+      "10-17-2026-06-45-33",
+      "10-16-2026-18-29-12"
+    ],
+    "dec_text_similarity": [
+      1.0
+    ],
+    "dec_structure_identical": true,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    ],
+    "E2E_range": [
+      1.0,
+      1.0
+    ]
+  },
+  "FP15-T4": {
+    "n_samples": 2,
+    "dates": [
+      "10-17-2026-06-45-33",
+      "10-16-2026-18-29-12"
+    ],
+    "dec_text_similarity": [
+      1.0
+    ],
+    "dec_structure_identical": true,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 0,
+        "TC": 0,
+        "GCR": 0.5,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.5
+      },
+      null
+    ],
+    "E2E_range": [
+      0.5,
+      0.5
+    ]
+  },
+  "FP15-T5": {
+    "n_samples": 2,
+    "dates": [
+      "10-17-2026-06-45-33",
+      "10-16-2026-18-29-12"
+    ],
+    "dec_text_similarity": [
+      0.962
+    ],
+    "dec_structure_identical": false,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      null
+    ],
+    "E2E_range": [
+      0.667,
+      0.667
+    ]
+  },
+  "FP15-T6": {
+    "n_samples": 2,
+    "dates": [
+      "10-17-2026-06-45-33",
+      "10-16-2026-18-29-12"
+    ],
+    "dec_text_similarity": [
+      1.0
+    ],
+    "dec_structure_identical": true,
+    "alloc_structure_identical": true,
+    "L0_per_sample": [
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    ],
+    "E2E_range": [
+      1.0,
+      1.0
+    ]
+  }
+}

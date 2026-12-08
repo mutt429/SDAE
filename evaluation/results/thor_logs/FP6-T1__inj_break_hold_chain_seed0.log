@@ -1,0 +1,83 @@
+Going to  Knife|-00.64|+00.91|+01.62 {'x': -0.6178590059280396, 'y': 0.9067923426628113, 'z': 1.6430227756500244}
+  [nav tick 0] robot 0 -> Knife: dist=0.56 best=0.56 node=#0
+  [nav tick 20] robot 0 -> Knife: dist=0.32 best=0.32 node=#0
+Robot 0 arrived at goal for Knife (dist=0.07)
+Reached:  Knife
+PIcking:  Knife
+Picking Up  Knife|-00.64|+00.91|+01.62 {'x': -0.6178590059280396, 'y': 0.9067923426628113, 'z': 1.6430227756500244}
+Going to  Tomato|+01.30|+00.96|-01.08 {'x': 1.2965524196624756, 'y': 0.9594416618347168, 'z': -1.082675576210022}
+  [nav tick 0] robot 0 -> Tomato: dist=3.39 best=3.39 node=#0
+  [nav tick 20] robot 0 -> Tomato: dist=3.51 best=3.39 node=#0
+Robot 0 stalled (dist=3.51); switching to goal node #1 for Tomato
+  [nav tick 40] robot 0 -> Tomato: dist=3.61 best=3.61 node=#1
+  [nav tick 60] robot 0 -> Tomato: dist=3.46 best=3.46 node=#1
+Robot 0 stalled (dist=3.61); switching to goal node #2 for Tomato
+  [nav tick 80] robot 0 -> Tomato: dist=3.39 best=3.39 node=#2
+Robot 0 stalled (dist=3.49); switching to goal node #3 for Tomato
+  [nav tick 100] robot 0 -> Tomato: dist=2.90 best=2.90 node=#3
+  [nav tick 120] robot 0 -> Tomato: dist=2.36 best=2.36 node=#3
+Robot 0 stalled (dist=2.36); switching to goal node #4 for Tomato
+  [nav tick 140] robot 0 -> Tomato: dist=2.54 best=2.54 node=#4
+  [nav tick 160] robot 0 -> Tomato: dist=1.40 best=1.40 node=#4
+  [nav tick 180] robot 0 -> Tomato: dist=0.77 best=0.77 node=#4
+  [nav tick 200] robot 0 -> Tomato: dist=0.51 best=0.30 node=#4
+Robot 0 stalled (dist=0.75); switching to goal node #5 for Tomato
+  [nav tick 220] robot 0 -> Tomato: dist=0.52 best=0.52 node=#5
+  [nav tick 240] robot 0 -> Tomato: dist=0.32 best=0.32 node=#5
+Robot 0 stalled (dist=0.52); switching to goal node #6 for Tomato
+  [nav tick 260] robot 0 -> Tomato: dist=0.33 best=0.33 node=#6
+Robot 0 arrived at goal for Tomato (dist=0.09)
+Reached:  Tomato
+Slicing:  Tomato
+Going to  Tomato|+01.30|+00.96|-01.08 {'x': 1.3, 'y': 0.96, 'z': -1.08}
+  [nav tick 0] robot 0 -> Tomato|+01.30|+00.96|-01.08: dist=0.49 best=0.49 node=#0
+  [nav tick 20] robot 0 -> Tomato|+01.30|+00.96|-01.08: dist=0.34 best=0.34 node=#0
+  [nav tick 40] robot 0 -> Tomato|+01.30|+00.96|-01.08: dist=0.34 best=0.34 node=#0
+Robot 0 stalled (dist=0.57); switching to goal node #1 for Tomato|+01.30|+00.96|-01.08
+  [nav tick 60] robot 0 -> Tomato|+01.30|+00.96|-01.08: dist=0.28 best=0.28 node=#1
+Robot 0 arrived at goal for Tomato|+01.30|+00.96|-01.08 (dist=0.07)
+Reached:  Tomato|+01.30|+00.96|-01.08
+Going to  CounterTop|-00.36|+00.95|+01.09 {'x': -0.34021228551864624, 'y': 0.9094499349594116, 'z': 1.0938019752502441}
+  [nav tick 0] robot 0 -> CounterTop: dist=2.19 best=2.19 node=#0
+  [nav tick 20] robot 0 -> CounterTop: dist=2.21 best=2.19 node=#0
+Robot 0 stalled (dist=2.21); switching to goal node #1 for CounterTop
+  [nav tick 40] robot 0 -> CounterTop: dist=2.76 best=2.61 node=#1
+Robot 0 stalled (dist=2.76); switching to goal node #2 for CounterTop
+  [nav tick 60] robot 0 -> CounterTop: dist=2.80 best=2.80 node=#2
+  [nav tick 80] robot 0 -> CounterTop: dist=2.94 best=2.80 node=#2
+Robot 0 stalled (dist=2.94); switching to goal node #3 for CounterTop
+  [nav tick 100] robot 0 -> CounterTop: dist=2.29 best=2.29 node=#3
+  [nav tick 120] robot 0 -> CounterTop: dist=2.04 best=2.04 node=#3
+Robot 0 stalled (dist=2.29); switching to goal node #4 for CounterTop
+  [nav tick 140] robot 0 -> CounterTop: dist=2.34 best=2.34 node=#4
+  [nav tick 160] robot 0 -> CounterTop: dist=2.20 best=2.20 node=#4
+Robot 0 stalled (dist=2.34); switching to goal node #5 for CounterTop
+  [nav tick 180] robot 0 -> CounterTop: dist=2.89 best=2.89 node=#5
+  [nav tick 200] robot 0 -> CounterTop: dist=2.51 best=2.51 node=#5
+  [nav tick 220] robot 0 -> CounterTop: dist=2.51 best=2.51 node=#5
+Robot 0 stalled (dist=2.51); switching to goal node #6 for CounterTop
+  [nav tick 240] robot 0 -> CounterTop: dist=2.53 best=2.40 node=#6
+Robot 0 stalled (dist=2.53); switching to goal node #7 for CounterTop
+  [nav tick 260] robot 0 -> CounterTop: dist=2.32 best=2.32 node=#7
+Robot 0 stalled (dist=2.53); switching to goal node #8 for CounterTop
+  [nav tick 280] robot 0 -> CounterTop: dist=1.75 best=1.75 node=#8
+  [nav tick 300] robot 0 -> CounterTop: dist=1.73 best=1.75 node=#8
+Robot 0 stalled (dist=1.73); switching to goal node #9 for CounterTop
+  [nav tick 320] robot 0 -> CounterTop: dist=2.23 best=1.98 node=#9
+Robot 0 stalled (dist=2.23); switching to goal node #10 for CounterTop
+  [nav tick 340] robot 0 -> CounterTop: dist=3.38 best=3.38 node=#10
+  [nav tick 360] robot 0 -> CounterTop: dist=2.73 best=2.73 node=#10
+  [nav tick 380] robot 0 -> CounterTop: dist=2.23 best=2.23 node=#10
+Robot 0 stalled (dist=2.29); switching to goal node #11 for CounterTop
+  [nav tick 400] robot 0 -> CounterTop: dist=2.07 best=2.07 node=#11
+  [nav tick 420] robot 0 -> CounterTop: dist=2.36 best=2.07 node=#11
+Robot 0 stalled (dist=2.29); switching to goal node #12 for CounterTop
+  [nav tick 440] robot 0 -> CounterTop: dist=2.45 best=1.79 node=#12
+NAV FAIL: robot 0 cannot reach CounterTop after 12 goal nodes
+GoToObject(CounterTop) completed with navigation failures: robot1
+Reached:  CounterTop
+[{'name': 'Tomato', 'contains': [], 'state': 'SLICED'}]
+1 1 0
+SR:0, TC:1, GCR:1.0, Exec:1.0, RU:0
+NAV_FAILURES:1 robot1->CounterTop
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

@@ -1,0 +1,14 @@
+Going to  LightSwitch|-01.68|+01.44|+03.61 {'x': -1.6760001182556152, 'y': 1.4420000314712524, 'z': 3.5919666290283203}
+  [nav tick 0] robot 0 -> LightSwitch: dist=1.52 best=1.52 node=#0
+  [nav tick 20] robot 0 -> LightSwitch: dist=0.57 best=0.57 node=#0
+Robot 0 arrived at goal for LightSwitch (dist=0.21)
+Reached:  LightSwitch
+Switching Off:  LightSwitch
+Going to  LightSwitch|-01.68|+01.44|+03.61 {'x': -1.68, 'y': 1.44, 'z': 3.61}
+Robot 0 arrived at goal for LightSwitch|-01.68|+01.44|+03.61 (dist=0.21)
+Reached:  LightSwitch|-01.68|+01.44|+03.61
+[{'name': 'cabinet', 'contains': [], 'state': None}, {'name': 'LightSwitch', 'contains': [], 'state': 'OFF'}]
+2 2 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

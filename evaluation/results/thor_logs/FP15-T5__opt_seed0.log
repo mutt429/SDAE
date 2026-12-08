@@ -1,0 +1,284 @@
+Going to  Going to  Egg|-00.15|+01.01|+03.90 Tomato|-02.30|+00.96|+03.80 {'x': -0.14779523015022278, 'y': 1.0086408853530884, 'z': 3.897223472595215}
+{'x': -2.2962541580200195, 'y': 0.9633607864379883, 'z': 3.792250156402588}  [nav tick 0] robot 0 -> Egg: dist=3.61 best=3.61 node=#0
+
+  [nav tick 0] robot 0 -> Tomato: dist=3.00 best=3.00 node=#0
+  [nav tick 20] robot 0 -> Egg: dist=3.61 best=3.61 node=#0  [nav tick 20] robot 0 -> Tomato: dist=3.00 best=3.00 node=#0
+
+Robot 0 stalled (dist=3.61); switching to goal node #1 for EggRobot 0 stalled (dist=3.00); switching to goal node #1 for Tomato
+
+  [nav tick 40] robot 0 -> Tomato: dist=3.01 best=3.01 node=#1  [nav tick 40] robot 0 -> Egg: dist=3.47 best=3.47 node=#1
+
+Robot 0 stalled (dist=3.47); switching to goal node #2 for EggRobot 0 stalled (dist=3.01); switching to goal node #2 for Tomato
+
+  [nav tick 60] robot 0 -> Egg: dist=3.11 best=3.11 node=#2
+  [nav tick 60] robot 0 -> Tomato: dist=2.80 best=2.80 node=#2
+  [nav tick 80] robot 0 -> Egg: dist=2.89 best=2.89 node=#2
+  [nav tick 80] robot 0 -> Tomato: dist=2.55 best=2.55 node=#2
+Robot 0 stalled (dist=2.89); switching to goal node #3 for Egg
+Robot 0 stalled (dist=2.55); switching to goal node #3 for Tomato
+  [nav tick 100] robot 0 -> Tomato: dist=2.27 best=2.27 node=#3
+  [nav tick 100] robot 0 -> Egg: dist=2.97 best=2.97 node=#3
+Robot 0 stalled (dist=2.27); switching to goal node #4 for Tomato
+Robot 0 stalled (dist=2.97); switching to goal node #4 for Egg
+  [nav tick 120] robot 0 -> Tomato: dist=2.29 best=2.29 node=#4
+  [nav tick 120] robot 0 -> Egg: dist=2.81 best=2.81 node=#4
+Robot 0 stalled (dist=2.29); switching to goal node #5 for Tomato
+Robot 0 stalled (dist=2.81); switching to goal node #5 for Egg
+  [nav tick 160] robot 0 -> Tomato: dist=2.27 best=2.27 node=#5
+  [nav tick 160] robot 0 -> Egg: dist=2.77 best=2.77 node=#5
+Robot 0 stalled (dist=2.27); switching to goal node #6 for TomatoRobot 0 stalled (dist=2.77); switching to goal node #6 for Egg
+
+  [nav tick 180] robot 0 -> Tomato: dist=2.34 best=2.34 node=#6  [nav tick 180] robot 0 -> Egg: dist=2.67 best=2.67 node=#6
+
+Robot 0 stalled (dist=2.34); switching to goal node #7 for TomatoRobot 0 stalled (dist=2.67); switching to goal node #7 for Egg
+
+  [nav tick 200] robot 0 -> Tomato: dist=2.30 best=2.30 node=#7
+  [nav tick 200] robot 0 -> Egg: dist=2.78 best=2.78 node=#7
+Robot 0 stalled (dist=2.30); switching to goal node #8 for TomatoRobot 0 stalled (dist=2.78); switching to goal node #8 for Egg
+
+  [nav tick 220] robot 0 -> Egg: dist=2.96 best=2.96 node=#8
+  [nav tick 220] robot 0 -> Tomato: dist=2.60 best=2.60 node=#8
+  [nav tick 240] robot 0 -> Egg: dist=2.96 best=2.96 node=#8
+  [nav tick 240] robot 0 -> Tomato: dist=2.60 best=2.60 node=#8
+Robot 0 stalled (dist=2.60); switching to goal node #9 for Tomato
+Robot 0 stalled (dist=2.96); switching to goal node #9 for Egg
+  [nav tick 260] robot 0 -> Tomato: dist=2.02 best=2.02 node=#9
+  [nav tick 260] robot 0 -> Egg: dist=2.61 best=2.61 node=#9
+Robot 0 stalled (dist=2.02); switching to goal node #10 for Tomato
+Robot 0 stalled (dist=2.61); switching to goal node #10 for Egg
+  [nav tick 280] robot 0 -> Tomato: dist=2.04 best=2.04 node=#10
+  [nav tick 280] robot 0 -> Egg: dist=2.55 best=2.55 node=#10
+  [nav tick 300] robot 0 -> Tomato: dist=1.89 best=1.89 node=#10  [nav tick 300] robot 0 -> Egg: dist=2.30 best=2.30 node=#10
+
+  [nav tick 320] robot 0 -> Egg: dist=2.06 best=2.06 node=#10
+  [nav tick 320] robot 0 -> Tomato: dist=1.69 best=1.69 node=#10
+Robot 0 stalled (dist=2.06); switching to goal node #11 for Egg
+Robot 0 stalled (dist=1.69); switching to goal node #11 for Tomato
+  [nav tick 340] robot 0 -> Egg: dist=2.19 best=2.19 node=#11
+  [nav tick 340] robot 0 -> Tomato: dist=1.59 best=1.59 node=#11
+Robot 0 stalled (dist=1.59); switching to goal node #12 for Tomato
+Robot 0 stalled (dist=2.19); switching to goal node #12 for Egg
+  [nav tick 360] robot 0 -> Tomato: dist=1.89 best=1.89 node=#12
+  [nav tick 360] robot 0 -> Egg: dist=1.97 best=1.97 node=#12
+  [nav tick 380] robot 0 -> Tomato: dist=1.89 best=1.89 node=#12
+  [nav tick 380] robot 0 -> Egg: dist=1.97 best=1.97 node=#12
+NAV FAIL: robot 0 cannot reach Tomato after 12 goal nodes
+NAV FAIL: robot 0 cannot reach Egg after 12 goal nodes
+GoToObject(Tomato) completed with navigation failures: robot1, robot1
+GoToObject(Egg) completed with navigation failures: robot1, robot1
+Reached: Reached:   TomatoEgg
+
+PIcking:  PIcking:  Tomato
+Egg
+Picking Up  Picking Up  Tomato|-02.30|+00.96|+03.80 Egg|-00.15|+01.01|+03.90 {'x': -2.2962541580200195, 'y': 0.9633607864379883, 'z': 3.792250156402588}
+{'x': -0.14779523015022278, 'y': 1.0086408853530884, 'z': 3.897223472595215}
+Going to  Going to Plate|-03.01|+00.90|+03.68  {'x': -3.005998373031616, 'y': 0.9162968397140503, 'z': 3.675257444381714}Plate|-03.01|+00.90|+03.68 
+{'x': -3.005998373031616, 'y': 0.9162968397140503, 'z': 3.675257444381714}
+  [nav tick 0] robot 0 -> Plate: dist=2.02 best=2.02 node=#0
+  [nav tick 0] robot 0 -> Plate: dist=2.02 best=2.02 node=#0
+  [nav tick 20] robot 0 -> Plate: dist=2.02 best=2.02 node=#0
+  [nav tick 20] robot 0 -> Plate: dist=2.02 best=2.02 node=#0
+Robot 0 stalled (dist=2.02); switching to goal node #1 for Plate
+Robot 0 stalled (dist=2.02); switching to goal node #1 for Plate
+  [nav tick 40] robot 0 -> Plate: dist=1.93 best=1.93 node=#1  [nav tick 40] robot 0 -> Plate: dist=1.93 best=1.93 node=#1
+
+  [nav tick 60] robot 0 -> Plate: dist=1.74 best=1.74 node=#1  [nav tick 60] robot 0 -> Plate: dist=1.74 best=1.74 node=#1
+
+Robot 0 stalled (dist=1.74); switching to goal node #2 for Plate
+Robot 0 stalled (dist=1.74); switching to goal node #2 for Plate
+  [nav tick 80] robot 0 -> Plate: dist=1.90 best=1.90 node=#2
+  [nav tick 80] robot 0 -> Plate: dist=1.90 best=1.90 node=#2
+  [nav tick 100] robot 0 -> Plate: dist=1.90 best=1.90 node=#2
+  [nav tick 100] robot 0 -> Plate: dist=1.90 best=1.90 node=#2
+Robot 0 stalled (dist=1.90); switching to goal node #3 for Plate
+Robot 0 stalled (dist=1.90); switching to goal node #3 for Plate
+  [nav tick 120] robot 0 -> Plate: dist=1.64 best=1.64 node=#3
+  [nav tick 120] robot 0 -> Plate: dist=1.64 best=1.64 node=#3
+Robot 0 stalled (dist=1.64); switching to goal node #4 for Plate
+Robot 0 stalled (dist=1.64); switching to goal node #4 for Plate
+  [nav tick 140] robot 0 -> Plate: dist=1.66 best=1.66 node=#4
+  [nav tick 140] robot 0 -> Plate: dist=1.66 best=1.66 node=#4
+Robot 0 stalled (dist=1.66); switching to goal node #5 for Plate
+Robot 0 stalled (dist=1.66); switching to goal node #5 for Plate
+  [nav tick 160] robot 0 -> Plate: dist=1.35 best=1.35 node=#5
+  [nav tick 160] robot 0 -> Plate: dist=1.35 best=1.35 node=#5
+  [nav tick 180] robot 0 -> Plate: dist=1.35 best=1.35 node=#5
+  [nav tick 180] robot 0 -> Plate: dist=1.35 best=1.35 node=#5
+Robot 0 stalled (dist=1.35); switching to goal node #6 for PlateRobot 0 stalled (dist=1.35); switching to goal node #6 for Plate
+
+  [nav tick 200] robot 0 -> Plate: dist=1.64 best=1.64 node=#6
+  [nav tick 200] robot 0 -> Plate: dist=1.64 best=1.64 node=#6
+Robot 0 stalled (dist=1.64); switching to goal node #7 for Plate
+Robot 0 stalled (dist=1.64); switching to goal node #7 for Plate
+  [nav tick 220] robot 0 -> Plate: dist=1.23 best=1.23 node=#7
+  [nav tick 220] robot 0 -> Plate: dist=1.23 best=1.23 node=#7
+Robot 0 stalled (dist=1.23); switching to goal node #8 for Plate
+Robot 0 stalled (dist=1.23); switching to goal node #8 for Plate
+  [nav tick 240] robot 0 -> Plate: dist=1.39 best=1.39 node=#8
+  [nav tick 240] robot 0 -> Plate: dist=1.39 best=1.39 node=#8
+  [nav tick 260] robot 0 -> Plate: dist=1.39 best=1.39 node=#8  [nav tick 260] robot 0 -> Plate: dist=1.39 best=1.39 node=#8
+
+Robot 0 stalled (dist=1.39); switching to goal node #9 for Plate
+Robot 0 stalled (dist=1.39); switching to goal node #9 for Plate
+  [nav tick 280] robot 0 -> Plate: dist=1.15 best=1.15 node=#9
+  [nav tick 280] robot 0 -> Plate: dist=1.15 best=1.15 node=#9
+Robot 0 stalled (dist=1.15); switching to goal node #10 for PlateRobot 0 stalled (dist=1.15); switching to goal node #10 for Plate
+
+  [nav tick 300] robot 0 -> Plate: dist=1.62 best=1.62 node=#10
+  [nav tick 300] robot 0 -> Plate: dist=1.62 best=1.62 node=#10
+Robot 0 stalled (dist=1.62); switching to goal node #11 for Plate
+Robot 0 stalled (dist=1.62); switching to goal node #11 for Plate
+  [nav tick 320] robot 0 -> Plate: dist=1.15 best=1.15 node=#11
+  [nav tick 320] robot 0 -> Plate: dist=1.15 best=1.15 node=#11
+Robot 0 stalled (dist=1.15); switching to goal node #12 for Plate
+Robot 0 stalled (dist=1.15); switching to goal node #12 for Plate
+  [nav tick 340] robot 0 -> Plate: dist=1.00 best=1.00 node=#12
+  [nav tick 340] robot 0 -> Plate: dist=1.00 best=1.00 node=#12
+  [nav tick 360] robot 0 -> Plate: dist=1.00 best=1.00 node=#12
+  [nav tick 360] robot 0 -> Plate: dist=1.00 best=1.00 node=#12
+NAV FAIL: robot 0 cannot reach Plate after 12 goal nodes
+NAV FAIL: robot 0 cannot reach Plate after 12 goal nodes
+GoToObject(Plate) completed with navigation failures: robot1, robot1, robot1, robot1
+Reached:  Plate
+GoToObject(Plate) completed with navigation failures: robot1, robot1, robot1, robot1
+Reached:  Plate
+Going to  Plate|-03.01|+00.90|+03.68 {'x': -3.005998373031616, 'y': 0.9162968397140503, 'z': 3.675257444381714}
+  [nav tick 0] robot 0 -> Plate: dist=1.70 best=1.70 node=#0
+  [nav tick 20] robot 0 -> Plate: dist=1.70 best=1.70 node=#0
+Robot 0 stalled (dist=1.70); switching to goal node #1 for Plate
+  [nav tick 40] robot 0 -> Plate: dist=1.56 best=1.56 node=#1
+Robot 0 stalled (dist=1.56); switching to goal node #2 for Plate
+  [nav tick 60] robot 0 -> Plate: dist=1.70 best=1.70 node=#2
+Robot 0 stalled (dist=1.70); switching to goal node #3 for Plate
+  [nav tick 80] robot 0 -> Plate: dist=1.50 best=1.50 node=#3
+  [nav tick 100] robot 0 -> Plate: dist=1.50 best=1.50 node=#3
+Robot 0 stalled (dist=1.50); switching to goal node #4 for Plate
+  [nav tick 120] robot 0 -> Plate: dist=1.46 best=1.46 node=#4
+Robot 0 stalled (dist=1.46); switching to goal node #5 for Plate
+  [nav tick 140] robot 0 -> Plate: dist=1.35 best=1.35 node=#5
+Robot 0 stalled (dist=1.35); switching to goal node #6 for Plate
+  [nav tick 160] robot 0 -> Plate: dist=1.64 best=1.64 node=#6
+  [nav tick 180] robot 0 -> Plate: dist=1.64 best=1.64 node=#6
+Robot 0 stalled (dist=1.64); switching to goal node #7 for Plate
+  [nav tick 200] robot 0 -> Plate: dist=1.23 best=1.23 node=#7
+Robot 0 stalled (dist=1.23); switching to goal node #8 for Plate
+  [nav tick 220] robot 0 -> Plate: dist=1.39 best=1.39 node=#8
+Robot 0 stalled (dist=1.39); switching to goal node #9 for Plate
+  [nav tick 240] robot 0 -> Plate: dist=1.15 best=1.15 node=#9
+Robot 0 stalled (dist=1.15); switching to goal node #10 for Plate
+  [nav tick 260] robot 0 -> Plate: dist=1.62 best=1.62 node=#10
+  [nav tick 280] robot 0 -> Plate: dist=1.62 best=1.62 node=#10
+Robot 0 stalled (dist=1.62); switching to goal node #11 for Plate
+  [nav tick 300] robot 0 -> Plate: dist=1.15 best=1.15 node=#11
+Robot 0 stalled (dist=1.15); switching to goal node #12 for Plate
+  [nav tick 320] robot 0 -> Plate: dist=1.00 best=1.00 node=#12
+NAV FAIL: robot 0 cannot reach Plate after 12 goal nodes
+GoToObject(Plate) completed with navigation failures: robot1, robot1, robot1, robot1, robot1
+Reached:  Plate
+PIcking:  Plate
+Picking Up  Plate|-03.01|+00.90|+03.68 {'x': -3.005998373031616, 'y': 0.9162968397140503, 'z': 3.675257444381714}
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.4807932376861572, 'y': 1.6061383485794067, 'z': 2.184415578842163}
+  [nav tick 0] robot 0 -> Microwave: dist=1.50 best=1.50 node=#0
+  [nav tick 20] robot 0 -> Microwave: dist=1.50 best=1.50 node=#0
+Robot 0 stalled (dist=1.50); switching to goal node #1 for Microwave
+  [nav tick 40] robot 0 -> Microwave: dist=0.97 best=0.97 node=#1
+Robot 0 stalled (dist=0.97); switching to goal node #2 for Microwave
+  [nav tick 60] robot 0 -> Microwave: dist=0.84 best=0.84 node=#2
+Robot 0 stalled (dist=0.84); switching to goal node #3 for Microwave
+  [nav tick 80] robot 0 -> Microwave: dist=1.01 best=1.01 node=#3
+  [nav tick 100] robot 0 -> Microwave: dist=1.01 best=1.01 node=#3
+Robot 0 stalled (dist=1.01); switching to goal node #4 for Microwave
+  [nav tick 120] robot 0 -> Microwave: dist=1.15 best=1.15 node=#4
+Robot 0 stalled (dist=1.15); switching to goal node #5 for Microwave
+  [nav tick 140] robot 0 -> Microwave: dist=0.76 best=0.76 node=#5
+Robot 0 stalled (dist=0.76); switching to goal node #6 for Microwave
+  [nav tick 160] robot 0 -> Microwave: dist=1.70 best=1.70 node=#6
+  [nav tick 180] robot 0 -> Microwave: dist=1.70 best=1.70 node=#6
+Robot 0 stalled (dist=1.70); switching to goal node #7 for Microwave
+  [nav tick 200] robot 0 -> Microwave: dist=1.35 best=1.35 node=#7
+Robot 0 stalled (dist=1.35); switching to goal node #8 for Microwave
+  [nav tick 220] robot 0 -> Microwave: dist=1.07 best=1.07 node=#8
+Robot 0 stalled (dist=1.07); switching to goal node #9 for Microwave
+  [nav tick 240] robot 0 -> Microwave: dist=0.76 best=0.76 node=#9
+Robot 0 stalled (dist=0.76); switching to goal node #10 for Microwave
+  [nav tick 260] robot 0 -> Microwave: dist=0.80 best=0.80 node=#10
+  [nav tick 280] robot 0 -> Microwave: dist=0.80 best=0.80 node=#10
+Robot 0 stalled (dist=0.80); switching to goal node #11 for Microwave
+  [nav tick 300] robot 0 -> Microwave: dist=0.62 best=0.62 node=#11
+Robot 0 stalled (dist=0.62); switching to goal node #12 for Microwave
+  [nav tick 320] robot 0 -> Microwave: dist=1.00 best=1.00 node=#12
+NAV FAIL: robot 0 cannot reach Microwave after 12 goal nodes
+GoToObject(Microwave) completed with navigation failures: robot1, robot1, robot1, robot1, robot1, robot1
+Reached:  Microwave
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.48, 'y': 1.43, 'z': 2.18}
+  [nav tick 0] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.50 best=1.50 node=#0
+  [nav tick 20] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.50 best=1.50 node=#0
+Robot 0 stalled (dist=1.50); switching to goal node #1 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 40] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.97 best=0.97 node=#1
+Robot 0 stalled (dist=0.97); switching to goal node #2 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 60] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.84 best=0.84 node=#2
+Robot 0 stalled (dist=0.84); switching to goal node #3 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 80] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.01 best=1.01 node=#3
+  [nav tick 100] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.01 best=1.01 node=#3
+Robot 0 stalled (dist=1.01); switching to goal node #4 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 120] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.15 best=1.15 node=#4
+Robot 0 stalled (dist=1.15); switching to goal node #5 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 140] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.76 best=0.76 node=#5
+Robot 0 stalled (dist=0.76); switching to goal node #6 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 160] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.70 best=1.70 node=#6
+  [nav tick 180] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.70 best=1.70 node=#6
+Robot 0 stalled (dist=1.70); switching to goal node #7 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 200] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.35 best=1.35 node=#7
+Robot 0 stalled (dist=1.35); switching to goal node #8 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 220] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.07 best=1.07 node=#8
+Robot 0 stalled (dist=1.07); switching to goal node #9 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 240] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.76 best=0.76 node=#9
+Robot 0 stalled (dist=0.76); switching to goal node #10 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 260] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.80 best=0.80 node=#10
+  [nav tick 280] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.80 best=0.80 node=#10
+Robot 0 stalled (dist=0.80); switching to goal node #11 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 300] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.62 best=0.62 node=#11
+Robot 0 stalled (dist=0.62); switching to goal node #12 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 320] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.00 best=1.00 node=#12
+NAV FAIL: robot 0 cannot reach Microwave|-03.48|+01.43|+02.18 after 12 goal nodes
+GoToObject(Microwave|-03.48|+01.43|+02.18) completed with navigation failures: robot1, robot1, robot1, robot1, robot1, robot1, robot1
+Reached:  Microwave|-03.48|+01.43|+02.18
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.48, 'y': 1.43, 'z': 2.18}
+  [nav tick 0] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.50 best=1.50 node=#0
+  [nav tick 20] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.50 best=1.50 node=#0
+Robot 0 stalled (dist=1.50); switching to goal node #1 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 40] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.97 best=0.97 node=#1
+Robot 0 stalled (dist=0.97); switching to goal node #2 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 60] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.84 best=0.84 node=#2
+Robot 0 stalled (dist=0.84); switching to goal node #3 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 80] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.01 best=1.01 node=#3
+  [nav tick 100] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.01 best=1.01 node=#3
+Robot 0 stalled (dist=1.01); switching to goal node #4 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 120] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.15 best=1.15 node=#4
+Robot 0 stalled (dist=1.15); switching to goal node #5 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 140] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.76 best=0.76 node=#5
+Robot 0 stalled (dist=0.76); switching to goal node #6 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 160] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.70 best=1.70 node=#6
+  [nav tick 180] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.70 best=1.70 node=#6
+Robot 0 stalled (dist=1.70); switching to goal node #7 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 200] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.35 best=1.35 node=#7
+Robot 0 stalled (dist=1.35); switching to goal node #8 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 220] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.07 best=1.07 node=#8
+Robot 0 stalled (dist=1.07); switching to goal node #9 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 240] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.76 best=0.76 node=#9
+Robot 0 stalled (dist=0.76); switching to goal node #10 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 260] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.80 best=0.80 node=#10
+  [nav tick 280] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.80 best=0.80 node=#10
+Robot 0 stalled (dist=0.80); switching to goal node #11 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 300] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.62 best=0.62 node=#11
+Robot 0 stalled (dist=0.62); switching to goal node #12 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 320] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.00 best=1.00 node=#12
+NAV FAIL: robot 0 cannot reach Microwave|-03.48|+01.43|+02.18 after 12 goal nodes
+GoToObject(Microwave|-03.48|+01.43|+02.18) completed with navigation failures: robot1, robot1, robot1, robot1, robot1, robot1, robot1, robot1
+Reached:  Microwave|-03.48|+01.43|+02.18
+[{'name': 'Plate', 'contains': ['Egg', 'Tomato'], 'state': None}]
+['Egg', 'Tomato'] Plate Plate_e52bf766
+2 3 0
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:3.0
+NAV_FAILURES:8 robot1->Tomato; robot1->Egg; robot1->Plate; robot1->Plate; robot1->Plate; robot1->Microwave; robot1->Microwave|-03.48|+01.43|+02.18; robot1->Microwave|-03.48|+01.43|+02.18
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

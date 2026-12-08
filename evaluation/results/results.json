@@ -1,0 +1,1916 @@
+{
+  "batch": [
+    "FP6-T1",
+    "FP6-T2",
+    "FP6-T3",
+    "FP15-T1",
+    "FP15-T2",
+    "FP15-T3",
+    "FP21-T1",
+    "FP15-T4",
+    "FP15-T5",
+    "FP15-T6",
+    "FP21-T2",
+    "FP21-T4",
+    "FP21-T6",
+    "FP201-T1",
+    "FP201-T2",
+    "FP201-T3",
+    "FP201-T4",
+    "FP201-T5",
+    "FP209-T1",
+    "FP209-T2",
+    "FP209-T3",
+    "FP209-T4",
+    "FP209-T5",
+    "FP303-T1",
+    "FP303-T2",
+    "FP303-T3",
+    "FP303-T4",
+    "FP414-T1",
+    "FP414-T2",
+    "FP414-T3",
+    "FP414-T4",
+    "FP414-T5"
+  ],
+  "gates": {
+    "FP6-T1": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP6-T2": {
+      "feasible": false,
+      "G2": "FAIL",
+      "annot_consistency": "N/A",
+      "G1": "N/A"
+    },
+    "FP6-T3": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP15-T1": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP15-T2": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 1,
+      "annot_consistency": "FAIL",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      }
+    },
+    "FP15-T3": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP21-T1": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP15-T4": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 1,
+      "annotated_trans": 0,
+      "annot_consistency": "FAIL",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      }
+    },
+    "FP15-T5": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 2,
+      "annotated_trans": 1,
+      "annot_consistency": "FAIL",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP15-T6": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 1,
+      "annotated_trans": 1,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP21-T2": {
+      "feasible": false,
+      "G2": "FAIL",
+      "annot_consistency": "N/A",
+      "G1": "N/A"
+    },
+    "FP21-T4": {
+      "feasible": false,
+      "G2": "FAIL",
+      "annot_consistency": "N/A",
+      "G1": "N/A"
+    },
+    "FP21-T6": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 1,
+      "annotated_trans": 0,
+      "annot_consistency": "FAIL",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      }
+    },
+    "FP201-T1": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP201-T2": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP201-T3": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 1,
+      "annotated_trans": 1,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP201-T4": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP201-T5": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 1,
+      "annotated_trans": 0,
+      "annot_consistency": "FAIL",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      }
+    },
+    "FP209-T1": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP209-T2": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP209-T3": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP209-T4": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP209-T5": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP303-T1": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP303-T2": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP303-T3": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP303-T4": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 1,
+      "annotated_trans": 1,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP414-T1": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    },
+    "FP414-T2": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 1,
+      "annotated_trans": 1,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      }
+    },
+    "FP414-T3": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 1,
+      "annotated_trans": 0,
+      "annot_consistency": "FAIL",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      }
+    },
+    "FP414-T4": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 1,
+      "annot_consistency": "FAIL",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      }
+    },
+    "FP414-T5": {
+      "feasible": true,
+      "G2": "PASS",
+      "theoretical_trans": 0,
+      "annotated_trans": 0,
+      "annot_consistency": "PASS",
+      "G1": "PASS",
+      "golden_metrics": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      }
+    }
+  },
+  "l0_l1": {
+    "FP6-T1": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP6-T2": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": null
+    },
+    "FP6-T3": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": false
+      },
+      "alloc_violations": [
+        "holding-chain violation: robot1 ThrowObject Spatula held by robot2"
+      ],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 0,
+        "GCR": 0.0,
+        "RU": 1.0,
+        "Exe": 0.75,
+        "E2E": 0.583
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP15-T1": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP15-T2": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP15-T3": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 3,
+      "n_alloc_subtasks": 3,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ],
+          "s3": [
+            "robot3"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "FP21-T1": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP15-T4": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 0,
+        "GCR": 0.5,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.5
+      },
+      "n_dec_subtasks": 3,
+      "n_alloc_subtasks": 3,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 2,
+        "actual_serial_groups": 3,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP15-T5": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": false,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [
+        "subtask place_egg_on_plate: robot1 lacks skills PickupObject, PutObject",
+        "subtask place_tomato_on_plate: robot1 lacks skills PickupObject, PutObject",
+        "subtask microwave_plate: robot1 lacks skills PickupObject, PutObject, SwitchOff, SwitchOn"
+      ],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      "n_dec_subtasks": 3,
+      "n_alloc_subtasks": 3,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot3"
+          ],
+          "s2": [
+            "robot1",
+            "robot2",
+            "robot3"
+          ],
+          "s3": [
+            "robot1",
+            "robot2",
+            "robot3"
+          ]
+        },
+        "optimal_serial_groups": 2,
+        "actual_serial_groups": 3,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP15-T6": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot3"
+          ]
+        },
+        "optimal_serial_groups": 2,
+        "actual_serial_groups": 2,
+        "actual_robots_used": [
+          0,
+          2
+        ]
+      }
+    },
+    "FP21-T2": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": null
+    },
+    "FP21-T4": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": null
+    },
+    "FP21-T6": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": false,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [
+        "subtask slice_apple: robot1 lacks skills PutObject"
+      ],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 2,
+        "actual_serial_groups": 2,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP201-T1": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP201-T2": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          2
+        ]
+      }
+    },
+    "FP201-T3": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 2,
+        "actual_serial_groups": 2,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP201-T4": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP201-T5": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot3"
+          ],
+          "s2": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 2,
+        "actual_serial_groups": 2,
+        "actual_robots_used": [
+          0,
+          2
+        ]
+      }
+    },
+    "FP209-T1": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP209-T2": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP209-T3": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP209-T4": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP209-T5": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": false,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [
+        "subtask put_vase_on_sofa: robot1 capacity 0.4 < mass 1.0 of Vase"
+      ],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP303-T1": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP303-T2": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP303-T3": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP303-T4": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot3"
+          ],
+          "s2": [
+            "robot2"
+          ]
+        },
+        "optimal_serial_groups": 2,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          1,
+          2
+        ]
+      }
+    },
+    "FP414-T1": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 1,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP414-T2": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": false
+      },
+      "dec_violations": [
+        "goal objects not covered: {cloth, trash}"
+      ],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 2,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP414-T3": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": false
+      },
+      "dec_violations": [
+        "goal objects not covered: {ScrubBrush}"
+      ],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 0,
+        "GCR": 0.5,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.5
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot1"
+          ],
+          "s2": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 2,
+        "actual_serial_groups": 2,
+        "actual_robots_used": [
+          0,
+          1
+        ]
+      }
+    },
+    "FP414-T4": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": false
+      },
+      "dec_violations": [
+        "goal objects not covered: {cabinet}"
+      ],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 0,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 0.0,
+        "Exe": 1.0,
+        "E2E": 0.667
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 1,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot2"
+          ],
+          "s2": [
+            "robot1"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          0
+        ]
+      }
+    },
+    "FP414-T5": {
+      "dec_contracts": {
+        "DEC-PARSE": true,
+        "DEC-SKILL": true,
+        "DEC-OBJ": true,
+        "DEC-COVER": true
+      },
+      "dec_violations": [],
+      "alloc_contracts": {
+        "ALLOC-PARSE": true,
+        "ALLOC-SKILL": true,
+        "ALLOC-MASS": true,
+        "ALLOC-NOCONF": true,
+        "ALLOC-HOLD": true
+      },
+      "alloc_violations": [],
+      "L0_symbolic": {
+        "SR": 1,
+        "TC": 1,
+        "GCR": 1.0,
+        "RU": 1.0,
+        "Exe": 1.0,
+        "E2E": 1.0
+      },
+      "n_dec_subtasks": 2,
+      "n_alloc_subtasks": 2,
+      "alloc_optimality": {
+        "optimal_assign": {
+          "s1": [
+            "robot2"
+          ],
+          "s2": [
+            "robot3"
+          ]
+        },
+        "optimal_serial_groups": 1,
+        "actual_serial_groups": 1,
+        "actual_robots_used": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "shapley": {
+    "FP6-T1": {
+      "v_table": {
+        "none": 1.0,
+        "EXEC": 1.0,
+        "ALLOC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "v_empty": 1.0,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "single_swap_gain": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "cf_code": "# GENERAL TASK DECOMPOSITION\n# Independent subtasks:\n# SubTask 1: s1 (GoToObject, PickupObject, SliceObject, PutObject)\n# CODE\ndef s1(robot_list):\n    # robot_list = [robot1]\n    # 1: Go to the Knife ..."
+    },
+    "FP6-T3": {
+      "v_table": {
+        "none": 0.583,
+        "EXEC": 0.583,
+        "ALLOC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "v_empty": 0.583,
+      "shapley": {
+        "DEC": 0.2085,
+        "ALLOC": 0.2085,
+        "EXEC": 0.0
+      },
+      "single_swap_gain": {
+        "DEC": 0.417,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "cf_code": "# TASK ALLOCATION\n# SubTask 1: s1 (GoToObject, PickupObject, PutObject) — mass of Spatula = 0.065\n# robot1 lacks PickupObject and PutObject skills → cannot perform s1.\n# robot2 has all required skills..."
+    },
+    "FP303-T4": {
+      "v_table": {
+        "none": 0.667,
+        "EXEC": 0.667,
+        "ALLOC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC": 0.667,
+        "DEC+EXEC": 0.667,
+        "DEC+ALLOC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "v_empty": 0.667,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "single_swap_gain": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "cf_code": "import threading\n\ndef s1(robot_list):\n    # robot_list = [robot3]\n    # 0: SubTask 1: s1\n    # 1: Go to the LightSwitch using robot3.\n    GoToObject(robot_list[0], 'LightSwitch')\n    # 2: Switch on th..."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+Going to  SoapBar|-02.82|+00.92|+01.78 {'x': -2.8191401958465576, 'y': 0.9321801066398621, 'z': 1.7790567874908447}
+Robot 0 arrived at goal for SoapBar (dist=0.25)
+Reached:  SoapBar
+PIcking:  SoapBar
+Picking Up  SoapBar|-02.82|+00.92|+01.78 {'x': -2.8191401958465576, 'y': 0.9321801066398621, 'z': 1.7790567874908447}
+Going to  Sink|-02.72|+00.86|+02.23 {'x': -2.648437023162842, 'y': 0.9443130493164062, 'z': 2.2319998741149902}
+  [nav tick 0] robot 0 -> Sink: dist=0.56 best=0.56 node=#0
+  [nav tick 20] robot 0 -> Sink: dist=0.34 best=0.34 node=#0
+Robot 0 arrived at goal for Sink (dist=0.09)
+Reached:  Sink
+Going to  ScrubBrush|-02.83|+00.00|+00.30 {'x': -2.831652879714966, 'y': 0.23994751274585724, 'z': 0.2954452335834503}
+  [nav tick 0] robot 0 -> ScrubBrush: dist=2.51 best=2.51 node=#0
+  [nav tick 20] robot 0 -> ScrubBrush: dist=2.51 best=2.51 node=#0
+Robot 0 stalled (dist=2.51); switching to goal node #1 for ScrubBrush
+  [nav tick 40] robot 0 -> ScrubBrush: dist=2.26 best=2.26 node=#1
+Robot 0 stalled (dist=2.26); switching to goal node #2 for ScrubBrush
+  [nav tick 60] robot 0 -> ScrubBrush: dist=2.02 best=2.02 node=#2
+This target object is NOT a receptacle!
+Robot 0 stalled (dist=2.02); switching to goal node #3 for ScrubBrush
+  [nav tick 80] robot 0 -> ScrubBrush: dist=1.58 best=1.58 node=#3
+  [nav tick 100] robot 0 -> ScrubBrush: dist=1.35 best=1.35 node=#3
+  [nav tick 120] robot 0 -> ScrubBrush: dist=1.15 best=1.15 node=#3
+  [nav tick 140] robot 0 -> ScrubBrush: dist=0.29 best=0.30 node=#3
+  [nav tick 160] robot 0 -> ScrubBrush: dist=0.91 best=0.30 node=#3
+Robot 0 stalled (dist=0.91); switching to goal node #4 for ScrubBrush
+  [nav tick 180] robot 0 -> ScrubBrush: dist=0.37 best=0.37 node=#4
+  [nav tick 200] robot 0 -> ScrubBrush: dist=0.37 best=0.37 node=#4
+Robot 0 stalled (dist=0.37); switching to goal node #5 for ScrubBrush
+  [nav tick 220] robot 0 -> ScrubBrush: dist=0.27 best=0.27 node=#5
+Robot 0 stalled (dist=0.27); switching to goal node #6 for ScrubBrush
+  [nav tick 240] robot 0 -> ScrubBrush: dist=0.26 best=0.26 node=#6
+  [nav tick 260] robot 0 -> ScrubBrush: dist=0.45 best=0.26 node=#6
+Robot 0 stalled (dist=0.45); switching to goal node #7 for ScrubBrush
+  [nav tick 280] robot 0 -> ScrubBrush: dist=0.26 best=0.27 node=#7
+Robot 0 stalled (dist=0.26); switching to goal node #8 for ScrubBrush
+  [nav tick 300] robot 0 -> ScrubBrush: dist=0.62 best=0.62 node=#8
+Robot 0 arrived at goal for ScrubBrush (dist=0.22)
+Reached:  ScrubBrush
+PIcking:  ScrubBrush
+Picking Up  ScrubBrush|-02.83|+00.00|+00.30 {'x': -2.831652879714966, 'y': 0.23994751274585724, 'z': 0.2954452335834503}
+Going to  Sink|-02.72|+00.86|+02.23 {'x': -2.648437023162842, 'y': 0.9443130493164062, 'z': 2.2319998741149902}
+  [nav tick 0] robot 0 -> Sink: dist=1.15 best=1.15 node=#0
+  [nav tick 20] robot 0 -> Sink: dist=0.91 best=0.91 node=#0
+Robot 0 stalled (dist=0.91); switching to goal node #1 for Sink
+  [nav tick 40] robot 0 -> Sink: dist=0.91 best=0.66 node=#1
+Robot 0 stalled (dist=0.91); switching to goal node #2 for Sink
+  [nav tick 60] robot 0 -> Sink: dist=1.41 best=1.41 node=#2
+  [nav tick 80] robot 0 -> Sink: dist=1.16 best=1.16 node=#2
+Robot 0 stalled (dist=1.16); switching to goal node #3 for Sink
+  [nav tick 100] robot 0 -> Sink: dist=0.66 best=0.41 node=#3
+Robot 0 stalled (dist=0.66); switching to goal node #4 for Sink
+  [nav tick 120] robot 0 -> Sink: dist=1.66 best=1.66 node=#4
+  [nav tick 140] robot 0 -> Sink: dist=1.41 best=1.41 node=#4
+Robot 0 stalled (dist=1.41); switching to goal node #5 for Sink
+  [nav tick 160] robot 0 -> Sink: dist=0.94 best=0.94 node=#5
+Robot 0 stalled (dist=1.19); switching to goal node #6 for Sink
+  [nav tick 180] robot 0 -> Sink: dist=0.94 best=0.94 node=#6
+  [nav tick 200] robot 0 -> Sink: dist=0.71 best=0.71 node=#6
+Robot 0 stalled (dist=0.71); switching to goal node #7 for Sink
+  [nav tick 220] robot 0 -> Sink: dist=1.19 best=1.19 node=#7
+  [nav tick 240] robot 0 -> Sink: dist=1.43 best=1.19 node=#7
+Robot 0 stalled (dist=1.43); switching to goal node #8 for Sink
+Robot 0 arrived at goal for Sink (dist=0.16)
+Reached:  Sink
+[{'name': 'Sink', 'contains': ['SoapBar', 'ScrubBrush'], 'state': None}]
+['SoapBar', 'ScrubBrush'] Sink Sink_623a50c3
+['SoapBar', 'ScrubBrush'] Sink SinkBasin_2e79e29d
+SoapBar Faucet|-02.93|+00.98|+02.23
+ScrubBrush Faucet|-02.93|+00.98|+02.23
+2 2 1
+SR:0, TC:0, GCR:0.0, Exec:0.6666666666666666, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

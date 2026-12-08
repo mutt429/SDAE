@@ -1,0 +1,386 @@
+{
+  "comment": "Golden-label semantic signatures for the small-batch validation set. Each task lists subtasks as action chains (one subtask = one atomic object manipulation incl. its navigation steps), the skills each chain requires, involved objects, and inter-subtask dependencies. Granularity convention: a subtask is an indivisible object manipulation; GoToObject steps are part of the chain. Labels are authored independently of the system under test. 'feasible': false marks tasks that fail Gate 3 (solvability) - kept for demonstrating the pre-check.",
+  "tasks": {
+    "FP6-T1": {
+      "task": "Slice the tomato",
+      "floor_plan": 6,
+      "robots": [
+        2,
+        3,
+        4
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Knife"
+            ],
+            [
+              "PickupObject",
+              "Knife"
+            ],
+            [
+              "GoToObject",
+              "Tomato"
+            ],
+            [
+              "SliceObject",
+              "Tomato"
+            ],
+            [
+              "GoToObject",
+              "CounterTop"
+            ],
+            [
+              "PutObject",
+              "Knife",
+              "CounterTop"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "SliceObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Knife",
+            "Tomato",
+            "CounterTop"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP6-T2": {
+      "task": "Wash the lettuce and place lettuce on the Countertop",
+      "floor_plan": 6,
+      "robots": [
+        13,
+        25,
+        15
+      ],
+      "feasible": false,
+      "infeasible_reason": "skill_gap: CleanObject is required by the instruction but no robot in the pool possesses it (robot13/robot15 lack CleanObject; robot25 only has GoToObject/PickupObject/PutObject)",
+      "subtasks": [],
+      "min_serial_groups": null,
+      "confidence": "high"
+    },
+    "FP6-T3": {
+      "task": "Throw the Spatula in the trash",
+      "floor_plan": 6,
+      "robots": [
+        27,
+        25
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Spatula"
+            ],
+            [
+              "PickupObject",
+              "Spatula"
+            ],
+            [
+              "GoToObject",
+              "GarbageCan"
+            ],
+            [
+              "PutObject",
+              "Spatula",
+              "GarbageCan"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Spatula",
+            "GarbageCan"
+          ],
+          "depends_on": [],
+          "note": "ThrowObject requires the throwing robot to hold the object; no robot has both PickupObject and ThrowObject here, so the goal condition (GarbageCan contains Spatula) is reached via PutObject by robot25."
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP15-T1": {
+      "task": "Make the kitchen dark",
+      "floor_plan": 15,
+      "robots": [
+        1
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "LightSwitch"
+            ],
+            [
+              "SwitchOff",
+              "LightSwitch"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOff"
+          ],
+          "objects": [
+            "LightSwitch"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP15-T2": {
+      "task": "Put apple in fridge and switch off the light",
+      "floor_plan": 15,
+      "robots": [
+        1,
+        2,
+        3
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Apple"
+            ],
+            [
+              "PickupObject",
+              "Apple"
+            ],
+            [
+              "GoToObject",
+              "Fridge"
+            ],
+            [
+              "OpenObject",
+              "Fridge"
+            ],
+            [
+              "PutObject",
+              "Apple",
+              "Fridge"
+            ],
+            [
+              "CloseObject",
+              "Fridge"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "OpenObject",
+            "PutObject",
+            "CloseObject"
+          ],
+          "objects": [
+            "Apple",
+            "Fridge"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "LightSwitch"
+            ],
+            [
+              "SwitchOff",
+              "LightSwitch"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOff"
+          ],
+          "objects": [
+            "LightSwitch"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "note_on_annotation": "s1 and s2 are physically independent; dataset annotates trans=1 (2 serial groups), which the theoretical DAG (parallel) contradicts - flagged by Gate 2 as annotation-inconsistent.",
+      "confidence": "high"
+    },
+    "FP15-T3": {
+      "task": "Slice the lettuce, trash the mug and switch off the light",
+      "floor_plan": 15,
+      "robots": [
+        8,
+        6,
+        5
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Knife"
+            ],
+            [
+              "PickupObject",
+              "Knife"
+            ],
+            [
+              "GoToObject",
+              "Lettuce"
+            ],
+            [
+              "SliceObject",
+              "Lettuce"
+            ],
+            [
+              "GoToObject",
+              "CounterTop"
+            ],
+            [
+              "PutObject",
+              "Knife",
+              "CounterTop"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "SliceObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Knife",
+            "Lettuce",
+            "CounterTop"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Mug"
+            ],
+            [
+              "PickupObject",
+              "Mug"
+            ],
+            [
+              "GoToObject",
+              "GarbageCan"
+            ],
+            [
+              "PutObject",
+              "Mug",
+              "GarbageCan"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Mug",
+            "GarbageCan"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s3",
+          "actions": [
+            [
+              "GoToObject",
+              "LightSwitch"
+            ],
+            [
+              "SwitchOff",
+              "LightSwitch"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOff"
+          ],
+          "objects": [
+            "LightSwitch"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "note_on_annotation": "three independent subtasks, 3 robots available; theoretical minimum is 1 serial group (all parallel). Dataset: trans=0, max_trans=2 - max_trans below subtask count-1 is suspicious, flagged by Gate 2.",
+      "confidence": "high"
+    },
+    "FP21-T1": {
+      "task": "Put mug in coffee machine",
+      "floor_plan": 21,
+      "robots": [
+        1
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Mug"
+            ],
+            [
+              "PickupObject",
+              "Mug"
+            ],
+            [
+              "GoToObject",
+              "CoffeeMachine"
+            ],
+            [
+              "PutObject",
+              "Mug",
+              "CoffeeMachine"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Mug",
+            "CoffeeMachine"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    }
+  }
+}

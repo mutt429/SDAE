@@ -1,0 +1,57 @@
+Going to  Vase|-02.61|+00.58|-02.94 {'x': -2.608201503753662, 'y': 0.6142493486404419, 'z': -2.940585136413574}
+  [nav tick 0] robot 0 -> Vase: dist=2.25 best=2.25 node=#0
+  [nav tick 20] robot 0 -> Vase: dist=2.25 best=2.25 node=#0
+Robot 0 stalled (dist=2.25); switching to goal node #1 for Vase
+  [nav tick 40] robot 0 -> Vase: dist=2.21 best=2.21 node=#1
+  [nav tick 60] robot 0 -> Vase: dist=1.93 best=1.93 node=#1
+  [nav tick 80] robot 0 -> Vase: dist=0.97 best=0.97 node=#1
+  [nav tick 100] robot 0 -> Vase: dist=0.40 best=0.40 node=#1
+Robot 0 arrived at goal for Vase (dist=0.16)
+Reached:  Vase
+PIcking:  Vase
+Picking Up  Vase|-02.61|+00.58|-02.94 {'x': -2.608201503753662, 'y': 0.6142493486404419, 'z': -2.940585136413574}
+Going to  Sofa|-04.36|+00.01|-02.09 {'x': -4.358821868896484, 'y': 0.4098718464374542, 'z': -2.0896008014678955}
+  [nav tick 0] robot 0 -> Sofa: dist=1.60 best=1.60 node=#0
+  [nav tick 20] robot 0 -> Sofa: dist=1.74 best=1.60 node=#0
+Robot 0 stalled (dist=1.74); switching to goal node #1 for Sofa
+  [nav tick 40] robot 0 -> Sofa: dist=1.53 best=1.53 node=#1
+Robot 0 stalled (dist=1.53); switching to goal node #2 for Sofa
+  [nav tick 60] robot 0 -> Sofa: dist=2.77 best=2.77 node=#2
+  [nav tick 80] robot 0 -> Sofa: dist=2.77 best=2.77 node=#2
+Robot 0 stalled (dist=2.77); switching to goal node #3 for Sofa
+  [nav tick 100] robot 0 -> Sofa: dist=2.65 best=2.65 node=#3
+Robot 0 stalled (dist=2.89); switching to goal node #4 for Sofa
+  [nav tick 120] robot 0 -> Sofa: dist=1.97 best=1.97 node=#4
+Robot 0 stalled (dist=1.97); switching to goal node #5 for Sofa
+  [nav tick 140] robot 0 -> Sofa: dist=1.33 best=1.33 node=#5
+  [nav tick 160] robot 0 -> Sofa: dist=1.15 best=1.15 node=#5
+Robot 0 stalled (dist=1.15); switching to goal node #6 for Sofa
+  [nav tick 180] robot 0 -> Sofa: dist=2.92 best=2.92 node=#6
+  [nav tick 200] robot 0 -> Sofa: dist=3.14 best=2.92 node=#6
+Robot 0 stalled (dist=3.14); switching to goal node #7 for Sofa
+  [nav tick 220] robot 0 -> Sofa: dist=2.79 best=2.79 node=#7
+Robot 0 stalled (dist=2.79); switching to goal node #8 for Sofa
+  [nav tick 240] robot 0 -> Sofa: dist=2.20 best=2.20 node=#8
+  [nav tick 260] robot 0 -> Sofa: dist=2.07 best=2.07 node=#8
+Robot 0 stalled (dist=2.07); switching to goal node #9 for Sofa
+  [nav tick 280] robot 0 -> Sofa: dist=3.07 best=3.07 node=#9
+Robot 0 stalled (dist=3.29); switching to goal node #10 for Sofa
+  [nav tick 300] robot 0 -> Sofa: dist=1.14 best=1.14 node=#10
+  [nav tick 320] robot 0 -> Sofa: dist=1.14 best=1.14 node=#10
+Robot 0 stalled (dist=1.14); switching to goal node #11 for Sofa
+  [nav tick 340] robot 0 -> Sofa: dist=2.70 best=2.70 node=#11
+  [nav tick 360] robot 0 -> Sofa: dist=2.46 best=2.46 node=#11
+Robot 0 stalled (dist=2.46); switching to goal node #12 for Sofa
+  [nav tick 380] robot 0 -> Sofa: dist=1.52 best=1.52 node=#12
+NAV FAIL: robot 0 cannot reach Sofa after 12 goal nodes
+GoToObject(Sofa) completed with navigation failures: robot1
+Reached:  Sofa
+[{'name': 'Sofa', 'contains': ['Vase'], 'state': None}]
+['Vase'] Sofa Sofa_dcb895fb
+Vase Pillow|-04.28|+00.42|-01.74
+Vase RemoteControl|-04.29|+00.33|-02.66
+Vase Newspaper|-04.24|+00.34|-02.16
+1 2 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:1.0
+NAV_FAILURES:1 robot1->Sofa
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

@@ -1,0 +1,152 @@
+Going to  Mug|-03.38|+00.95|+03.27 {'x': -3.3805019855499268, 'y': 0.9970571398735046, 'z': 3.286325693130493}
+  [nav tick 0] robot 0 -> Mug: dist=2.80 best=2.80 node=#0
+  [nav tick 20] robot 0 -> Mug: dist=2.80 best=2.80 node=#0
+Robot 0 stalled (dist=2.80); switching to goal node #1 for Mug
+  [nav tick 40] robot 0 -> Mug: dist=2.33 best=2.33 node=#1
+  [nav tick 60] robot 0 -> Mug: dist=1.88 best=1.88 node=#1
+  [nav tick 80] robot 0 -> Mug: dist=1.40 best=1.40 node=#1
+Robot 0 stalled (dist=1.40); switching to goal node #2 for Mug
+  [nav tick 100] robot 0 -> Mug: dist=1.66 best=1.66 node=#2
+  [nav tick 120] robot 0 -> Mug: dist=1.69 best=1.66 node=#2
+Robot 0 stalled (dist=1.69); switching to goal node #3 for Mug
+  [nav tick 140] robot 0 -> Mug: dist=1.44 best=1.44 node=#3
+  [nav tick 160] robot 0 -> Mug: dist=1.33 best=1.33 node=#3
+Robot 0 stalled (dist=1.33); switching to goal node #4 for Mug
+  [nav tick 180] robot 0 -> Mug: dist=2.12 best=1.87 node=#4
+Robot 0 stalled (dist=2.12); switching to goal node #5 for Mug
+  [nav tick 200] robot 0 -> Mug: dist=1.87 best=1.87 node=#5
+  [nav tick 220] robot 0 -> Mug: dist=1.87 best=1.87 node=#5
+Robot 0 stalled (dist=1.87); switching to goal node #6 for Mug
+  [nav tick 240] robot 0 -> Mug: dist=1.09 best=1.09 node=#6
+Robot 0 stalled (dist=1.09); switching to goal node #7 for Mug
+  [nav tick 260] robot 0 -> Mug: dist=1.39 best=1.39 node=#7
+Robot 0 stalled (dist=1.63); switching to goal node #8 for Mug
+  [nav tick 280] robot 0 -> Mug: dist=1.09 best=1.09 node=#8
+  [nav tick 300] robot 0 -> Mug: dist=1.09 best=1.09 node=#8
+Robot 0 stalled (dist=1.09); switching to goal node #9 for Mug
+  [nav tick 320] robot 0 -> Mug: dist=1.39 best=1.39 node=#9
+  [nav tick 340] robot 0 -> Mug: dist=1.16 best=1.16 node=#9
+Robot 0 stalled (dist=1.16); switching to goal node #10 for Mug
+  [nav tick 360] robot 0 -> Mug: dist=1.95 best=1.95 node=#10
+Robot 0 stalled (dist=2.19); switching to goal node #11 for Mug
+  [nav tick 380] robot 0 -> Mug: dist=1.95 best=1.95 node=#11
+  [nav tick 400] robot 0 -> Mug: dist=1.95 best=1.95 node=#11
+Robot 0 stalled (dist=1.95); switching to goal node #12 for Mug
+  [nav tick 420] robot 0 -> Mug: dist=1.72 best=1.72 node=#12
+  [nav tick 440] robot 0 -> Mug: dist=1.50 best=1.50 node=#12
+NAV FAIL: robot 0 cannot reach Mug after 12 goal nodes
+GoToObject(Mug) completed with navigation failures: robot1
+Reached:  Mug
+PIcking:  Mug
+Picking Up  Mug|-03.38|+00.95|+03.27 {'x': -3.3805019855499268, 'y': 0.9970571398735046, 'z': 3.286325693130493}
+Going to  CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.5159554481506348, 'y': 1.1329848766326904, 'z': 3.2748570442199707}
+  [nav tick 0] robot 0 -> CoffeeMachine: dist=1.57 best=1.57 node=#0
+  [nav tick 20] robot 0 -> CoffeeMachine: dist=1.57 best=1.57 node=#0
+Robot 0 stalled (dist=1.57); switching to goal node #1 for CoffeeMachine
+  [nav tick 40] robot 0 -> CoffeeMachine: dist=1.46 best=1.32 node=#1
+Robot 0 stalled (dist=1.46); switching to goal node #2 for CoffeeMachine
+  [nav tick 60] robot 0 -> CoffeeMachine: dist=1.69 best=1.69 node=#2
+Robot 0 stalled (dist=1.69); switching to goal node #3 for CoffeeMachine
+  [nav tick 80] robot 0 -> CoffeeMachine: dist=1.44 best=1.44 node=#3
+  [nav tick 100] robot 0 -> CoffeeMachine: dist=1.33 best=1.33 node=#3
+Robot 0 stalled (dist=1.33); switching to goal node #4 for CoffeeMachine
+  [nav tick 120] robot 0 -> CoffeeMachine: dist=1.87 best=1.87 node=#4
+Robot 0 stalled (dist=1.96); switching to goal node #5 for CoffeeMachine
+  [nav tick 140] robot 0 -> CoffeeMachine: dist=1.19 best=1.19 node=#5
+  [nav tick 160] robot 0 -> CoffeeMachine: dist=1.19 best=1.19 node=#5
+Robot 0 stalled (dist=1.19); switching to goal node #6 for CoffeeMachine
+  [nav tick 180] robot 0 -> CoffeeMachine: dist=1.71 best=1.71 node=#6
+  [nav tick 200] robot 0 -> CoffeeMachine: dist=1.63 best=1.63 node=#6
+Robot 0 stalled (dist=1.63); switching to goal node #7 for CoffeeMachine
+  [nav tick 220] robot 0 -> CoffeeMachine: dist=1.39 best=1.39 node=#7
+Robot 0 stalled (dist=1.46); switching to goal node #8 for CoffeeMachine
+  [nav tick 240] robot 0 -> CoffeeMachine: dist=0.94 best=0.94 node=#8
+Robot 0 stalled (dist=0.94); switching to goal node #9 for CoffeeMachine
+  [nav tick 260] robot 0 -> CoffeeMachine: dist=1.22 best=1.22 node=#9
+  [nav tick 280] robot 0 -> CoffeeMachine: dist=1.16 best=1.16 node=#9
+  [nav tick 300] robot 0 -> CoffeeMachine: dist=1.16 best=1.16 node=#9
+Robot 0 stalled (dist=1.16); switching to goal node #10 for CoffeeMachine
+  [nav tick 320] robot 0 -> CoffeeMachine: dist=1.95 best=1.95 node=#10
+Robot 0 stalled (dist=2.00); switching to goal node #11 for CoffeeMachine
+  [nav tick 340] robot 0 -> CoffeeMachine: dist=1.76 best=1.76 node=#11
+Robot 0 stalled (dist=1.76); switching to goal node #12 for CoffeeMachine
+  [nav tick 360] robot 0 -> CoffeeMachine: dist=1.52 best=1.52 node=#12
+  [nav tick 380] robot 0 -> CoffeeMachine: dist=1.52 best=1.52 node=#12
+NAV FAIL: robot 0 cannot reach CoffeeMachine after 12 goal nodes
+GoToObject(CoffeeMachine) completed with navigation failures: robot1, robot1
+Reached:  CoffeeMachine
+Going to  CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.5159554481506348, 'y': 1.1329848766326904, 'z': 3.2748570442199707}
+  [nav tick 0] robot 0 -> CoffeeMachine: dist=3.20 best=3.20 node=#0
+  [nav tick 20] robot 0 -> CoffeeMachine: dist=3.20 best=3.20 node=#0
+Robot 0 stalled (dist=3.20); switching to goal node #1 for CoffeeMachine
+  [nav tick 40] robot 0 -> CoffeeMachine: dist=3.05 best=3.05 node=#1
+Robot 0 stalled (dist=3.05); switching to goal node #2 for CoffeeMachine
+  [nav tick 60] robot 0 -> CoffeeMachine: dist=3.01 best=3.01 node=#2
+Robot 0 stalled (dist=3.01); switching to goal node #3 for CoffeeMachine
+  [nav tick 80] robot 0 -> CoffeeMachine: dist=2.85 best=2.85 node=#3
+  [nav tick 100] robot 0 -> CoffeeMachine: dist=2.85 best=2.85 node=#3
+Robot 0 stalled (dist=2.85); switching to goal node #4 for CoffeeMachine
+  [nav tick 120] robot 0 -> CoffeeMachine: dist=3.01 best=3.01 node=#4
+Robot 0 stalled (dist=3.01); switching to goal node #5 for CoffeeMachine
+  [nav tick 140] robot 0 -> CoffeeMachine: dist=2.70 best=2.70 node=#5
+Robot 0 stalled (dist=2.70); switching to goal node #6 for CoffeeMachine
+  [nav tick 160] robot 0 -> CoffeeMachine: dist=2.83 best=2.83 node=#6
+  [nav tick 180] robot 0 -> CoffeeMachine: dist=2.83 best=2.83 node=#6
+Robot 0 stalled (dist=2.83); switching to goal node #7 for CoffeeMachine
+  [nav tick 200] robot 0 -> CoffeeMachine: dist=2.66 best=2.66 node=#7
+Robot 0 stalled (dist=2.66); switching to goal node #8 for CoffeeMachine
+  [nav tick 220] robot 0 -> CoffeeMachine: dist=2.57 best=2.57 node=#8
+Robot 0 stalled (dist=2.57); switching to goal node #9 for CoffeeMachine
+  [nav tick 240] robot 0 -> CoffeeMachine: dist=2.50 best=2.50 node=#9
+Robot 0 stalled (dist=2.50); switching to goal node #10 for CoffeeMachine
+  [nav tick 260] robot 0 -> CoffeeMachine: dist=2.85 best=2.85 node=#10
+  [nav tick 280] robot 0 -> CoffeeMachine: dist=2.85 best=2.85 node=#10
+Robot 0 stalled (dist=2.85); switching to goal node #11 for CoffeeMachine
+  [nav tick 300] robot 0 -> CoffeeMachine: dist=2.66 best=2.66 node=#11
+Robot 0 stalled (dist=2.66); switching to goal node #12 for CoffeeMachine
+  [nav tick 320] robot 0 -> CoffeeMachine: dist=2.47 best=2.47 node=#12
+NAV FAIL: robot 0 cannot reach CoffeeMachine after 12 goal nodes
+GoToObject(CoffeeMachine) completed with navigation failures: robot1, robot1, robot3
+Reached:  CoffeeMachine
+Switching On:  CoffeeMachine
+Going to  CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.55, 'y': 0.9, 'z': 3.27}
+  [nav tick 0] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=3.20 best=3.20 node=#0
+  [nav tick 20] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=3.20 best=3.20 node=#0
+Robot 0 stalled (dist=3.20); switching to goal node #1 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 40] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=3.05 best=3.05 node=#1
+Robot 0 stalled (dist=3.05); switching to goal node #2 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 60] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=3.01 best=3.01 node=#2
+Robot 0 stalled (dist=3.01); switching to goal node #3 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 80] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.85 best=2.85 node=#3
+  [nav tick 100] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.85 best=2.85 node=#3
+Robot 0 stalled (dist=2.85); switching to goal node #4 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 120] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=3.01 best=3.01 node=#4
+Robot 0 stalled (dist=3.01); switching to goal node #5 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 140] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.70 best=2.70 node=#5
+Robot 0 stalled (dist=2.70); switching to goal node #6 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 160] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.83 best=2.83 node=#6
+  [nav tick 180] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.83 best=2.83 node=#6
+Robot 0 stalled (dist=2.83); switching to goal node #7 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 200] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.66 best=2.66 node=#7
+Robot 0 stalled (dist=2.66); switching to goal node #8 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 220] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.57 best=2.57 node=#8
+Robot 0 stalled (dist=2.57); switching to goal node #9 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 240] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.50 best=2.50 node=#9
+Robot 0 stalled (dist=2.50); switching to goal node #10 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 260] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.85 best=2.85 node=#10
+  [nav tick 280] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.85 best=2.85 node=#10
+Robot 0 stalled (dist=2.85); switching to goal node #11 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 300] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.66 best=2.66 node=#11
+Robot 0 stalled (dist=2.66); switching to goal node #12 for CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 320] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=2.47 best=2.47 node=#12
+NAV FAIL: robot 0 cannot reach CoffeeMachine|-03.55|+00.90|+03.27 after 12 goal nodes
+GoToObject(CoffeeMachine|-03.55|+00.90|+03.27) completed with navigation failures: robot1, robot1, robot3, robot3
+Reached:  CoffeeMachine|-03.55|+00.90|+03.27
+[{'name': 'CoffeeMachine', 'contains': ['Mug'], 'state': None}, {'name': 'Mug', 'contains': [], 'state': 'HOT'}]
+['Mug'] CoffeeMachine CoffeeMachine_01e4672d
+Mug Mug|-03.38|+00.95|+03.27
+Mug Mug|-03.38|+00.95|+03.27
+2 2 2
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:1
+NAV_FAILURES:4 robot1->Mug; robot1->CoffeeMachine; robot3->CoffeeMachine; robot3->CoffeeMachine|-03.55|+00.90|+03.27
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

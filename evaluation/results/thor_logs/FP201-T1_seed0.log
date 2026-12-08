@@ -1,0 +1,124 @@
+Going to  Going to  Watch|-02.10|+00.73|-00.06 KeyChain|-00.27|+00.70|+03.13{'x': -2.1033382415771484, 'y': 0.7511289119720459, 'z': -0.05779290571808815} 
+{'x': -0.30121728777885437, 'y': 0.703854501247406, 'z': 3.134521961212158}
+  [nav tick 0] robot 0 -> Watch: dist=0.79 best=0.79 node=#0
+  [nav tick 0] robot 0 -> KeyChain: dist=4.37 best=4.37 node=#0
+  [nav tick 20] robot 0 -> Watch: dist=0.79 best=0.79 node=#0
+  [nav tick 20] robot 0 -> KeyChain: dist=4.37 best=4.37 node=#0
+Robot 0 stalled (dist=4.37); switching to goal node #1 for KeyChain
+Robot 0 stalled (dist=0.79); switching to goal node #1 for Watch
+  [nav tick 40] robot 0 -> KeyChain: dist=4.03 best=4.03 node=#1
+  [nav tick 40] robot 0 -> Watch: dist=1.03 best=1.03 node=#1
+Robot 0 stalled (dist=4.03); switching to goal node #2 for KeyChain
+Robot 0 stalled (dist=1.03); switching to goal node #2 for Watch
+  [nav tick 60] robot 0 -> KeyChain: dist=3.88 best=3.88 node=#2
+  [nav tick 60] robot 0 -> Watch: dist=0.41 best=0.41 node=#2
+  [nav tick 80] robot 0 -> KeyChain: dist=3.36 best=3.36 node=#2
+  [nav tick 80] robot 0 -> Watch: dist=0.41 best=0.41 node=#2
+Robot 0 stalled (dist=0.41); switching to goal node #3 for Watch
+Robot 0 arrived at goal for Watch (dist=0.17)
+Reached:  Watch
+PIcking:  Watch
+Picking Up  Watch|-02.10|+00.73|-00.06 {'x': -2.1033382415771484, 'y': 0.7511289119720459, 'z': -0.05779290571808815}
+Going to  Drawer|-00.31|+00.63|+03.37 {'x': -0.30530744791030884, 'y': 0.637383222579956, 'z': 3.369224786758423}
+  [nav tick 0] robot 0 -> Drawer: dist=2.90 best=2.90 node=#0
+  [nav tick 100] robot 0 -> KeyChain: dist=3.00 best=3.00 node=#2
+  [nav tick 20] robot 0 -> Drawer: dist=2.94 best=2.90 node=#0
+Robot 0 stalled (dist=3.08); switching to goal node #1 for Drawer
+  [nav tick 120] robot 0 -> KeyChain: dist=2.75 best=2.75 node=#2
+  [nav tick 40] robot 0 -> Drawer: dist=3.31 best=3.31 node=#1
+Robot 0 stalled (dist=3.31); switching to goal node #2 for Drawer
+  [nav tick 140] robot 0 -> KeyChain: dist=2.51 best=2.51 node=#2
+  [nav tick 60] robot 0 -> Drawer: dist=2.85 best=2.85 node=#2
+  [nav tick 160] robot 0 -> KeyChain: dist=2.02 best=2.02 node=#2
+Robot 0 stalled (dist=2.85); switching to goal node #3 for Drawer
+  [nav tick 80] robot 0 -> Drawer: dist=3.54 best=3.54 node=#3
+  [nav tick 180] robot 0 -> KeyChain: dist=1.54 best=1.54 node=#2
+  [nav tick 100] robot 0 -> Drawer: dist=3.54 best=3.54 node=#3
+Robot 0 stalled (dist=3.54); switching to goal node #4 for Drawer
+  [nav tick 200] robot 0 -> KeyChain: dist=1.06 best=1.06 node=#2
+  [nav tick 120] robot 0 -> Drawer: dist=2.77 best=2.77 node=#4
+Robot 0 stalled (dist=2.77); switching to goal node #5 for Drawer
+  [nav tick 220] robot 0 -> KeyChain: dist=0.82 best=0.82 node=#2
+  [nav tick 140] robot 0 -> Drawer: dist=4.01 best=3.86 node=#5
+  [nav tick 240] robot 0 -> KeyChain: dist=0.40 best=0.40 node=#2
+Robot 0 stalled (dist=4.01); switching to goal node #6 for Drawer
+  [nav tick 160] robot 0 -> Drawer: dist=2.80 best=2.80 node=#6
+Robot 0 arrived at goal for KeyChain (dist=0.15)
+Reached:  KeyChain
+PIcking:  KeyChain
+Picking Up  KeyChain|-00.27|+00.70|+03.13 {'x': -0.30121728777885437, 'y': 0.703854501247406, 'z': 3.134521961212158}
+Going to  Drawer|-00.31|+00.63|+03.37 {'x': -0.30530744791030884, 'y': 0.637383222579956, 'z': 3.369224786758423}
+  [nav tick 0] robot 0 -> Drawer: dist=0.36 best=0.36 node=#0
+Robot 0 arrived at goal for Drawer (dist=0.12)
+Reached:  Drawer
+Going to  Drawer|-00.31|+00.63|+03.37 {'x': -0.31, 'y': 0.63, 'z': 3.37}
+Robot 0 arrived at goal for Drawer|-00.31|+00.63|+03.37 (dist=0.12)
+Reached:  Drawer|-00.31|+00.63|+03.37
+  [nav tick 180] robot 0 -> Drawer: dist=2.80 best=2.80 node=#6
+Robot 0 stalled (dist=2.80); switching to goal node #7 for Drawer
+Going to  Drawer|-00.31|+00.63|+03.37 {'x': -0.31, 'y': 0.63, 'z': 3.37}
+Robot 0 arrived at goal for Drawer|-00.31|+00.63|+03.37 (dist=0.12)
+Reached:  Drawer|-00.31|+00.63|+03.37
+  [nav tick 200] robot 0 -> Drawer: dist=3.77 best=3.77 node=#7
+Robot 0 stalled (dist=3.77); switching to goal node #8 for Drawer
+  [nav tick 220] robot 0 -> Drawer: dist=2.57 best=2.57 node=#8
+Robot 0 stalled (dist=2.57); switching to goal node #9 for Drawer
+  [nav tick 240] robot 0 -> Drawer: dist=4.09 best=4.09 node=#9
+  [nav tick 260] robot 0 -> Drawer: dist=4.09 best=4.09 node=#9
+Robot 0 stalled (dist=4.09); switching to goal node #10 for Drawer
+  [nav tick 280] robot 0 -> Drawer: dist=2.38 best=2.38 node=#10
+Robot 0 stalled (dist=2.35); switching to goal node #11 for Drawer
+  [nav tick 300] robot 0 -> Drawer: dist=2.19 best=2.19 node=#11
+  [nav tick 320] robot 0 -> Drawer: dist=2.19 best=2.19 node=#11
+Robot 0 stalled (dist=2.19); switching to goal node #12 for Drawer
+  [nav tick 340] robot 0 -> Drawer: dist=3.87 best=3.87 node=#12
+NAV FAIL: robot 0 cannot reach Drawer after 12 goal nodes
+GoToObject(Drawer) completed with navigation failures: robot1
+Reached:  Drawer
+Going to  Drawer|-00.31|+00.63|+03.37 {'x': -0.31, 'y': 0.63, 'z': 3.37}
+  [nav tick 0] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=2.90 best=2.90 node=#0
+  [nav tick 20] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=2.94 best=2.90 node=#0
+Robot 0 stalled (dist=2.94); switching to goal node #1 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 40] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=3.17 best=3.17 node=#1
+Robot 0 stalled (dist=3.17); switching to goal node #2 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 60] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=2.71 best=2.71 node=#2
+Robot 0 stalled (dist=2.66); switching to goal node #3 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 80] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=3.38 best=3.38 node=#3
+  [nav tick 100] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=3.38 best=3.38 node=#3
+Robot 0 stalled (dist=3.38); switching to goal node #4 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 120] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=2.52 best=2.52 node=#4
+  [nav tick 140] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=2.09 best=2.09 node=#4
+  [nav tick 160] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=1.66 best=1.66 node=#4
+Robot 0 stalled (dist=1.66); switching to goal node #5 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 200] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=2.89 best=2.89 node=#5
+Robot 0 stalled (dist=2.89); switching to goal node #6 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 220] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=1.64 best=1.64 node=#6
+  [nav tick 240] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=1.41 best=1.41 node=#6
+  [nav tick 260] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=0.67 best=0.67 node=#6
+Robot 0 arrived at goal for Drawer|-00.31|+00.63|+03.37 (dist=0.18)
+Reached:  Drawer|-00.31|+00.63|+03.37
+Going to  Drawer|-00.31|+00.63|+03.37 {'x': -0.31, 'y': 0.63, 'z': 3.37}
+  [nav tick 0] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=0.68 best=0.68 node=#0
+  [nav tick 20] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=0.48 best=0.48 node=#0
+Robot 0 stalled (dist=0.48); switching to goal node #1 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 40] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=0.73 best=0.73 node=#1
+  [nav tick 60] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=0.80 best=0.73 node=#1
+Robot 0 stalled (dist=0.80); switching to goal node #2 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 80] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=0.31 best=0.31 node=#2
+Robot 0 stalled (dist=0.31); switching to goal node #3 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 100] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=1.05 best=1.05 node=#3
+  [nav tick 120] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=0.83 best=0.83 node=#3
+Robot 0 stalled (dist=0.83); switching to goal node #4 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 140] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=0.29 best=0.29 node=#4
+Robot 0 stalled (dist=0.29); switching to goal node #5 for Drawer|-00.31|+00.63|+03.37
+  [nav tick 180] robot 0 -> Drawer|-00.31|+00.63|+03.37: dist=1.10 best=1.10 node=#5
+Robot 0 stalled (dist=1.10); switching to goal node #6 for Drawer|-00.31|+00.63|+03.37
+Robot 0 arrived at goal for Drawer|-00.31|+00.63|+03.37 (dist=0.17)
+Reached:  Drawer|-00.31|+00.63|+03.37
+[{'name': 'Drawer', 'contains': ['Watch', 'KeyChain'], 'state': None}]
+['Watch', 'KeyChain'] Drawer Drawer_c561ea90
+['Watch', 'KeyChain'] Drawer Drawer_8801d035
+1 1 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:1
+NAV_FAILURES:1 robot1->Drawer
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

@@ -1,0 +1,28 @@
+Going to  Mug|+00.79|+00.66|+00.55 {'x': 0.7738498449325562, 'y': 0.7079668045043945, 'z': 0.5487093329429626}
+  [nav tick 0] robot 0 -> Mug: dist=2.02 best=2.02 node=#0
+  [nav tick 20] robot 0 -> Mug: dist=1.84 best=1.84 node=#0
+Robot 0 arrived at goal for Mug (dist=0.12)
+Reached:  Mug
+PIcking:  Mug
+Picking Up  Mug|+00.79|+00.66|+00.55 {'x': 0.7738498449325562, 'y': 0.7079668045043945, 'z': 0.5487093329429626}
+Going to  CoffeeMachine|+00.87|+00.87|-01.26 {'x': 0.8091155290603638, 'y': 1.0742864608764648, 'z': -1.2551820278167725}
+  [nav tick 0] robot 0 -> CoffeeMachine: dist=1.24 best=1.24 node=#0
+  [nav tick 20] robot 0 -> CoffeeMachine: dist=1.25 best=1.00 node=#0
+Robot 0 arrived at goal for CoffeeMachine (dist=0.05)
+Reached:  CoffeeMachine
+Going to  CoffeeMachine|+00.87|+00.87|-01.26 {'x': 0.87, 'y': 0.87, 'z': -1.26}
+Robot 0 arrived at goal for CoffeeMachine|+00.87|+00.87|-01.26 (dist=0.05)
+Reached:  CoffeeMachine|+00.87|+00.87|-01.26
+Going to  CoffeeMachine|+00.87|+00.87|-01.26 {'x': 0.87, 'y': 0.87, 'z': -1.26}
+Robot 0 arrived at goal for CoffeeMachine|+00.87|+00.87|-01.26 (dist=0.05)
+Reached:  CoffeeMachine|+00.87|+00.87|-01.26
+CoffeeMachine|+00.87|+00.87|-01.26 is not an Openable object
+CoffeeMachine|+00.87|+00.87|-01.26 is not an Openable object
+[{'name': 'CoffeeMachine', 'contains': ['Mug'], 'state': None}]
+['Mug'] CoffeeMachine CoffeeMachine_ecf5b2e4
+Mug Mug|+00.79|+00.66|+00.55
+Mug Mug|+00.79|+00.66|+00.55
+1 1 0
+SR:0, TC:1, GCR:1.0, Exec:0.5, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

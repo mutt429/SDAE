@@ -1,0 +1,22 @@
+Going to  Pillow|-03.15|+00.68|+03.42 {'x': -3.1460390090942383, 'y': 0.672443151473999, 'z': 3.419931173324585}
+  [nav tick 0] robot 0 -> Pillow: dist=4.37 best=4.37 node=#0
+  [nav tick 20] robot 0 -> Pillow: dist=4.30 best=4.30 node=#0
+  [nav tick 40] robot 0 -> Pillow: dist=3.59 best=3.59 node=#0
+  [nav tick 60] robot 0 -> Pillow: dist=2.85 best=2.85 node=#0
+  [nav tick 80] robot 0 -> Pillow: dist=2.71 best=2.71 node=#0
+Robot 0 stalled (dist=2.91); switching to goal node #1 for Pillow
+  [nav tick 100] robot 0 -> Pillow: dist=2.69 best=2.69 node=#1
+  [nav tick 120] robot 0 -> Pillow: dist=2.35 best=2.35 node=#1
+  [nav tick 140] robot 0 -> Pillow: dist=2.09 best=2.09 node=#1
+  [nav tick 160] robot 0 -> Pillow: dist=1.62 best=1.62 node=#1
+  [nav tick 180] robot 0 -> Pillow: dist=1.13 best=1.13 node=#1
+  [nav tick 200] robot 0 -> Pillow: dist=0.39 best=0.39 node=#1
+Robot 0 arrived at goal for Pillow (dist=0.15)
+Reached:  Pillow
+PIcking:  Pillow
+Picking Up  Pillow|-03.15|+00.68|+03.42 {'x': -3.1460390090942383, 'y': 0.672443151473999, 'z': 3.419931173324585}
+[{'name': 'Pillow', 'contains': [], 'state': 'PICKED'}]
+1 1 1
+SR:1, TC:1, GCR:1.0, Exec:1.0, RU:1
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

@@ -1,0 +1,51 @@
+Going to  Laptop|-01.70|+00.68|+01.66 {'x': -1.6961119174957275, 'y': 0.823032021522522, 'z': 1.655299186706543}
+  [nav tick 0] robot 0 -> Laptop: dist=1.50 best=1.50 node=#0
+  [nav tick 20] robot 0 -> Laptop: dist=1.32 best=1.32 node=#0
+  [nav tick 40] robot 0 -> Laptop: dist=1.14 best=1.14 node=#0
+  [nav tick 60] robot 0 -> Laptop: dist=0.74 best=0.72 node=#0
+  [nav tick 80] robot 0 -> Laptop: dist=0.50 best=0.50 node=#0
+Robot 0 arrived at goal for Laptop (dist=0.10)
+Reached:  Laptop
+Going to  Laptop|-01.70|+00.68|+01.66 {'x': -1.7, 'y': 0.68, 'z': 1.66}
+Robot 0 arrived at goal for Laptop|-01.70|+00.68|+01.66 (dist=0.10)
+Reached:  Laptop|-01.70|+00.68|+01.66
+Going to  Laptop|-01.70|+00.68|+01.66 {'x': -1.6961119174957275, 'y': 0.823032021522522, 'z': 1.655299186706543}
+  [nav tick 0] robot 0 -> Laptop: dist=2.51 best=2.51 node=#0
+  [nav tick 20] robot 0 -> Laptop: dist=2.51 best=2.51 node=#0
+Robot 0 stalled (dist=2.51); switching to goal node #1 for Laptop
+  [nav tick 40] robot 0 -> Laptop: dist=2.80 best=2.80 node=#1
+Robot 0 stalled (dist=2.80); switching to goal node #2 for Laptop
+  [nav tick 60] robot 0 -> Laptop: dist=2.00 best=2.00 node=#2
+Robot 0 stalled (dist=2.00); switching to goal node #3 for Laptop
+  [nav tick 80] robot 0 -> Laptop: dist=2.25 best=2.25 node=#3
+  [nav tick 100] robot 0 -> Laptop: dist=2.25 best=2.25 node=#3
+Robot 0 stalled (dist=2.25); switching to goal node #4 for Laptop
+  [nav tick 120] robot 0 -> Laptop: dist=1.75 best=1.75 node=#4
+Robot 0 stalled (dist=1.75); switching to goal node #5 for Laptop
+  [nav tick 140] robot 0 -> Laptop: dist=2.76 best=2.76 node=#5
+Robot 0 stalled (dist=2.76); switching to goal node #6 for Laptop
+  [nav tick 160] robot 0 -> Laptop: dist=3.09 best=3.09 node=#6
+  [nav tick 180] robot 0 -> Laptop: dist=3.09 best=3.09 node=#6
+Robot 0 stalled (dist=3.09); switching to goal node #7 for Laptop
+  [nav tick 200] robot 0 -> Laptop: dist=1.76 best=1.76 node=#7
+  [nav tick 220] robot 0 -> Laptop: dist=0.79 best=0.79 node=#7
+Robot 0 arrived at goal for Laptop (dist=0.11)
+Reached:  Laptop
+Switching On:  Laptop
+Going to  Laptop|-01.70|+00.68|+01.66 {'x': -1.7, 'y': 0.68, 'z': 1.66}
+  [nav tick 0] robot 0 -> Laptop|-01.70|+00.68|+01.66: dist=0.34 best=0.34 node=#0
+  [nav tick 20] robot 0 -> Laptop|-01.70|+00.68|+01.66: dist=0.43 best=0.25 node=#0
+Robot 0 stalled (dist=0.43); switching to goal node #1 for Laptop|-01.70|+00.68|+01.66
+  [nav tick 40] robot 0 -> Laptop|-01.70|+00.68|+01.66: dist=0.38 best=0.38 node=#1
+  [nav tick 60] robot 0 -> Laptop|-01.70|+00.68|+01.66: dist=0.38 best=0.38 node=#1
+Robot 0 stalled (dist=0.38); switching to goal node #2 for Laptop|-01.70|+00.68|+01.66
+  [nav tick 80] robot 0 -> Laptop|-01.70|+00.68|+01.66: dist=0.90 best=0.66 node=#2
+Robot 0 stalled (dist=0.90); switching to goal node #3 for Laptop|-01.70|+00.68|+01.66
+  [nav tick 100] robot 0 -> Laptop|-01.70|+00.68|+01.66: dist=0.40 best=0.40 node=#3
+Robot 0 arrived at goal for Laptop|-01.70|+00.68|+01.66 (dist=0.20)
+Reached:  Laptop|-01.70|+00.68|+01.66
+[{'name': 'Laptop', 'contains': [], 'state': 'OPENED'}, {'name': 'Laptop', 'contains': [], 'state': 'ON'}]
+2 2 1
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

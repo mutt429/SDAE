@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP303-T1/executable_plan.py", line 729, in <module>
+    turn_on_laptop()
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP303-T1/executable_plan.py", line 724, in turn_on_laptop
+    GoToObject('Laptop')
+TypeError: GoToObject() missing 1 required positional argument: 'dest_obj'

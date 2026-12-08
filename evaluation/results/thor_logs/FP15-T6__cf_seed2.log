@@ -1,0 +1,53 @@
+Going to  Going to  Mug|-03.38|+00.95|+03.27 CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.3805923461914062, 'y': 0.9970575571060181, 'z': 3.2863402366638184}
+{'x': -3.5159666538238525, 'y': 1.1329877376556396, 'z': 3.2748570442199707}  [nav tick 0] robot 0 -> Mug: dist=2.50 best=2.50 node=#0
+
+  [nav tick 0] robot 0 -> CoffeeMachine: dist=1.95 best=1.95 node=#0
+  [nav tick 20] robot 0 -> Mug: dist=2.50 best=2.50 node=#0
+  [nav tick 20] robot 0 -> CoffeeMachine: dist=1.95 best=1.95 node=#0
+Robot 0 stalled (dist=2.50); switching to goal node #1 for Mug
+Robot 0 stalled (dist=1.95); switching to goal node #1 for CoffeeMachine
+  [nav tick 40] robot 0 -> Mug: dist=2.25 best=2.25 node=#1
+  [nav tick 40] robot 0 -> CoffeeMachine: dist=1.80 best=1.80 node=#1
+Robot 0 stalled (dist=1.80); switching to goal node #2 for CoffeeMachineRobot 0 stalled (dist=2.25); switching to goal node #2 for Mug
+
+  [nav tick 60] robot 0 -> Mug: dist=2.51 best=2.51 node=#2  [nav tick 60] robot 0 -> CoffeeMachine: dist=1.77 best=1.77 node=#2
+
+  [nav tick 80] robot 0 -> CoffeeMachine: dist=1.52 best=1.52 node=#2  [nav tick 80] robot 0 -> Mug: dist=2.27 best=2.27 node=#2
+
+  [nav tick 100] robot 0 -> Mug: dist=2.02 best=2.02 node=#2
+  [nav tick 100] robot 0 -> CoffeeMachine: dist=0.78 best=0.78 node=#2
+  [nav tick 120] robot 0 -> Mug: dist=1.80 best=1.80 node=#2
+  [nav tick 120] robot 0 -> CoffeeMachine: dist=0.30 best=0.30 node=#2
+Robot 0 arrived at goal for CoffeeMachine (dist=0.07)
+Reached:  CoffeeMachine
+Switching On:  CoffeeMachine
+Going to  CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.55, 'y': 0.9, 'z': 3.27}
+  [nav tick 0] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=0.32 best=0.32 node=#0
+  [nav tick 140] robot 0 -> Mug: dist=1.55 best=1.55 node=#2
+  [nav tick 20] robot 0 -> CoffeeMachine|-03.55|+00.90|+03.27: dist=0.32 best=0.32 node=#0
+  [nav tick 160] robot 0 -> Mug: dist=1.31 best=1.31 node=#2
+Robot 0 stalled (dist=0.32); switching to goal node #1 for CoffeeMachine|-03.55|+00.90|+03.27
+Robot 0 arrived at goal for CoffeeMachine|-03.55|+00.90|+03.27 (dist=0.24)
+Reached:  CoffeeMachine|-03.55|+00.90|+03.27
+  [nav tick 180] robot 0 -> Mug: dist=0.81 best=0.81 node=#2
+  [nav tick 200] robot 0 -> Mug: dist=0.57 best=0.57 node=#2
+Robot 0 stalled (dist=0.57); switching to goal node #3 for Mug
+Robot 0 arrived at goal for Mug (dist=0.10)
+Reached:  Mug
+PIcking:  Mug
+Picking Up  Mug|-03.38|+00.95|+03.27 {'x': -3.3805923461914062, 'y': 0.9970575571060181, 'z': 3.2863402366638184}
+Going to  CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.5159666538238525, 'y': 1.1329877376556396, 'z': 3.2748570442199707}
+  [nav tick 0] robot 0 -> CoffeeMachine: dist=0.43 best=0.43 node=#0
+  [nav tick 20] robot 0 -> CoffeeMachine: dist=0.43 best=0.43 node=#0
+Robot 0 stalled (dist=0.43); switching to goal node #1 for CoffeeMachine
+  [nav tick 40] robot 0 -> CoffeeMachine: dist=0.27 best=0.27 node=#1
+Robot 0 arrived at goal for CoffeeMachine (dist=0.04)
+Reached:  CoffeeMachine
+[{'name': 'CoffeeMachine', 'contains': ['Mug'], 'state': None}, {'name': 'Mug', 'contains': [], 'state': 'HOT'}]
+['Mug'] CoffeeMachine CoffeeMachine_01e4672d
+Mug Mug|-03.38|+00.95|+03.27
+Mug Mug|-03.38|+00.95|+03.27
+2 2 0
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

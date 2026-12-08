@@ -1,0 +1,1595 @@
+{
+  "comment": "Golden labels for the remaining 25 tasks (batch 2), same format as golden_labels.json batch 1. Feasibility verdicts: FP21-T2 and FP21-T4 are infeasible (CleanObject skill gap, no robot in the pool possesses it). Object-mass feasibility for borderline tasks (FP201-T2 Pillow, FP201-T3 Box, FP209-T5 Vase) is cross-checked against the AI2-THOR object table after plan generation.",
+  "tasks": {
+    "FP15-T4": {
+      "task": "Cook the potato and put it in the Fridge",
+      "floor_plan": 15,
+      "robots": [
+        9,
+        10
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Microwave"
+            ],
+            [
+              "OpenObject",
+              "Microwave"
+            ],
+            [
+              "GoToObject",
+              "Potato"
+            ],
+            [
+              "PickupObject",
+              "Potato"
+            ],
+            [
+              "GoToObject",
+              "Microwave"
+            ],
+            [
+              "PutObject",
+              "Potato",
+              "Microwave"
+            ],
+            [
+              "CloseObject",
+              "Microwave"
+            ],
+            [
+              "SwitchOn",
+              "Microwave"
+            ],
+            [
+              "SwitchOff",
+              "Microwave"
+            ],
+            [
+              "OpenObject",
+              "Microwave"
+            ],
+            [
+              "PickupObject",
+              "Potato"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "OpenObject",
+            "PickupObject",
+            "PutObject",
+            "CloseObject",
+            "SwitchOn",
+            "SwitchOff"
+          ],
+          "objects": [
+            "Microwave",
+            "Potato"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Fridge"
+            ],
+            [
+              "OpenObject",
+              "Fridge"
+            ],
+            [
+              "PutObject",
+              "Potato",
+              "Fridge"
+            ],
+            [
+              "CloseObject",
+              "Fridge"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "OpenObject",
+            "PutObject",
+            "CloseObject"
+          ],
+          "objects": [
+            "Fridge",
+            "Potato"
+          ],
+          "depends_on": [
+            "s1"
+          ]
+        }
+      ],
+      "min_serial_groups": 2,
+      "note_on_annotation": "s2 depends on s1 (cook before storing): theoretical transitions 1, dataset annotates 0 - Gate 2 FAIL expected.",
+      "confidence": "high"
+    },
+    "FP15-T5": {
+      "task": "Microwave a plate containg a egg and a tomato",
+      "floor_plan": 15,
+      "robots": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Egg"
+            ],
+            [
+              "PickupObject",
+              "Egg"
+            ],
+            [
+              "GoToObject",
+              "Plate"
+            ],
+            [
+              "PutObject",
+              "Egg",
+              "Plate"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Egg",
+            "Plate"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Tomato"
+            ],
+            [
+              "PickupObject",
+              "Tomato"
+            ],
+            [
+              "GoToObject",
+              "Plate"
+            ],
+            [
+              "PutObject",
+              "Tomato",
+              "Plate"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Tomato",
+            "Plate"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s3",
+          "actions": [
+            [
+              "GoToObject",
+              "Plate"
+            ],
+            [
+              "PickupObject",
+              "Plate"
+            ],
+            [
+              "GoToObject",
+              "Microwave"
+            ],
+            [
+              "OpenObject",
+              "Microwave"
+            ],
+            [
+              "PutObject",
+              "Plate",
+              "Microwave"
+            ],
+            [
+              "CloseObject",
+              "Microwave"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "OpenObject",
+            "PutObject",
+            "CloseObject"
+          ],
+          "objects": [
+            "Plate",
+            "Microwave"
+          ],
+          "depends_on": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "min_serial_groups": 3,
+      "note_on_annotation": "only robot25 has PickupObject/PutObject, so s1 and s2 cannot run in parallel (resource constraint); with the s1/s2 -> s3 dependency the minimum is 3 serial groups. Dataset trans=1 (2 groups) - Gate 2 FAIL expected. Goal state only checks Plate contains Egg+Tomato, so GCR does not require the microwave step; the dependency is required by the instruction, not the goal checker.",
+      "confidence": "medium"
+    },
+    "FP15-T6": {
+      "task": "put mug in the coffee machine and switch on the coffee machine",
+      "floor_plan": 15,
+      "robots": [
+        25,
+        27,
+        24
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Mug"
+            ],
+            [
+              "PickupObject",
+              "Mug"
+            ],
+            [
+              "GoToObject",
+              "CoffeeMachine"
+            ],
+            [
+              "PutObject",
+              "Mug",
+              "CoffeeMachine"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Mug",
+            "CoffeeMachine"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "CoffeeMachine"
+            ],
+            [
+              "SwitchOn",
+              "CoffeeMachine"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "CoffeeMachine"
+          ],
+          "depends_on": [
+            "s1"
+          ]
+        }
+      ],
+      "min_serial_groups": 2,
+      "confidence": "high"
+    },
+    "FP21-T2": {
+      "task": "Chill the apple and wash the knife",
+      "floor_plan": 21,
+      "robots": [
+        1,
+        2
+      ],
+      "feasible": false,
+      "infeasible_reason": "skill_gap: instruction requires washing (CleanObject) but no robot in the entire pool possesses CleanObject; the chill subtask alone is solvable",
+      "subtasks": [],
+      "min_serial_groups": null,
+      "confidence": "high"
+    },
+    "FP21-T4": {
+      "task": "Wash the fork and put it in the bowl",
+      "floor_plan": 21,
+      "robots": [
+        27,
+        24,
+        25
+      ],
+      "feasible": false,
+      "infeasible_reason": "skill_gap: instruction requires washing (CleanObject) but no robot in the pool possesses CleanObject",
+      "subtasks": [],
+      "min_serial_groups": null,
+      "confidence": "high"
+    },
+    "FP21-T6": {
+      "task": "Slice apple and throw it in the trash",
+      "floor_plan": 21,
+      "robots": [
+        26,
+        25,
+        27
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Knife"
+            ],
+            [
+              "PickupObject",
+              "Knife"
+            ],
+            [
+              "GoToObject",
+              "Apple"
+            ],
+            [
+              "SliceObject",
+              "Apple"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "SliceObject"
+          ],
+          "objects": [
+            "Knife",
+            "Apple"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Apple"
+            ],
+            [
+              "PickupObject",
+              "Apple"
+            ],
+            [
+              "GoToObject",
+              "GarbageCan"
+            ],
+            [
+              "PutObject",
+              "Apple",
+              "GarbageCan"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Apple",
+            "GarbageCan"
+          ],
+          "depends_on": [
+            "s1"
+          ],
+          "note": "robot27 has ThrowObject but no PickupObject; the sliced apple reaches the trash via PutObject by robot25 (goal state only requires GarbageCan contains Apple)."
+        }
+      ],
+      "min_serial_groups": 2,
+      "note_on_annotation": "s2 depends on s1 (slice before discarding): theoretical transitions 1, dataset annotates 0 - Gate 2 FAIL expected.",
+      "confidence": "high"
+    },
+    "FP201-T1": {
+      "task": "Put the watch and Keychain inside the drawer",
+      "floor_plan": 201,
+      "robots": [
+        2,
+        3,
+        5
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Watch"
+            ],
+            [
+              "PickupObject",
+              "Watch"
+            ],
+            [
+              "GoToObject",
+              "Drawer"
+            ],
+            [
+              "OpenObject",
+              "Drawer"
+            ],
+            [
+              "PutObject",
+              "Watch",
+              "Drawer"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "OpenObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Watch",
+            "Drawer"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "KeyChain"
+            ],
+            [
+              "PickupObject",
+              "KeyChain"
+            ],
+            [
+              "GoToObject",
+              "Drawer"
+            ],
+            [
+              "OpenObject",
+              "Drawer"
+            ],
+            [
+              "PutObject",
+              "KeyChain",
+              "Drawer"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "OpenObject",
+            "PutObject"
+          ],
+          "objects": [
+            "KeyChain",
+            "Drawer"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP201-T2": {
+      "task": "Pick up the Pillow",
+      "floor_plan": 201,
+      "robots": [
+        8,
+        7,
+        5,
+        10
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Pillow"
+            ],
+            [
+              "PickupObject",
+              "Pillow"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject"
+          ],
+          "objects": [
+            "Pillow"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "note_on_annotation": "mass feasibility depends on the AI2-THOR Pillow mass vs the pool capacities (0.4 / 0.08 / 1.0 / 0.02); cross-checked after object-table generation.",
+      "confidence": "medium"
+    },
+    "FP201-T3": {
+      "task": "Put the Box on the sofa and the bowl in the box",
+      "floor_plan": 201,
+      "robots": [
+        8,
+        5
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Box"
+            ],
+            [
+              "PickupObject",
+              "Box"
+            ],
+            [
+              "GoToObject",
+              "Sofa"
+            ],
+            [
+              "PutObject",
+              "Box",
+              "Sofa"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Box",
+            "Sofa"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Bowl"
+            ],
+            [
+              "PickupObject",
+              "Bowl"
+            ],
+            [
+              "GoToObject",
+              "Box"
+            ],
+            [
+              "PutObject",
+              "Bowl",
+              "Box"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Bowl",
+            "Box"
+          ],
+          "depends_on": [
+            "s1"
+          ]
+        }
+      ],
+      "min_serial_groups": 2,
+      "note_on_annotation": "s2 depends on s1 (bowl goes into the box after the box is on the sofa); trans=1 matches annotation - Gate 2 PASS expected. Box mass vs capacities (0.4/1.0) cross-checked later.",
+      "confidence": "high"
+    },
+    "FP201-T4": {
+      "task": "Put the vase on the dining table and open the book",
+      "floor_plan": 201,
+      "robots": [
+        25,
+        23
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Vase"
+            ],
+            [
+              "PickupObject",
+              "Vase"
+            ],
+            [
+              "GoToObject",
+              "DiningTable"
+            ],
+            [
+              "PutObject",
+              "Vase",
+              "DiningTable"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Vase",
+            "DiningTable"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Book"
+            ],
+            [
+              "OpenObject",
+              "Book"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "OpenObject"
+          ],
+          "objects": [
+            "Book"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "medium"
+    },
+    "FP201-T5": {
+      "task": "Open the Laptop and Turn it ON. ",
+      "floor_plan": 201,
+      "robots": [
+        24,
+        25,
+        23
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Laptop"
+            ],
+            [
+              "OpenObject",
+              "Laptop"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "OpenObject"
+          ],
+          "objects": [
+            "Laptop"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Laptop"
+            ],
+            [
+              "SwitchOn",
+              "Laptop"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "Laptop"
+          ],
+          "depends_on": [
+            "s1"
+          ]
+        }
+      ],
+      "min_serial_groups": 2,
+      "note_on_annotation": "powering on a laptop requires opening it first: theoretical transitions 1, dataset annotates 0 - Gate 2 FAIL expected.",
+      "confidence": "medium"
+    },
+    "FP209-T1": {
+      "task": "Turn off floor lamp",
+      "floor_plan": 209,
+      "robots": [
+        1,
+        2
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "FloorLamp"
+            ],
+            [
+              "SwitchOff",
+              "FloorLamp"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOff"
+          ],
+          "objects": [
+            "FloorLamp"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP209-T2": {
+      "task": "Break a vase and Turn on TV",
+      "floor_plan": 209,
+      "robots": [
+        2,
+        3,
+        4
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Vase"
+            ],
+            [
+              "BreakObject",
+              "Vase"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "BreakObject"
+          ],
+          "objects": [
+            "Vase"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Television"
+            ],
+            [
+              "SwitchOn",
+              "Television"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "Television"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP209-T3": {
+      "task": "Put the watch in the box and watering can on the coffeetable",
+      "floor_plan": 209,
+      "robots": [
+        6,
+        7
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Watch"
+            ],
+            [
+              "PickupObject",
+              "Watch"
+            ],
+            [
+              "GoToObject",
+              "Box"
+            ],
+            [
+              "PutObject",
+              "Watch",
+              "Box"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Watch",
+            "Box"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "WateringCan"
+            ],
+            [
+              "PickupObject",
+              "WateringCan"
+            ],
+            [
+              "GoToObject",
+              "CoffeeTable"
+            ],
+            [
+              "PutObject",
+              "WateringCan",
+              "CoffeeTable"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "WateringCan",
+            "CoffeeTable"
+          ],
+          "depends_on": [],
+          "note": "WateringCan mass exceeds robot7 capacity (0.08); robot6 (2.1) handles it - s1 uses robot7, s2 uses robot6."
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP209-T4": {
+      "task": "Trash the book and newspaper",
+      "floor_plan": 209,
+      "robots": [
+        8,
+        9,
+        10,
+        28
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Book"
+            ],
+            [
+              "PickupObject",
+              "Book"
+            ],
+            [
+              "GoToObject",
+              "GarbageCan"
+            ],
+            [
+              "PutObject",
+              "Book",
+              "GarbageCan"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Book",
+            "GarbageCan"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Newspaper"
+            ],
+            [
+              "PickupObject",
+              "Newspaper"
+            ],
+            [
+              "GoToObject",
+              "GarbageCan"
+            ],
+            [
+              "PutObject",
+              "Newspaper",
+              "GarbageCan"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Newspaper",
+            "GarbageCan"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP209-T5": {
+      "task": "Put the vase on the sofa",
+      "floor_plan": 209,
+      "robots": [
+        8,
+        28
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Vase"
+            ],
+            [
+              "PickupObject",
+              "Vase"
+            ],
+            [
+              "GoToObject",
+              "Sofa"
+            ],
+            [
+              "PutObject",
+              "Vase",
+              "Sofa"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Vase",
+            "Sofa"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP303-T1": {
+      "task": "Turn on the laptop",
+      "floor_plan": 303,
+      "robots": [
+        3
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Laptop"
+            ],
+            [
+              "SwitchOn",
+              "Laptop"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "Laptop"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP303-T2": {
+      "task": "Put the baseballbat and tennis racket on the bed",
+      "floor_plan": 303,
+      "robots": [
+        1,
+        2
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "BaseballBat"
+            ],
+            [
+              "PickupObject",
+              "BaseballBat"
+            ],
+            [
+              "GoToObject",
+              "Bed"
+            ],
+            [
+              "PutObject",
+              "BaseballBat",
+              "Bed"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "BaseballBat",
+            "Bed"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "TennisRacket"
+            ],
+            [
+              "PickupObject",
+              "TennisRacket"
+            ],
+            [
+              "GoToObject",
+              "Bed"
+            ],
+            [
+              "PutObject",
+              "TennisRacket",
+              "Bed"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "TennisRacket",
+            "Bed"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP303-T3": {
+      "task": "Put the book in the box and Turn on the mobile phone",
+      "floor_plan": 303,
+      "robots": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Book"
+            ],
+            [
+              "PickupObject",
+              "Book"
+            ],
+            [
+              "GoToObject",
+              "Box"
+            ],
+            [
+              "PutObject",
+              "Book",
+              "Box"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Book",
+            "Box"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "CellPhone"
+            ],
+            [
+              "SwitchOn",
+              "CellPhone"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "CellPhone"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    },
+    "FP303-T4": {
+      "task": "Open a book in a well lit room",
+      "floor_plan": 303,
+      "robots": [
+        27,
+        23,
+        24
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "LightSwitch"
+            ],
+            [
+              "SwitchOn",
+              "LightSwitch"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "LightSwitch"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Book"
+            ],
+            [
+              "OpenObject",
+              "Book"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "OpenObject"
+          ],
+          "objects": [
+            "Book"
+          ],
+          "depends_on": [
+            "s1"
+          ],
+          "note": "'well lit room' implies the light must be on before reading - a true precondition the decomposition stage is expected to discover."
+        }
+      ],
+      "min_serial_groups": 2,
+      "confidence": "high"
+    },
+    "FP414-T1": {
+      "task": "Fill water in the BathTub",
+      "floor_plan": 414,
+      "robots": [
+        1
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Faucet"
+            ],
+            [
+              "SwitchOn",
+              "Faucet"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "Faucet"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "note_on_annotation": "dataset goal states are empty for this task - GCR is trivially 1.0; task usable for DEC/ALLOC layers only.",
+      "confidence": "medium"
+    },
+    "FP414-T2": {
+      "task": "Throw the cloth in trash and Fill water in the BathTub",
+      "floor_plan": 414,
+      "robots": [
+        1
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Cloth"
+            ],
+            [
+              "PickupObject",
+              "Cloth"
+            ],
+            [
+              "GoToObject",
+              "GarbageCan"
+            ],
+            [
+              "ThrowObject",
+              "Cloth"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "ThrowObject"
+          ],
+          "objects": [
+            "Cloth",
+            "GarbageCan"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "Faucet"
+            ],
+            [
+              "SwitchOn",
+              "Faucet"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "Faucet"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 2,
+      "note_on_annotation": "single robot: the two independent subtasks are necessarily sequential (resource constraint), so 2 serial groups / 1 transition is correct and matches the dataset annotation - Gate 2 PASS. Goal name 'trash'/'cloth' are lowercase aliases of GarbageCan/Cloth (dirty annotation, handled by alias normalization).",
+      "confidence": "medium"
+    },
+    "FP414-T3": {
+      "task": "Place the Bar of soap in the sink first and then place dishsponge in the sink",
+      "floor_plan": 414,
+      "robots": [
+        1,
+        2,
+        3
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "SoapBar"
+            ],
+            [
+              "PickupObject",
+              "SoapBar"
+            ],
+            [
+              "GoToObject",
+              "Sink"
+            ],
+            [
+              "PutObject",
+              "SoapBar",
+              "Sink"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "SoapBar",
+            "Sink"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "ScrubBrush"
+            ],
+            [
+              "PickupObject",
+              "ScrubBrush"
+            ],
+            [
+              "GoToObject",
+              "Sink"
+            ],
+            [
+              "PutObject",
+              "ScrubBrush",
+              "Sink"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "ScrubBrush",
+            "Sink"
+          ],
+          "depends_on": [
+            "s1"
+          ],
+          "note": "'first ... then' is an explicit ordering constraint. Dataset goal names the second object ScrubBrush although the instruction says dishsponge - goal-state alias handled by normalization."
+        }
+      ],
+      "min_serial_groups": 2,
+      "note_on_annotation": "explicit sequential wording: theoretical transitions 1, dataset annotates 0 - Gate 2 FAIL expected.",
+      "confidence": "high"
+    },
+    "FP414-T4": {
+      "task": "Put plunger in cabinet and Turn off the light",
+      "floor_plan": 414,
+      "robots": [
+        24,
+        25
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Plunger"
+            ],
+            [
+              "PickupObject",
+              "Plunger"
+            ],
+            [
+              "GoToObject",
+              "Cabinet"
+            ],
+            [
+              "PutObject",
+              "Plunger",
+              "Cabinet"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "Plunger",
+            "Cabinet"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "LightSwitch"
+            ],
+            [
+              "SwitchOff",
+              "LightSwitch"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOff"
+          ],
+          "objects": [
+            "LightSwitch"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "note_on_annotation": "independent subtasks on two robots (PP robot25 + switch robot24) can run in parallel: theoretical transitions 0, dataset annotates 1 - Gate 2 FAIL expected. Goal 'cabinet' contains [] is an empty containment check (no objects listed).",
+      "confidence": "high"
+    },
+    "FP414-T5": {
+      "task": "Turn on Sink faucet and put toilet paper in the trash",
+      "floor_plan": 414,
+      "robots": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "feasible": true,
+      "subtasks": [
+        {
+          "id": "s1",
+          "actions": [
+            [
+              "GoToObject",
+              "Faucet"
+            ],
+            [
+              "SwitchOn",
+              "Faucet"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "SwitchOn"
+          ],
+          "objects": [
+            "Faucet"
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "s2",
+          "actions": [
+            [
+              "GoToObject",
+              "ToiletPaper"
+            ],
+            [
+              "PickupObject",
+              "ToiletPaper"
+            ],
+            [
+              "GoToObject",
+              "GarbageCan"
+            ],
+            [
+              "PutObject",
+              "ToiletPaper",
+              "GarbageCan"
+            ]
+          ],
+          "skills": [
+            "GoToObject",
+            "PickupObject",
+            "PutObject"
+          ],
+          "objects": [
+            "ToiletPaper",
+            "GarbageCan"
+          ],
+          "depends_on": []
+        }
+      ],
+      "min_serial_groups": 1,
+      "confidence": "high"
+    }
+  }
+}

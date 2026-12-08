@@ -1,0 +1,27 @@
+Going to  GOBJECT NOT FOUND: UnicornObject
+LightSwitch|-00.64|+01.15|+00.50 GOBJECT NOT FOUND: UnicornObject
+{'x': -0.6380000114440918, 'y': 1.149999976158142, 'z': 0.4897604286670685}
+  [nav tick 0] robot 0 -> LightSwitch: dist=1.46 best=1.46 node=#0
+  [nav tick 20] robot 0 -> LightSwitch: dist=0.79 best=0.79 node=#0
+  [nav tick 40] robot 0 -> LightSwitch: dist=0.42 best=0.38 node=#0
+Robot 0 stalled (dist=0.41); switching to goal node #1 for LightSwitch
+  [nav tick 60] robot 0 -> LightSwitch: dist=0.56 best=0.56 node=#1
+  [nav tick 80] robot 0 -> LightSwitch: dist=0.45 best=0.45 node=#1
+Robot 0 stalled (dist=0.56); switching to goal node #2 for LightSwitch
+Robot 0 arrived at goal for LightSwitch (dist=0.21)
+Reached:  LightSwitch
+Switching On:  LightSwitch
+Going to  LightSwitch|-00.64|+01.15|+00.50 {'x': -0.64, 'y': 1.15, 'z': 0.5}
+  [nav tick 0] robot 0 -> LightSwitch|-00.64|+01.15|+00.50: dist=0.41 best=0.41 node=#0
+  [nav tick 20] robot 0 -> LightSwitch|-00.64|+01.15|+00.50: dist=0.41 best=0.41 node=#0
+Robot 0 stalled (dist=0.42); switching to goal node #1 for LightSwitch|-00.64|+01.15|+00.50
+  [nav tick 40] robot 0 -> LightSwitch|-00.64|+01.15|+00.50: dist=0.29 best=0.29 node=#1
+  [nav tick 60] robot 0 -> LightSwitch|-00.64|+01.15|+00.50: dist=0.43 best=0.29 node=#1
+Robot 0 stalled (dist=0.43); switching to goal node #2 for LightSwitch|-00.64|+01.15|+00.50
+Robot 0 arrived at goal for LightSwitch|-00.64|+01.15|+00.50 (dist=0.15)
+Reached:  LightSwitch|-00.64|+01.15|+00.50
+[{'name': 'Book', 'contains': [], 'state': 'OPENED'}, {'name': 'LightSwitch', 'contains': [], 'state': 'ON'}]
+2 2 1
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

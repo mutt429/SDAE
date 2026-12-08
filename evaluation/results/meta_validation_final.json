@@ -1,0 +1,1018 @@
+{
+  "results": [
+    {
+      "task": "FP6-T1",
+      "injected": "EXEC",
+      "op": "fail_PickupObject",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.5,
+        "DEC": 0.5,
+        "ALLOC": 0.8333,
+        "DEC+ALLOC": 0.8333,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.3333
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.3333,
+        "EXEC": 0.5
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 687.3,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PickupObject_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 701.0,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PickupObject__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 699.3,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PickupObject__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "E2E": 0.8333,
+          "injected_faults": 1
+        }
+      },
+      "semantics": "physical"
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "EXEC",
+      "op": "fail_PutObject",
+      "observable": false,
+      "v_empty": 0.6667,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.6667,
+        "DEC": 0.6667,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.1667
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.3333,
+        "EXEC": 0.3333
+      },
+      "top1": "ALLOC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 719.2,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PutObject_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 707.8,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PutObject__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 695.5,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PutObject__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "injected_faults": 0
+        }
+      },
+      "semantics": "physical"
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "ALLOC",
+      "op": "break_hold_chain",
+      "semantics": "intent-settlement",
+      "observable": true,
+      "v_empty": 0.944,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.944,
+        "DEC": 1.0,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 0.944,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.833
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.028,
+        "ALLOC": 0.028,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.056,
+        "ALLOC": 0.056,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "note": "DEC and ALLOC oracles both produce complete clean plans; a content defect is repaired through either replacement channel, so phi_DEC == phi_ALLOC > 0 and phi_EXEC == 0 (ideal execution cannot repair plan content)."
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "DEC",
+      "op": "drop_action",
+      "semantics": "intent-settlement",
+      "observable": false,
+      "v_empty": 1.0,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 1.0,
+        "DEC": 1.0,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "note": "DEC and ALLOC oracles both produce complete clean plans; a content defect is repaired through either replacement channel, so phi_DEC == phi_ALLOC > 0 and phi_EXEC == 0 (ideal execution cannot repair plan content)."
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "DEC",
+      "op": "hallucinate_object",
+      "semantics": "intent-settlement",
+      "observable": true,
+      "v_empty": 0.556,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.556,
+        "DEC": 1.0,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 0.556,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 0.667
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.222,
+        "ALLOC": 0.222,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.444,
+        "ALLOC": 0.444,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "note": "DEC and ALLOC oracles both produce complete clean plans; a content defect is repaired through either replacement channel, so phi_DEC == phi_ALLOC > 0 and phi_EXEC == 0 (ideal execution cannot repair plan content)."
+    },
+    {
+      "task": "FP414-T1",
+      "injected": "EXEC",
+      "op": "fail_ToggleObjectOff",
+      "observable": true,
+      "v_empty": 0.8333,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.8333,
+        "DEC": 0.6667,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": -0.0555,
+        "ALLOC": 0.1111,
+        "EXEC": 0.1111
+      },
+      "naive": {
+        "DEC": -0.1666,
+        "ALLOC": 0.1667,
+        "EXEC": 0.1667
+      },
+      "top1": "ALLOC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 137.3,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOff_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "E2E": 0.8333,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 82.0,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOff__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 82.2,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOff__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "injected_faults": 0
+        }
+      },
+      "semantics": "physical"
+    },
+    {
+      "task": "FP414-T1",
+      "injected": "EXEC",
+      "op": "fail_ToggleObjectOn",
+      "observable": true,
+      "v_empty": 0.8333,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.8333,
+        "DEC": 0.3333,
+        "ALLOC": 0.6667,
+        "DEC+ALLOC": 0.6667,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.0,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.0,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": -0.1667,
+        "ALLOC": 0.0,
+        "EXEC": 0.3333
+      },
+      "naive": {
+        "DEC": -0.5,
+        "ALLOC": -0.1666,
+        "EXEC": 0.1667
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 255.3,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOn_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "E2E": 0.8333,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 85.0,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOn__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.0,
+          "E2E": 0.3333,
+          "injected_faults": 1
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 91.9,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOn__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.0,
+          "E2E": 0.6667,
+          "injected_faults": 1
+        }
+      },
+      "semantics": "physical"
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "EXEC",
+      "op": "fail_OpenObject",
+      "observable": true,
+      "v_empty": 0.3333,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.3333,
+        "DEC": 0.3333,
+        "ALLOC": 0.3333,
+        "DEC+ALLOC": 0.3333,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.6667
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.6667
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 107.4,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_OpenObject_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.3333,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 110.4,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_OpenObject__cf_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.3333,
+          "injected_faults": 1
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 227.7,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_OpenObject__opt_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.3333,
+          "injected_faults": 1
+        }
+      },
+      "semantics": "physical"
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "EXEC",
+      "op": "fail_ToggleObjectOn",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.5,
+        "DEC": 0.5,
+        "ALLOC": 0.5,
+        "DEC+ALLOC": 0.5,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.5
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.5
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 110.7,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_ToggleObjectOn_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 109.7,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_ToggleObjectOn__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 229.4,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_ToggleObjectOn__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        }
+      },
+      "semantics": "physical"
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "drop_action",
+      "semantics": "intent-settlement",
+      "observable": true,
+      "v_empty": 0.833,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.833,
+        "DEC": 1.0,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 0.833,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0835,
+        "ALLOC": 0.0835,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.167,
+        "ALLOC": 0.167,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "note": "DEC and ALLOC oracles both produce complete clean plans; a content defect is repaired through either replacement channel, so phi_DEC == phi_ALLOC > 0 and phi_EXEC == 0 (ideal execution cannot repair plan content)."
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "drop_subtask",
+      "semantics": "intent-settlement",
+      "observable": true,
+      "v_empty": 0.833,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.833,
+        "DEC": 1.0,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 0.833,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0835,
+        "ALLOC": 0.0835,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.167,
+        "ALLOC": 0.167,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "note": "DEC and ALLOC oracles both produce complete clean plans; a content defect is repaired through either replacement channel, so phi_DEC == phi_ALLOC > 0 and phi_EXEC == 0 (ideal execution cannot repair plan content)."
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "hallucinate_object",
+      "semantics": "intent-settlement",
+      "observable": true,
+      "v_empty": 0.667,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.667,
+        "DEC": 1.0,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 0.667,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 0.5
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.1665,
+        "ALLOC": 0.1665,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.333,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "note": "DEC and ALLOC oracles both produce complete clean plans; a content defect is repaired through either replacement channel, so phi_DEC == phi_ALLOC > 0 and phi_EXEC == 0 (ideal execution cannot repair plan content)."
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "ALLOC",
+      "op": "misassign",
+      "semantics": "intent-settlement",
+      "observable": false,
+      "v_empty": 1.0,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 1.0,
+        "DEC": 1.0,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "note": "DEC and ALLOC oracles both produce complete clean plans; a content defect is repaired through either replacement channel, so phi_DEC == phi_ALLOC > 0 and phi_EXEC == 0 (ideal execution cannot repair plan content)."
+    }
+  ],
+  "summary": {
+    "design": "EXEC-fault injections run under physical semantics (fault persists in the real executor whenever EXEC is not replaced); planning-layer injections run under intent settlement, the same semantics the main v-table uses for every EXEC-replaced cell -- physical execution losses mask planning defects (2.4), so planning-stage attribution is validated with the executor idealised.",
+    "n_scenarios": 13,
+    "n_observable": 10,
+    "n_not_observable": 3,
+    "shapley_top1_strict": 0.8,
+    "shapley_top1_tie": 1.0,
+    "naive_miss_rate": 0.0,
+    "shapley_miss_rate": 0.0,
+    "exec_physical": {
+      "n": 5,
+      "top1_strict": 0.8,
+      "top1_tie": 1.0,
+      "shapley_miss": 0.0
+    },
+    "planning_intent": {
+      "n": 5,
+      "top1_strict": 0.8,
+      "top1_tie": 1.0,
+      "shapley_miss": 0.0,
+      "note": "all observable planning injections give phi_DEC = phi_ALLOC > 0 and phi_EXEC = 0: the defect is correctly attributed to the plan (not the executor); DEC/ALLOC share the plan-replacement channel, so top-1 within the channel is a tie."
+    },
+    "skipped": [
+      {
+        "task": "FP6-T1",
+        "stage": "DEC",
+        "op": "drop_subtask",
+        "reason": "single-subtask plan"
+      },
+      {
+        "task": "FP6-T1",
+        "stage": "ALLOC",
+        "op": "misassign",
+        "reason": "no skill-mismatched robot available"
+      },
+      {
+        "task": "FP6-T1",
+        "stage": "ALLOC",
+        "op": "serialize",
+        "reason": "no parallel groups (no-op) or RU already at floor"
+      },
+      {
+        "task": "FP414-T1",
+        "stage": "DEC",
+        "op": "hallucinate_object",
+        "reason": "goal-free task (GCR vacuous)"
+      },
+      {
+        "task": "FP414-T1",
+        "stage": "DEC",
+        "op": "drop_subtask",
+        "reason": "goal-free task (GCR vacuous)"
+      },
+      {
+        "task": "FP414-T1",
+        "stage": "DEC",
+        "op": "drop_action",
+        "reason": "goal-free task (GCR vacuous)"
+      },
+      {
+        "task": "FP414-T1",
+        "stage": "ALLOC",
+        "op": "break_hold_chain",
+        "reason": "goal-free task (GCR vacuous)"
+      },
+      {
+        "task": "FP414-T1",
+        "stage": "ALLOC",
+        "op": "misassign",
+        "reason": "goal-free task (GCR vacuous)"
+      },
+      {
+        "task": "FP303-T4",
+        "stage": "ALLOC",
+        "op": "break_hold_chain",
+        "reason": "no Pickup followed by Put/Throw"
+      },
+      {
+        "task": "FP303-T4",
+        "stage": "ALLOC",
+        "op": "serialize",
+        "reason": "no parallel groups (no-op) or RU already at floor"
+      }
+    ]
+  },
+  "physical_source": "meta_validation_phys.json"
+}

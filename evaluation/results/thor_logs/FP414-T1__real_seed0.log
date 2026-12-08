@@ -1,0 +1,25 @@
+Going to  Bathtub|-00.44|+00.18|+01.58 {'x': -0.4418562650680542, 'y': 0.4134640097618103, 'z': 1.692312240600586}
+  [nav tick 0] robot 0 -> Bathtub: dist=1.25 best=1.25 node=#0
+  [nav tick 20] robot 0 -> Bathtub: dist=0.31 best=0.31 node=#0
+Robot 0 arrived at goal for Bathtub (dist=0.06)
+Reached:  Bathtub
+Switching On:  Faucet
+Going to  Faucet|-02.93|+00.98|+02.23 {'x': -2.93, 'y': 0.98, 'z': 2.23}
+  [nav tick 0] robot 0 -> Faucet|-02.93|+00.98|+02.23: dist=0.94 best=0.94 node=#0
+  [nav tick 20] robot 0 -> Faucet|-02.93|+00.98|+02.23: dist=1.06 best=0.94 node=#0
+Robot 0 stalled (dist=1.06); switching to goal node #1 for Faucet|-02.93|+00.98|+02.23
+  [nav tick 40] robot 0 -> Faucet|-02.93|+00.98|+02.23: dist=0.65 best=0.65 node=#1
+  [nav tick 60] robot 0 -> Faucet|-02.93|+00.98|+02.23: dist=0.26 best=0.30 node=#1
+Robot 0 stalled (dist=0.30); switching to goal node #2 for Faucet|-02.93|+00.98|+02.23
+Robot 0 arrived at goal for Faucet|-02.93|+00.98|+02.23 (dist=0.23)
+Reached:  Faucet|-02.93|+00.98|+02.23
+Switching Off:  Faucet
+Going to  Faucet|-02.93|+00.98|+02.23 {'x': -2.93, 'y': 0.98, 'z': 2.23}
+  [nav tick 0] robot 0 -> Faucet|-02.93|+00.98|+02.23: dist=0.45 best=0.45 node=#0
+Robot 0 arrived at goal for Faucet|-02.93|+00.98|+02.23 (dist=0.21)
+Reached:  Faucet|-02.93|+00.98|+02.23
+[]
+1 1 1
+SR:1, TC:1, GCR:1, Exec:1.0, RU:1
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

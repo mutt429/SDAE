@@ -1,0 +1,63 @@
+Going to  Mug|-03.38|+00.95|+03.27 {'x': -3.3805019855499268, 'y': 0.9970571398735046, 'z': 3.286325693130493}
+  [nav tick 0] robot 0 -> Mug: dist=2.50 best=2.50 node=#0
+  [nav tick 20] robot 0 -> Mug: dist=2.50 best=2.50 node=#0
+Robot 0 stalled (dist=2.50); switching to goal node #1 for Mug
+  [nav tick 40] robot 0 -> Mug: dist=2.02 best=2.02 node=#1
+  [nav tick 60] robot 0 -> Mug: dist=1.53 best=1.53 node=#1
+  [nav tick 80] robot 0 -> Mug: dist=0.80 best=0.80 node=#1
+Robot 0 arrived at goal for Mug (dist=0.06)
+Reached:  Mug
+PIcking:  Mug
+Picking Up  Mug|-03.38|+00.95|+03.27 {'x': -3.3805019855499268, 'y': 0.9970571398735046, 'z': 3.286325693130493}
+Going to  CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.5159554481506348, 'y': 1.1329848766326904, 'z': 3.2748570442199707}
+  [nav tick 0] robot 0 -> CoffeeMachine: dist=0.31 best=0.31 node=#0
+Robot 0 arrived at goal for CoffeeMachine (dist=0.06)
+Reached:  CoffeeMachine
+Going to  CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.5159554481506348, 'y': 1.1329848766326904, 'z': 3.2748570442199707}
+  [nav tick 0] robot 0 -> CoffeeMachine: dist=1.95 best=1.95 node=#0
+  [nav tick 20] robot 0 -> CoffeeMachine: dist=1.95 best=1.95 node=#0
+Robot 0 stalled (dist=1.95); switching to goal node #1 for CoffeeMachine
+  [nav tick 40] robot 0 -> CoffeeMachine: dist=1.80 best=1.80 node=#1
+Robot 0 stalled (dist=1.80); switching to goal node #2 for CoffeeMachine
+  [nav tick 60] robot 0 -> CoffeeMachine: dist=1.77 best=1.77 node=#2
+Robot 0 stalled (dist=1.77); switching to goal node #3 for CoffeeMachine
+  [nav tick 80] robot 0 -> CoffeeMachine: dist=1.60 best=1.60 node=#3
+  [nav tick 100] robot 0 -> CoffeeMachine: dist=1.60 best=1.60 node=#3
+Robot 0 stalled (dist=1.60); switching to goal node #4 for CoffeeMachine
+  [nav tick 120] robot 0 -> CoffeeMachine: dist=1.80 best=1.80 node=#4
+Robot 0 stalled (dist=1.80); switching to goal node #5 for CoffeeMachine
+  [nav tick 140] robot 0 -> CoffeeMachine: dist=1.46 best=1.46 node=#5
+Robot 0 stalled (dist=1.46); switching to goal node #6 for CoffeeMachine
+  [nav tick 160] robot 0 -> CoffeeMachine: dist=1.60 best=1.60 node=#6
+  [nav tick 180] robot 0 -> CoffeeMachine: dist=1.60 best=1.60 node=#6
+Robot 0 stalled (dist=1.60); switching to goal node #7 for CoffeeMachine
+  [nav tick 200] robot 0 -> CoffeeMachine: dist=1.41 best=1.41 node=#7
+Robot 0 stalled (dist=1.41); switching to goal node #8 for CoffeeMachine
+  [nav tick 220] robot 0 -> CoffeeMachine: dist=1.35 best=1.35 node=#8
+  [nav tick 240] robot 0 -> CoffeeMachine: dist=0.66 best=0.66 node=#8
+  [nav tick 260] robot 0 -> CoffeeMachine: dist=0.78 best=0.66 node=#8
+Robot 0 stalled (dist=0.78); switching to goal node #9 for CoffeeMachine
+  [nav tick 280] robot 0 -> CoffeeMachine: dist=0.71 best=0.55 node=#9
+Robot 0 stalled (dist=0.71); switching to goal node #10 for CoffeeMachine
+  [nav tick 300] robot 0 -> CoffeeMachine: dist=0.70 best=0.70 node=#10
+  [nav tick 320] robot 0 -> CoffeeMachine: dist=0.55 best=0.55 node=#10
+Robot 0 stalled (dist=0.55); switching to goal node #11 for CoffeeMachine
+  [nav tick 340] robot 0 -> CoffeeMachine: dist=0.46 best=0.46 node=#11
+Robot 0 stalled (dist=0.68); switching to goal node #12 for CoffeeMachine
+  [nav tick 360] robot 0 -> CoffeeMachine: dist=0.75 best=0.75 node=#12
+  [nav tick 380] robot 0 -> CoffeeMachine: dist=0.75 best=0.75 node=#12
+NAV FAIL: robot 0 cannot reach CoffeeMachine after 12 goal nodes
+GoToObject(CoffeeMachine) completed with navigation failures: robot3
+Reached:  CoffeeMachine
+Switching On:  CoffeeMachine
+Going to  CoffeeMachine|-03.55|+00.90|+03.27 {'x': -3.55, 'y': 0.9, 'z': 3.27}
+Robot 0 arrived at goal for CoffeeMachine|-03.55|+00.90|+03.27 (dist=0.10)
+Reached:  CoffeeMachine|-03.55|+00.90|+03.27
+[{'name': 'CoffeeMachine', 'contains': ['Mug'], 'state': None}, {'name': 'Mug', 'contains': [], 'state': 'HOT'}]
+['Mug'] CoffeeMachine CoffeeMachine_01e4672d
+Mug Mug|-03.38|+00.95|+03.27
+Mug Mug|-03.38|+00.95|+03.27
+2 2 1
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:0
+NAV_FAILURES:1 robot3->CoffeeMachine
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

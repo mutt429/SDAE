@@ -1,0 +1,86 @@
+Going to  Knife|-00.64|+00.91|+01.62 {'x': -0.6178590059280396, 'y': 0.9067928791046143, 'z': 1.6430226564407349}
+  [nav tick 0] robot 0 -> Knife: dist=3.40 best=3.40 node=#0
+  [nav tick 20] robot 0 -> Knife: dist=3.40 best=3.40 node=#0
+Robot 0 stalled (dist=3.40); switching to goal node #1 for Knife
+  [nav tick 40] robot 0 -> Knife: dist=3.48 best=3.48 node=#1
+Robot 0 stalled (dist=3.48); switching to goal node #2 for Knife
+  [nav tick 60] robot 0 -> Knife: dist=3.26 best=3.26 node=#2
+Robot 0 stalled (dist=3.26); switching to goal node #3 for Knife
+  [nav tick 80] robot 0 -> Knife: dist=3.05 best=3.05 node=#3
+  [nav tick 100] robot 0 -> Knife: dist=3.05 best=3.05 node=#3
+Robot 0 stalled (dist=3.05); switching to goal node #4 for Knife
+  [nav tick 120] robot 0 -> Knife: dist=3.34 best=3.34 node=#4
+Robot 0 stalled (dist=3.34); switching to goal node #5 for Knife
+  [nav tick 140] robot 0 -> Knife: dist=3.58 best=3.58 node=#5
+Robot 0 stalled (dist=3.58); switching to goal node #6 for Knife
+  [nav tick 160] robot 0 -> Knife: dist=3.47 best=3.47 node=#6
+  [nav tick 180] robot 0 -> Knife: dist=3.47 best=3.47 node=#6
+Robot 0 stalled (dist=3.47); switching to goal node #7 for Knife
+  [nav tick 200] robot 0 -> Knife: dist=2.85 best=2.85 node=#7
+Robot 0 stalled (dist=2.85); switching to goal node #8 for Knife
+  [nav tick 220] robot 0 -> Knife: dist=3.64 best=3.64 node=#8
+Robot 0 stalled (dist=3.64); switching to goal node #9 for Knife
+  [nav tick 240] robot 0 -> Knife: dist=3.29 best=3.29 node=#9
+Robot 0 stalled (dist=3.29); switching to goal node #10 for Knife
+  [nav tick 260] robot 0 -> Knife: dist=3.72 best=3.72 node=#10
+  [nav tick 280] robot 0 -> Knife: dist=3.72 best=3.72 node=#10
+Robot 0 stalled (dist=3.72); switching to goal node #11 for Knife
+  [nav tick 300] robot 0 -> Knife: dist=3.69 best=3.69 node=#11
+Robot 0 stalled (dist=3.69); switching to goal node #12 for Knife
+  [nav tick 320] robot 0 -> Knife: dist=3.40 best=3.40 node=#12
+NAV FAIL: robot 0 cannot reach Knife after 12 goal nodes
+GoToObject(Knife) completed with navigation failures: robot1
+Reached:  Knife
+PIcking:  Knife
+Picking Up  Knife|-00.64|+00.91|+01.62 {'x': -0.6178590059280396, 'y': 0.9067928791046143, 'z': 1.6430226564407349}
+Going to  Tomato|+01.30|+00.96|-01.08 {'x': 1.2965524196624756, 'y': 0.9594416618347168, 'z': -1.082675576210022}
+  [nav tick 0] robot 0 -> Tomato: dist=0.56 best=0.56 node=#0
+  [nav tick 20] robot 0 -> Tomato: dist=0.56 best=0.56 node=#0
+Robot 0 stalled (dist=0.56); switching to goal node #1 for Tomato
+Robot 0 arrived at goal for Tomato (dist=0.25)
+Reached:  Tomato
+Slicing:  Tomato
+Going to  Tomato|+01.30|+00.96|-01.08 {'x': 1.3, 'y': 0.96, 'z': -1.08}
+  [nav tick 0] robot 0 -> Tomato|+01.30|+00.96|-01.08: dist=0.56 best=0.56 node=#0
+  [nav tick 20] robot 0 -> Tomato|+01.30|+00.96|-01.08: dist=0.56 best=0.56 node=#0
+Robot 0 stalled (dist=0.56); switching to goal node #1 for Tomato|+01.30|+00.96|-01.08
+Robot 0 arrived at goal for Tomato|+01.30|+00.96|-01.08 (dist=0.25)
+Reached:  Tomato|+01.30|+00.96|-01.08
+Going to  CounterTop|-00.36|+00.95|+01.09 {'x': -0.34021228551864624, 'y': 0.9094499349594116, 'z': 1.0938019752502441}
+  [nav tick 0] robot 0 -> CounterTop: dist=2.25 best=2.25 node=#0
+  [nav tick 20] robot 0 -> CounterTop: dist=2.25 best=2.25 node=#0
+Robot 0 stalled (dist=2.25); switching to goal node #1 for CounterTop
+  [nav tick 40] robot 0 -> CounterTop: dist=2.66 best=2.66 node=#1
+Robot 0 stalled (dist=2.66); switching to goal node #2 for CounterTop
+  [nav tick 60] robot 0 -> CounterTop: dist=2.85 best=2.85 node=#2
+Robot 0 stalled (dist=2.85); switching to goal node #3 for CounterTop
+  [nav tick 80] robot 0 -> CounterTop: dist=2.50 best=2.50 node=#3
+  [nav tick 100] robot 0 -> CounterTop: dist=2.50 best=2.50 node=#3
+Robot 0 stalled (dist=2.50); switching to goal node #4 for CounterTop
+  [nav tick 120] robot 0 -> CounterTop: dist=2.47 best=2.47 node=#4
+Robot 0 stalled (dist=2.47); switching to goal node #5 for CounterTop
+  [nav tick 140] robot 0 -> CounterTop: dist=3.05 best=3.05 node=#5
+Robot 0 stalled (dist=3.05); switching to goal node #6 for CounterTop
+  [nav tick 160] robot 0 -> CounterTop: dist=2.75 best=2.75 node=#6
+  [nav tick 180] robot 0 -> CounterTop: dist=2.75 best=2.75 node=#6
+Robot 0 stalled (dist=2.75); switching to goal node #7 for CounterTop
+  [nav tick 200] robot 0 -> CounterTop: dist=2.30 best=2.30 node=#7
+Robot 0 stalled (dist=2.30); switching to goal node #8 for CounterTop
+  [nav tick 220] robot 0 -> CounterTop: dist=2.02 best=2.02 node=#8
+Robot 0 stalled (dist=2.02); switching to goal node #9 for CounterTop
+  [nav tick 240] robot 0 -> CounterTop: dist=2.26 best=2.26 node=#9
+Robot 0 stalled (dist=2.26); switching to goal node #10 for CounterTop
+  [nav tick 260] robot 0 -> CounterTop: dist=3.26 best=3.26 node=#10
+  [nav tick 280] robot 0 -> CounterTop: dist=3.26 best=3.26 node=#10
+Robot 0 stalled (dist=3.26); switching to goal node #11 for CounterTop
+  [nav tick 300] robot 0 -> CounterTop: dist=3.34 best=3.34 node=#11
+Robot 0 stalled (dist=3.34); switching to goal node #12 for CounterTop
+  [nav tick 320] robot 0 -> CounterTop: dist=2.51 best=2.51 node=#12
+NAV FAIL: robot 0 cannot reach CounterTop after 12 goal nodes
+GoToObject(CounterTop) completed with navigation failures: robot1, robot1
+Reached:  CounterTop
+[{'name': 'Tomato', 'contains': [], 'state': 'SLICED'}]
+1 1 0
+SR:0, TC:1, GCR:1.0, Exec:1.0, RU:0
+NAV_FAILURES:2 robot1->Knife; robot1->CounterTop
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

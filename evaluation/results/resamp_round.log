@@ -1,0 +1,187 @@
+
+=== Shapley THOR round s1: /usr/bin/python3 evaluation/run_shapley_thor.py --subset all --seed 1 --out /mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/shapley_thor_all31_s1.json --timeout 7200
+resume: 9 tasks already done
+[1/22] FP15-T6: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.0, 'EXEC': 0.5} v(empty)=0.5 cf_missing=False
+[2/22] FP21-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0277, 'ALLOC': -0.0279, 'EXEC': 0.3888} v(empty)=0.6667 cf_missing=False
+[3/22] FP21-T6: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0686, 'ALLOC': -0.0686, 'EXEC': 0.4149} v(empty)=0.7222 cf_missing=False
+[4/22] FP201-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': -0.3334, 'EXEC': 0.3334} v(empty)=1.0 cf_missing=False
+[5/22] FP201-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.1667, 'EXEC': 0.1667} v(empty)=0.6667 cf_missing=False
+[6/22] FP201-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0556, 'ALLOC': 0.0278, 'EXEC': 0.5278} v(empty)=0.5 cf_missing=False
+[7/22] FP201-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.1111, 'EXEC': 0.3889} v(empty)=0.8333 cf_missing=False
+[8/22] FP201-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.1111, 'EXEC': 0.3889} v(empty)=0.8333 cf_missing=False
+[9/22] FP209-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': 0.0556, 'EXEC': 0.0556} v(empty)=1.0 cf_missing=False
+[10/22] FP209-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.1667, 'EXEC': 0.1667} v(empty)=0.6667 cf_missing=False
+[11/22] FP209-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1111, 'ALLOC': 0.1111, 'EXEC': 0.1111} v(empty)=0.6667 cf_missing=False
+[12/22] FP209-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1111, 'ALLOC': 0.1111, 'EXEC': 0.1111} v(empty)=0.6667 cf_missing=False
+[13/22] FP209-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.3333, 'EXEC': 0.6666} v(empty)=0.0 cf_missing=False
+[14/22] FP303-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0555, 'ALLOC': 0.0555, 'EXEC': 0.889} v(empty)=0.0 cf_missing=False
+[15/22] FP303-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.0, 'EXEC': 0.0} v(empty)=1.0 cf_missing=False
+[16/22] FP303-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': -0.1667, 'EXEC': 0.3333} v(empty)=0.8333 cf_missing=False
+[17/22] FP303-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.1111, 'EXEC': 0.2222} v(empty)=1.0 cf_missing=False
+[18/22] FP414-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.1667, 'EXEC': 0.1667} v(empty)=0.6667 cf_missing=False
+[19/22] FP414-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.0, 'EXEC': 0.6667} v(empty)=0.3333 cf_missing=False
+[20/22] FP414-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1203, 'ALLOC': -0.1203, 'EXEC': 0.574} v(empty)=0.6667 cf_missing=False
+[21/22] FP414-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.0, 'EXEC': 0.5} v(empty)=0.5 cf_missing=False
+[22/22] FP414-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0555, 'ALLOC': -0.1111, 'EXEC': 0.3889} v(empty)=0.6667 cf_missing=False
+saved -> /mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/shapley_thor_all31_s1.json
+
+round s1 done: 31 tasks, 31 with shapley -> /mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/shapley_thor_all31_s1.json
+
+=== LLM generation FloorPlan6: /usr/bin/python3 scripts/run_llm.py --floor-plan 6
+
+----Test set tasks----
+['Slice the tomato', 'Wash the lettuce and place lettuce on the Countertop', 'Throw the Spatula in the trash']
+Total: 3 tasks
+
+Generating Decompsed Plans...
+Generating Allocation Solution...
+Generating Allocated Code...
+
+=== LLM generation FloorPlan15: /usr/bin/python3 scripts/run_llm.py --floor-plan 15
+
+----Test set tasks----
+['Make the kitchen dark', 'Put apple in fridge and switch off the light', 'Slice the lettuce, trash the mug and switch off the light', 'Cook the potato and put it in the Fridge', 'Microwave a plate containg a egg and a tomato', 'put mug in the coffee machine and switch on the coffee machine']
+Total: 6 tasks
+
+Generating Decompsed Plans...
+Generating Allocation Solution...
+Generating Allocated Code...
+
+=== LLM generation FloorPlan21: /usr/bin/python3 scripts/run_llm.py --floor-plan 21
+
+----Test set tasks----
+['Put mug in coffee machine', 'Chill the apple and wash the knife', 'Put two vegetables in the fridge parallely', 'Wash the fork and put it in the bowl', 'Toast a slice of the breadloaf', 'Slice apple and throw it in the trash']
+Total: 6 tasks
+
+Generating Decompsed Plans...
+Generating Allocation Solution...
+Generating Allocated Code...
+
+=== LLM generation FloorPlan201: /usr/bin/python3 scripts/run_llm.py --floor-plan 201
+
+----Test set tasks----
+['Put the watch and Keychain inside the drawer', 'Pick up the Pillow', 'Put the Box on the sofa and the bowl in the box', 'Put the vase on the dining table and open the book', 'Open the Laptop and Turn it ON. ']
+Total: 5 tasks
+
+Generating Decompsed Plans...
+Generating Allocation Solution...
+Generating Allocated Code...
+
+=== LLM generation FloorPlan209: /usr/bin/python3 scripts/run_llm.py --floor-plan 209
+
+----Test set tasks----
+['Turn off floor lamp', 'Break a vase and Turn on TV', 'Put the watch in the box and watering can on the coffeetable', 'Trash the book and newspaper', 'Put the vase on the sofa']
+Total: 5 tasks
+
+Generating Decompsed Plans...
+Generating Allocation Solution...
+Generating Allocated Code...
+
+=== LLM generation FloorPlan303: /usr/bin/python3 scripts/run_llm.py --floor-plan 303
+
+----Test set tasks----
+['Turn on the laptop', 'Put the baseballbat and tennis racket on the bed', 'Put the book in the box and Turn on the mobile phone', 'Open a book in a well lit room']
+Total: 4 tasks
+
+Generating Decompsed Plans...
+Generating Allocation Solution...
+Generating Allocated Code...
+
+=== LLM generation FloorPlan414: /usr/bin/python3 scripts/run_llm.py --floor-plan 414
+
+----Test set tasks----
+['Fill water in the BathTub', 'Throw the cloth in trash and Fill water in the BathTub', 'Place the Bar of soap in the sink first and then place dishsponge in the sink', 'Put plunger in cabinet and Turn off the light', 'Turn on Sink faucet and put toilet paper in the trash']
+Total: 5 tasks
+
+Generating Decompsed Plans...
+Generating Allocation Solution...
+Generating Allocated Code...
+
+=== Shapley THOR round s2: /usr/bin/python3 evaluation/run_shapley_thor.py --subset all --seed 2 --out /mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/shapley_thor_all31_s2.json --timeout 7200
+[1/31] FP6-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.1667, 'EXEC': 0.1667} v(empty)=0.6667 cf_missing=False
+[2/31] FP6-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1806, 'ALLOC': 0.3473, 'EXEC': 0.1388} v(empty)=0.3333 cf_missing=False
+[3/31] FP15-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1111, 'ALLOC': 0.2777, 'EXEC': 0.1112} v(empty)=0.5 cf_missing=False
+[4/31] FP15-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.0, 'EXEC': 0.6667} v(empty)=0.3333 cf_missing=False
+[5/31] FP15-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0555, 'ALLOC': 0.0555, 'EXEC': 0.2222} v(empty)=0.6667 cf_missing=False
+[6/31] FP21-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1667, 'ALLOC': 0.1667, 'EXEC': 0.1667} v(empty)=0.5 cf_missing=False
+[7/31] FP21-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0556, 'ALLOC': 0.1583, 'EXEC': 0.6973} v(empty)=0.2 cf_missing=False
+[8/31] FP15-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1945, 'ALLOC': 0.1001, 'EXEC': 0.3501} v(empty)=0.3333 cf_missing=False
+[9/31] FP15-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': 0.5554, 'EXEC': -0.1109} v(empty)=0.6667 cf_missing=False
+[10/31] FP15-T6: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.1111, 'EXEC': 0.3889} v(empty)=0.8333 cf_missing=False
+[11/31] FP21-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0277, 'ALLOC': -0.0279, 'EXEC': 0.3888} v(empty)=0.6667 cf_missing=False
+[12/31] FP21-T6: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0686, 'ALLOC': -0.0686, 'EXEC': 0.4149} v(empty)=0.7222 cf_missing=False
+[13/31] FP201-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1111, 'ALLOC': -0.2223, 'EXEC': 0.4445} v(empty)=0.6667 cf_missing=False
+[14/31] FP201-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': 0.0556, 'EXEC': 0.0556} v(empty)=1.0 cf_missing=False
+[15/31] FP201-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.0278, 'EXEC': 0.4722} v(empty)=0.6667 cf_missing=False
+[16/31] FP201-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.1111, 'EXEC': 0.3889} v(empty)=0.8333 cf_missing=False
+[17/31] FP201-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.1111, 'EXEC': 0.3889} v(empty)=0.8333 cf_missing=False
+[18/31] FP209-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.1667, 'EXEC': 0.5} v(empty)=0.3333 cf_missing=False
+[19/31] FP209-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.1667, 'EXEC': 0.1667} v(empty)=0.6667 cf_missing=False
+[20/31] FP209-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1111, 'ALLOC': 0.1111, 'EXEC': 0.1111} v(empty)=0.6667 cf_missing=False
+[21/31] FP209-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1111, 'ALLOC': 0.1111, 'EXEC': 0.1111} v(empty)=0.6667 cf_missing=False
+[22/31] FP209-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.3333, 'EXEC': 0.6666} v(empty)=0.0 cf_missing=False
+[23/31] FP303-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.0, 'EXEC': 1.0} v(empty)=0.0 cf_missing=False
+[24/31] FP303-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.1111, 'EXEC': -0.1111} v(empty)=1.3333 cf_missing=False
+[25/31] FP303-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': -0.1667, 'EXEC': 0.3333} v(empty)=0.8333 cf_missing=False
+[26/31] FP303-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0278, 'ALLOC': 0.1112, 'EXEC': 0.361} v(empty)=0.5 cf_missing=False
+[27/31] FP414-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.1667, 'EXEC': 0.1667} v(empty)=0.6667 cf_missing=False
+[28/31] FP414-T2: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1111, 'ALLOC': -0.1111, 'EXEC': 0.5556} v(empty)=0.6667 cf_missing=False
+[29/31] FP414-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0833, 'ALLOC': -0.0833, 'EXEC': 0.4999} v(empty)=0.6667 cf_missing=False
+[30/31] FP414-T4: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.0, 'EXEC': 0.6667} v(empty)=0.3333 cf_missing=False
+[31/31] FP414-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1111, 'ALLOC': -0.0556, 'EXEC': 0.6111} v(empty)=0.3333 cf_missing=False
+saved -> /mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/shapley_thor_all31_s2.json
+
+round s2 done: 31 tasks, 31 with shapley -> /mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/shapley_thor_all31_s2.json

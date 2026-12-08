@@ -1,0 +1,22 @@
+Going to  LightSwitch|+00.25|+01.38|+02.09 {'x': 0.23191595077514648, 'y': 1.3814234733581543, 'z': 2.0859999656677246}
+  [nav tick 0] robot 0 -> LightSwitch: dist=2.85 best=2.85 node=#0
+  [nav tick 20] robot 0 -> LightSwitch: dist=2.85 best=2.85 node=#0
+Robot 0 stalled (dist=2.85); switching to goal node #1 for LightSwitch
+  [nav tick 40] robot 0 -> LightSwitch: dist=2.64 best=2.64 node=#1
+  [nav tick 60] robot 0 -> LightSwitch: dist=2.02 best=2.02 node=#1
+  [nav tick 80] robot 0 -> LightSwitch: dist=1.13 best=1.13 node=#1
+  [nav tick 100] robot 0 -> LightSwitch: dist=0.94 best=0.94 node=#1
+Robot 0 arrived at goal for LightSwitch (dist=0.21)
+Reached:  LightSwitch
+Switching Off:  LightSwitch
+Going to  LightSwitch|+00.25|+01.38|+02.09 {'x': 0.25, 'y': 1.38, 'z': 2.09}
+  [nav tick 0] robot 0 -> LightSwitch|+00.25|+01.38|+02.09: dist=0.32 best=0.32 node=#0
+  [nav tick 20] robot 0 -> LightSwitch|+00.25|+01.38|+02.09: dist=0.37 best=0.32 node=#0
+Robot 0 stalled (dist=0.37); switching to goal node #1 for LightSwitch|+00.25|+01.38|+02.09
+Robot 0 arrived at goal for LightSwitch|+00.25|+01.38|+02.09 (dist=0.12)
+Reached:  LightSwitch|+00.25|+01.38|+02.09
+[{'name': 'LightSwitch', 'contains': [], 'state': 'OFF'}]
+1 1 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:1
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

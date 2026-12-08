@@ -1,0 +1,154 @@
+Going to Going to   Book|-02.53|+00.70|-05.12Newspaper|-04.24|+00.34|-02.16  {'x': -4.2373809814453125, 'y': 0.3544965386390686, 'z': -2.1638243198394775}
+{'x': -2.52541446685791, 'y': 0.7093604803085327, 'z': -5.124729633331299}
+  [nav tick 0] robot 0 -> Newspaper: dist=1.95 best=1.95 node=#0
+  [nav tick 0] robot 0 -> Book: dist=4.10 best=4.10 node=#0
+  [nav tick 20] robot 0 -> Book: dist=4.10 best=4.10 node=#0
+  [nav tick 20] robot 0 -> Newspaper: dist=1.95 best=1.95 node=#0
+Robot 0 stalled (dist=4.10); switching to goal node #1 for Book
+Robot 0 stalled (dist=1.95); switching to goal node #1 for Newspaper
+  [nav tick 40] robot 0 -> Book: dist=3.91 best=3.91 node=#1
+  [nav tick 40] robot 0 -> Newspaper: dist=2.12 best=2.12 node=#1
+Robot 0 stalled (dist=3.91); switching to goal node #2 for Book
+Robot 0 stalled (dist=2.12); switching to goal node #2 for Newspaper
+  [nav tick 60] robot 0 -> Book: dist=4.30 best=4.30 node=#2
+  [nav tick 60] robot 0 -> Newspaper: dist=1.80 best=1.80 node=#2
+Robot 0 stalled (dist=4.30); switching to goal node #3 for Book
+Robot 0 stalled (dist=1.80); switching to goal node #3 for Newspaper
+  [nav tick 80] robot 0 -> Book: dist=3.72 best=3.72 node=#3
+  [nav tick 80] robot 0 -> Newspaper: dist=2.30 best=2.30 node=#3
+  [nav tick 100] robot 0 -> Book: dist=3.72 best=3.72 node=#3
+  [nav tick 100] robot 0 -> Newspaper: dist=2.30 best=2.30 node=#3
+Robot 0 stalled (dist=3.72); switching to goal node #4 for Book
+Robot 0 stalled (dist=2.30); switching to goal node #4 for Newspaper
+  [nav tick 120] robot 0 -> Book: dist=4.03 best=4.03 node=#4
+  [nav tick 120] robot 0 -> Newspaper: dist=1.68 best=1.68 node=#4
+Robot 0 stalled (dist=1.80); switching to goal node #5 for Newspaper
+  [nav tick 140] robot 0 -> Book: dist=3.79 best=3.79 node=#4
+  [nav tick 140] robot 0 -> Newspaper: dist=2.47 best=2.30 node=#5
+Robot 0 stalled (dist=2.47); switching to goal node #6 for Newspaper
+  [nav tick 160] robot 0 -> Book: dist=3.56 best=3.56 node=#4
+  [nav tick 160] robot 0 -> Newspaper: dist=3.08 best=2.92 node=#6
+  [nav tick 180] robot 0 -> Book: dist=3.37 best=3.37 node=#4
+  [nav tick 180] robot 0 -> Newspaper: dist=3.08 best=2.92 node=#6
+Robot 0 stalled (dist=3.08); switching to goal node #7 for Newspaper
+  [nav tick 200] robot 0 -> Book: dist=3.18 best=3.18 node=#4
+  [nav tick 200] robot 0 -> Newspaper: dist=2.79 best=2.79 node=#7
+Robot 0 stalled (dist=2.79); switching to goal node #8 for Newspaper
+  [nav tick 220] robot 0 -> Book: dist=3.11 best=3.11 node=#4
+  [nav tick 220] robot 0 -> Newspaper: dist=2.03 best=2.01 node=#8
+Robot 0 stalled (dist=2.03); switching to goal node #9 for Newspaper
+  [nav tick 240] robot 0 -> Book: dist=3.06 best=3.06 node=#4
+  [nav tick 240] robot 0 -> Newspaper: dist=2.27 best=2.27 node=#9
+Robot 0 stalled (dist=3.12); switching to goal node #5 for Book
+Robot 0 stalled (dist=2.38); switching to goal node #10 for Newspaper
+  [nav tick 260] robot 0 -> Book: dist=2.61 best=2.61 node=#5
+  [nav tick 260] robot 0 -> Newspaper: dist=2.09 best=2.09 node=#10
+Robot 0 stalled (dist=2.61); switching to goal node #6 for Book
+  [nav tick 280] robot 0 -> Book: dist=2.36 best=2.36 node=#6
+  [nav tick 280] robot 0 -> Newspaper: dist=1.93 best=1.93 node=#10
+  [nav tick 300] robot 0 -> Book: dist=2.20 best=2.20 node=#6
+  [nav tick 300] robot 0 -> Newspaper: dist=1.86 best=1.86 node=#10
+Robot 0 stalled (dist=2.20); switching to goal node #7 for Book
+Robot 0 stalled (dist=1.86); switching to goal node #11 for Newspaper
+  [nav tick 320] robot 0 -> Book: dist=2.70 best=2.70 node=#7
+  [nav tick 320] robot 0 -> Newspaper: dist=2.18 best=2.18 node=#11
+  [nav tick 340] robot 0 -> Book: dist=2.22 best=2.22 node=#7
+  [nav tick 340] robot 0 -> Newspaper: dist=2.23 best=2.18 node=#11
+Robot 0 stalled (dist=2.23); switching to goal node #12 for Newspaper
+  [nav tick 360] robot 0 -> Book: dist=2.22 best=2.22 node=#7
+  [nav tick 360] robot 0 -> Newspaper: dist=2.40 best=2.40 node=#12
+Robot 0 stalled (dist=2.22); switching to goal node #8 for Book
+NAV FAIL: robot 0 cannot reach Newspaper after 12 goal nodes
+GoToObject(Newspaper) completed with navigation failures: robot1
+Reached:  Newspaper
+PIcking:  Newspaper
+Picking Up  Newspaper|-04.24|+00.34|-02.16 {'x': -4.2373809814453125, 'y': 0.3544965386390686, 'z': -2.1638243198394775}
+Going to  GarbageCan|-00.97|-00.03|-05.06 {'x': -0.9577058553695679, 'y': 0.3192920684814453, 'z': -5.0583600997924805}
+  [nav tick 0] robot 0 -> GarbageCan: dist=2.41 best=2.41 node=#0
+  [nav tick 380] robot 0 -> Book: dist=0.96 best=0.96 node=#8
+Robot 0 stalled (dist=0.96); switching to goal node #9 for Book
+  [nav tick 20] robot 0 -> GarbageCan: dist=2.45 best=2.41 node=#0
+Robot 0 stalled (dist=2.45); switching to goal node #1 for GarbageCan
+  [nav tick 400] robot 0 -> Book: dist=1.00 best=1.00 node=#9
+  [nav tick 40] robot 0 -> GarbageCan: dist=2.68 best=2.68 node=#1
+Robot 0 stalled (dist=1.00); switching to goal node #10 for Book
+  [nav tick 420] robot 0 -> Book: dist=2.21 best=2.21 node=#10
+Robot 0 stalled (dist=2.77); switching to goal node #2 for GarbageCan
+  [nav tick 60] robot 0 -> GarbageCan: dist=2.60 best=2.45 node=#2
+  [nav tick 440] robot 0 -> Book: dist=1.97 best=1.97 node=#10
+Robot 0 stalled (dist=1.97); switching to goal node #11 for Book
+Robot 0 stalled (dist=2.76); switching to goal node #3 for GarbageCan
+  [nav tick 80] robot 0 -> GarbageCan: dist=2.80 best=2.80 node=#3
+  [nav tick 460] robot 0 -> Book: dist=1.49 best=1.49 node=#11
+  [nav tick 100] robot 0 -> GarbageCan: dist=3.12 best=2.80 node=#3
+Robot 0 stalled (dist=1.49); switching to goal node #12 for Book
+Robot 0 stalled (dist=3.12); switching to goal node #4 for GarbageCan
+  [nav tick 480] robot 0 -> Book: dist=2.03 best=2.03 node=#12
+  [nav tick 120] robot 0 -> GarbageCan: dist=3.12 best=2.94 node=#4
+  [nav tick 500] robot 0 -> Book: dist=1.80 best=1.80 node=#12
+Robot 0 stalled (dist=3.12); switching to goal node #5 for GarbageCan
+NAV FAIL: robot 0 cannot reach Book after 12 goal nodes
+GoToObject(Book) completed with navigation failures: robot1, robot2
+Reached:  Book
+PIcking:  Book
+Picking Up  Book|-02.53|+00.70|-05.12 {'x': -2.52541446685791, 'y': 0.7093604803085327, 'z': -5.124729633331299}
+Going to  GarbageCan|-00.97|-00.03|-05.06 {'x': -0.9577058553695679, 'y': 0.3192920684814453, 'z': -5.0583600997924805}
+  [nav tick 0] robot 0 -> GarbageCan: dist=1.80 best=1.80 node=#0
+  [nav tick 140] robot 0 -> GarbageCan: dist=3.30 best=3.30 node=#5
+  [nav tick 20] robot 0 -> GarbageCan: dist=1.55 best=1.55 node=#0
+Robot 0 stalled (dist=3.40); switching to goal node #6 for GarbageCan
+  [nav tick 160] robot 0 -> GarbageCan: dist=3.22 best=3.22 node=#6
+Robot 0 stalled (dist=1.55); switching to goal node #1 for GarbageCan
+  [nav tick 40] robot 0 -> GarbageCan: dist=1.73 best=1.73 node=#1
+  [nav tick 180] robot 0 -> GarbageCan: dist=3.22 best=3.22 node=#6
+Robot 0 stalled (dist=3.22); switching to goal node #7 for GarbageCan
+Robot 0 stalled (dist=1.73); switching to goal node #2 for GarbageCan
+  [nav tick 60] robot 0 -> GarbageCan: dist=1.26 best=1.26 node=#2
+  [nav tick 200] robot 0 -> GarbageCan: dist=3.11 best=3.11 node=#7
+Robot 0 stalled (dist=3.11); switching to goal node #8 for GarbageCan
+  [nav tick 80] robot 0 -> GarbageCan: dist=1.26 best=1.26 node=#2
+Robot 0 stalled (dist=1.26); switching to goal node #3 for GarbageCan
+  [nav tick 220] robot 0 -> GarbageCan: dist=3.05 best=3.05 node=#8
+Robot 0 stalled (dist=3.05); switching to goal node #9 for GarbageCan
+  [nav tick 100] robot 0 -> GarbageCan: dist=1.48 best=1.48 node=#3
+  [nav tick 240] robot 0 -> GarbageCan: dist=3.23 best=3.23 node=#9
+Robot 0 stalled (dist=1.48); switching to goal node #4 for GarbageCan
+  [nav tick 120] robot 0 -> GarbageCan: dist=1.23 best=1.23 node=#4
+Robot 0 stalled (dist=3.23); switching to goal node #10 for GarbageCan
+  [nav tick 260] robot 0 -> GarbageCan: dist=3.04 best=3.04 node=#10
+Robot 0 stalled (dist=1.23); switching to goal node #5 for GarbageCan
+  [nav tick 140] robot 0 -> GarbageCan: dist=1.74 best=1.74 node=#5
+  [nav tick 280] robot 0 -> GarbageCan: dist=3.04 best=3.04 node=#10
+Robot 0 stalled (dist=3.04); switching to goal node #11 for GarbageCan
+  [nav tick 160] robot 0 -> GarbageCan: dist=1.74 best=1.74 node=#5
+Robot 0 stalled (dist=1.74); switching to goal node #6 for GarbageCan
+  [nav tick 300] robot 0 -> GarbageCan: dist=2.77 best=2.77 node=#11
+  [nav tick 180] robot 0 -> GarbageCan: dist=1.50 best=1.50 node=#6
+Robot 0 stalled (dist=2.77); switching to goal node #12 for GarbageCan
+  [nav tick 320] robot 0 -> GarbageCan: dist=2.61 best=2.61 node=#12
+Robot 0 stalled (dist=1.50); switching to goal node #7 for GarbageCan
+  [nav tick 200] robot 0 -> GarbageCan: dist=0.98 best=0.98 node=#7
+  [nav tick 340] robot 0 -> GarbageCan: dist=2.61 best=2.61 node=#12
+Robot 0 stalled (dist=0.98); switching to goal node #8 for GarbageCan
+  [nav tick 220] robot 0 -> GarbageCan: dist=1.25 best=1.25 node=#8
+  [nav tick 360] robot 0 -> GarbageCan: dist=2.37 best=2.37 node=#12
+NAV FAIL: robot 0 cannot reach GarbageCan after 12 goal nodes
+GoToObject(GarbageCan) completed with navigation failures: robot1, robot2, robot1
+Reached:  GarbageCan
+  [nav tick 240] robot 0 -> GarbageCan: dist=1.25 best=1.25 node=#8
+Robot 0 stalled (dist=1.25); switching to goal node #9 for GarbageCan
+  [nav tick 260] robot 0 -> GarbageCan: dist=1.79 best=1.79 node=#9
+Robot 0 stalled (dist=1.79); switching to goal node #10 for GarbageCan
+  [nav tick 280] robot 0 -> GarbageCan: dist=1.34 best=1.34 node=#10
+  [nav tick 300] robot 0 -> GarbageCan: dist=1.34 best=1.34 node=#10
+Robot 0 stalled (dist=1.34); switching to goal node #11 for GarbageCan
+  [nav tick 320] robot 0 -> GarbageCan: dist=0.54 best=0.54 node=#11
+Robot 0 stalled (dist=0.54); switching to goal node #12 for GarbageCan
+Robot 0 arrived at goal for GarbageCan (dist=0.24)
+Reached:  GarbageCan
+[{'name': 'GarbageCan', 'contains': ['Book', 'Newspaper'], 'state': None}]
+['Book', 'Newspaper'] GarbageCan GarbageCan_cf0fc6b1
+1 2 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:1.0
+NAV_FAILURES:3 robot1->Newspaper; robot2->Book; robot1->GarbageCan
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

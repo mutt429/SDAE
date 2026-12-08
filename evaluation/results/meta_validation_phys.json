@@ -1,0 +1,1186 @@
+{
+  "seed": 0,
+  "res": 300,
+  "timeout": 7200,
+  "results": [
+    {
+      "task": "FP6-T1",
+      "injected": "DEC",
+      "op": "hallucinate_object",
+      "observable": true,
+      "v_empty": 0.3333,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.3333,
+        "DEC": 0.6667,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 0.556,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "EXEC": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 0.667
+        }
+      },
+      "phi": {
+        "DEC": 0.1851,
+        "ALLOC": 0.3518,
+        "EXEC": 0.1298
+      },
+      "naive": {
+        "DEC": 0.3334,
+        "ALLOC": 0.6667,
+        "EXEC": 0.2227
+      },
+      "top1": "ALLOC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 183.8,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_hallucinate_object_seed0.log",
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "reused-v2"
+        },
+        "opt": {
+          "status": "reused-v2"
+        }
+      }
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "DEC",
+      "op": "drop_action",
+      "observable": false,
+      "v_empty": 0.6667,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.6667,
+        "DEC": 0.6667,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.1667
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.3333,
+        "EXEC": 0.3333
+      },
+      "top1": "ALLOC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 734.1,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_drop_action_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "reused-v2"
+        },
+        "opt": {
+          "status": "reused-v2"
+        }
+      }
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "ALLOC",
+      "op": "break_hold_chain",
+      "observable": false,
+      "v_empty": 0.6667,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.6667,
+        "DEC": 0.6667,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 0.944,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.833
+        }
+      },
+      "phi": {
+        "DEC": 0.0093,
+        "ALLOC": 0.176,
+        "EXEC": 0.148
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.3333,
+        "EXEC": 0.2773
+      },
+      "top1": "ALLOC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 679.6,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_break_hold_chain_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "reused-v2"
+        },
+        "opt": {
+          "status": "reused-v2"
+        }
+      }
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "EXEC",
+      "op": "fail_PickupObject",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.5,
+        "DEC": 0.5,
+        "ALLOC": 0.8333,
+        "DEC+ALLOC": 0.8333,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.3333
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.3333,
+        "EXEC": 0.5
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 687.3,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PickupObject_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 701.0,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PickupObject__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 699.3,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PickupObject__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "E2E": 0.8333,
+          "injected_faults": 1
+        }
+      }
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "EXEC",
+      "op": "fail_PutObject",
+      "observable": false,
+      "v_empty": 0.6667,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.6667,
+        "DEC": 0.6667,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.1667
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.3333,
+        "EXEC": 0.3333
+      },
+      "top1": "ALLOC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 719.2,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PutObject_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 707.8,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PutObject__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 695.5,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP6-T1__inj_fail_PutObject__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "injected_faults": 0
+        }
+      }
+    },
+    {
+      "task": "FP414-T1",
+      "injected": "EXEC",
+      "op": "fail_ToggleObjectOn",
+      "observable": true,
+      "v_empty": 0.8333,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.8333,
+        "DEC": 0.3333,
+        "ALLOC": 0.6667,
+        "DEC+ALLOC": 0.6667,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.0,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.0,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": -0.1667,
+        "ALLOC": 0.0,
+        "EXEC": 0.3333
+      },
+      "naive": {
+        "DEC": -0.5,
+        "ALLOC": -0.1666,
+        "EXEC": 0.1667
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 255.3,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOn_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "E2E": 0.8333,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 85.0,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOn__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.0,
+          "E2E": 0.3333,
+          "injected_faults": 1
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 91.9,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOn__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.0,
+          "E2E": 0.6667,
+          "injected_faults": 1
+        }
+      }
+    },
+    {
+      "task": "FP414-T1",
+      "injected": "EXEC",
+      "op": "fail_ToggleObjectOff",
+      "observable": true,
+      "v_empty": 0.8333,
+      "v_empty_clean": 1.0,
+      "v_table": {
+        "none": 0.8333,
+        "DEC": 0.6667,
+        "ALLOC": 1.0,
+        "DEC+ALLOC": 1.0,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": -0.0555,
+        "ALLOC": 0.1111,
+        "EXEC": 0.1111
+      },
+      "naive": {
+        "DEC": -0.1666,
+        "ALLOC": 0.1667,
+        "EXEC": 0.1667
+      },
+      "top1": "ALLOC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 137.3,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOff_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.5,
+          "E2E": 0.8333,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 82.0,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOff__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 82.2,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP414-T1__inj_fail_ToggleObjectOff__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "injected_faults": 0
+        }
+      }
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "hallucinate_object",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.5,
+        "DEC": 0.6667,
+        "ALLOC": 0.6667,
+        "DEC+ALLOC": 0.6667,
+        "EXEC": 0.667,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "EXEC": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 0.5
+        }
+      },
+      "phi": {
+        "DEC": 0.1111,
+        "ALLOC": 0.1111,
+        "EXEC": 0.2779
+      },
+      "naive": {
+        "DEC": 0.1667,
+        "ALLOC": 0.1667,
+        "EXEC": 0.167
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 156.1,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_hallucinate_object_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "reused-v2"
+        },
+        "opt": {
+          "status": "reused-v2"
+        }
+      }
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "drop_subtask",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.5,
+        "DEC": 0.6667,
+        "ALLOC": 0.6667,
+        "DEC+ALLOC": 0.6667,
+        "EXEC": 0.833,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "EXEC": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0834,
+        "ALLOC": 0.0834,
+        "EXEC": 0.3332
+      },
+      "naive": {
+        "DEC": 0.1667,
+        "ALLOC": 0.1667,
+        "EXEC": 0.333
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 157.7,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_drop_subtask_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "reused-v2"
+        },
+        "opt": {
+          "status": "reused-v2"
+        }
+      }
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "drop_action",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.5,
+        "DEC": 0.6667,
+        "ALLOC": 0.6667,
+        "DEC+ALLOC": 0.6667,
+        "EXEC": 0.833,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "EXEC": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0834,
+        "ALLOC": 0.0834,
+        "EXEC": 0.3332
+      },
+      "naive": {
+        "DEC": 0.1667,
+        "ALLOC": 0.1667,
+        "EXEC": 0.333
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 111.4,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_drop_action_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "reused-v2"
+        },
+        "opt": {
+          "status": "reused-v2"
+        }
+      }
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "ALLOC",
+      "op": "misassign",
+      "observable": false,
+      "v_empty": 0.6667,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.6667,
+        "DEC": 0.6667,
+        "ALLOC": 0.6667,
+        "DEC+ALLOC": 0.6667,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.3333
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.3333
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": false,
+      "hit_top1_tie": false,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 225.8,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_misassign_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "injected_faults": 0
+        },
+        "cf": {
+          "status": "reused-v2"
+        },
+        "opt": {
+          "status": "reused-v2"
+        }
+      }
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "EXEC",
+      "op": "fail_ToggleObjectOn",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.5,
+        "DEC": 0.5,
+        "ALLOC": 0.5,
+        "DEC+ALLOC": 0.5,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.5
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.5
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 110.7,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_ToggleObjectOn_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 109.7,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_ToggleObjectOn__cf_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 229.4,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_ToggleObjectOn__opt_seed0.log",
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.5,
+          "injected_faults": 1
+        }
+      }
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "EXEC",
+      "op": "fail_OpenObject",
+      "observable": true,
+      "v_empty": 0.3333,
+      "v_empty_clean": 0.6667,
+      "v_table": {
+        "none": 0.3333,
+        "DEC": 0.3333,
+        "ALLOC": 0.3333,
+        "DEC+ALLOC": 0.3333,
+        "EXEC": 1.0,
+        "DEC+EXEC": 1.0,
+        "ALLOC+EXEC": 1.0,
+        "DEC+ALLOC+EXEC": 1.0
+      },
+      "components": {
+        "none": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "DEC": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "ALLOC": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "status": "ok"
+        },
+        "EXEC": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0
+        }
+      },
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.6667
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.6667
+      },
+      "top1": "EXEC",
+      "hit_top1_strict": true,
+      "hit_top1_tie": true,
+      "naive_miss": false,
+      "shapley_miss": false,
+      "rollouts": {
+        "real": {
+          "status": "ok",
+          "duration_s": 107.4,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_OpenObject_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.3333,
+          "injected_faults": 1
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 110.4,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_OpenObject__cf_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.3333,
+          "injected_faults": 1
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 227.7,
+          "error": null,
+          "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4__inj_fail_OpenObject__opt_seed0.log",
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 0.5,
+          "E2E": 0.3333,
+          "injected_faults": 1
+        }
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "task": "FP6-T1",
+      "stage": "DEC",
+      "op": "drop_subtask",
+      "reason": "plan has a single subtask"
+    },
+    {
+      "task": "FP6-T1",
+      "stage": "ALLOC",
+      "op": "misassign",
+      "reason": "no skill-mismatched robot available"
+    },
+    {
+      "task": "FP6-T1",
+      "stage": "ALLOC",
+      "op": "serialize",
+      "reason": "no parallel groups (no-op) or RU already at floor 0 -- provably unobservable on this task"
+    },
+    {
+      "task": "FP414-T1",
+      "stage": "DEC",
+      "op": "hallucinate_object",
+      "reason": "goal-free task: GCR vacuous, content defects cannot lower the score"
+    },
+    {
+      "task": "FP414-T1",
+      "stage": "DEC",
+      "op": "drop_subtask",
+      "reason": "goal-free task: GCR vacuous, content defects cannot lower the score"
+    },
+    {
+      "task": "FP414-T1",
+      "stage": "DEC",
+      "op": "drop_action",
+      "reason": "goal-free task: GCR vacuous, content defects cannot lower the score"
+    },
+    {
+      "task": "FP414-T1",
+      "stage": "ALLOC",
+      "op": "break_hold_chain",
+      "reason": "not applicable / goal-free"
+    },
+    {
+      "task": "FP414-T1",
+      "stage": "ALLOC",
+      "op": "misassign",
+      "reason": "not applicable / goal-free"
+    },
+    {
+      "task": "FP414-T1",
+      "stage": "ALLOC",
+      "op": "serialize",
+      "reason": "no parallel groups (no-op) or RU already at floor 0 -- provably unobservable on this task"
+    },
+    {
+      "task": "FP303-T4",
+      "stage": "ALLOC",
+      "op": "break_hold_chain",
+      "reason": "no PickupObject followed by Put/Throw"
+    },
+    {
+      "task": "FP303-T4",
+      "stage": "ALLOC",
+      "op": "serialize",
+      "reason": "no parallel groups (no-op) or RU already at floor 0 -- provably unobservable on this task"
+    }
+  ],
+  "summary": {
+    "n_scenarios": 13,
+    "n_observable": 9,
+    "n_not_observable": 4,
+    "shapley_top1_strict": 0.4444,
+    "shapley_top1_tie": 0.5556,
+    "naive_miss_rate": 0.0,
+    "shapley_miss_rate": 0.0,
+    "exec_only": {
+      "n": 5,
+      "top1_strict": 0.8,
+      "shapley_miss": 0.0
+    },
+    "content_only": {
+      "n": 4,
+      "top1_strict": 0.0,
+      "top1_tie": 0.0,
+      "shapley_miss": 0.0,
+      "note": "DEC/ALLOC injections share the plan-replacement channel: both oracles produce complete clean plans, so top-1 may fall on either stage; EXEC attribution stays ~0."
+    }
+  },
+  "diagnosis": {
+    "FP6-T1__inj_fail_PutObject": "not observable: the faulted action (final PutObject) is never dispatched by the executor -- the consumer thread stalls after the CounterTop navigation failure and the 240s drain timeout closes the rollout. Verified by a manual rerun with INJECT_FAIL_SKILLS=PutObject set: no INJECTED EXEC FAULT line, Exec=1.0. Pre-existing executor behaviour (the clean main-experiment FP6-T1 rollouts likewise dispatch only 2 of 3 manipulation actions).",
+    "FP6-T1__inj_break_hold_chain": "not observable: the only measurable channel of this defect is the same final PutObject, which is never dispatched (see fail_PutObject).",
+    "FP414-T1__inj_fail_ToggleObjectOff": "top-1 is a tie between ALLOC and EXEC (both 0.111): the golden decomposition (cf) and the optimal allocation (opt) contain no switch-off action at all, so swapping the plan removes the faulted action; fixing the executor also removes it. Tie-tolerant criterion counts this as a hit.",
+    "FP303-T4 content injections": "top-1 falls on EXEC although the defect is in the plan: the symbolic EXEC reference scores RU=1 for thread-parallel plans (unified structural accounting) while every physical rollout scores RU=0 (no_trans heuristic), so v(EXEC) carries a structural +RU bonus that dominates the small content-level drop. phi_DEC / phi_ALLOC remain positive (no miss). This mirrors the main protocol's v-table construction exactly.",
+    "repro": "manual rerun of the fail_PutObject executable with the env hook set: exit 0, Exec=1.0, no INJECTED line -> confirms the action-dispatch loss, not an env-var or hook failure."
+  }
+}

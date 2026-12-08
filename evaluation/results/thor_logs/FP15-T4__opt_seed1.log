@@ -1,0 +1,146 @@
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.4807932376861572, 'y': 1.606137990951538, 'z': 2.1844160556793213}
+  [nav tick 0] robot 0 -> Microwave: dist=1.95 best=1.95 node=#0
+  [nav tick 20] robot 0 -> Microwave: dist=1.95 best=1.95 node=#0
+Robot 0 stalled (dist=1.95); switching to goal node #1 for Microwave
+  [nav tick 40] robot 0 -> Microwave: dist=1.46 best=1.46 node=#1
+  [nav tick 60] robot 0 -> Microwave: dist=1.00 best=1.00 node=#1
+  [nav tick 80] robot 0 -> Microwave: dist=0.49 best=0.49 node=#1
+Robot 0 stalled (dist=0.53); switching to goal node #2 for Microwave
+  [nav tick 100] robot 0 -> Microwave: dist=0.75 best=0.78 node=#2
+  [nav tick 120] robot 0 -> Microwave: dist=0.75 best=0.78 node=#2
+Robot 0 stalled (dist=0.75); switching to goal node #3 for Microwave
+  [nav tick 140] robot 0 -> Microwave: dist=1.47 best=1.23 node=#3
+Robot 0 stalled (dist=1.47); switching to goal node #4 for Microwave
+  [nav tick 160] robot 0 -> Microwave: dist=0.53 best=0.53 node=#4
+Robot 0 arrived at goal for Microwave (dist=0.04)
+Reached:  Microwave
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.48, 'y': 1.43, 'z': 2.18}
+  [nav tick 0] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.31 best=0.31 node=#0
+  [nav tick 20] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.75 best=0.31 node=#0
+Robot 0 stalled (dist=0.75); switching to goal node #1 for Microwave|-03.48|+01.43|+02.18
+Robot 0 arrived at goal for Microwave|-03.48|+01.43|+02.18 (dist=0.21)
+Reached:  Microwave|-03.48|+01.43|+02.18
+Going to  Potato|-01.80|+00.91|+00.52 {'x': -1.801037311553955, 'y': 0.9173721075057983, 'z': 0.5217834711074829}
+  [nav tick 0] robot 0 -> Potato: dist=1.56 best=1.56 node=#0
+  [nav tick 20] robot 0 -> Potato: dist=1.56 best=1.56 node=#0
+Robot 0 stalled (dist=1.56); switching to goal node #1 for Potato
+  [nav tick 40] robot 0 -> Potato: dist=1.56 best=1.56 node=#1
+Robot 0 stalled (dist=1.56); switching to goal node #2 for Potato
+  [nav tick 60] robot 0 -> Potato: dist=1.39 best=1.39 node=#2
+  [nav tick 80] robot 0 -> Potato: dist=1.16 best=1.16 node=#2
+Robot 0 stalled (dist=1.16); switching to goal node #3 for Potato
+  [nav tick 100] robot 0 -> Potato: dist=1.81 best=1.81 node=#3
+  [nav tick 120] robot 0 -> Potato: dist=2.06 best=1.81 node=#3
+Robot 0 stalled (dist=2.06); switching to goal node #4 for Potato
+  [nav tick 140] robot 0 -> Potato: dist=1.32 best=1.32 node=#4
+Robot 0 stalled (dist=1.32); switching to goal node #5 for Potato
+  [nav tick 160] robot 0 -> Potato: dist=2.30 best=2.30 node=#5
+  [nav tick 180] robot 0 -> Potato: dist=2.06 best=2.06 node=#5
+Robot 0 stalled (dist=2.06); switching to goal node #6 for Potato
+  [nav tick 200] robot 0 -> Potato: dist=1.54 best=1.54 node=#6
+Robot 0 stalled (dist=1.79); switching to goal node #7 for Potato
+  [nav tick 220] robot 0 -> Potato: dist=1.54 best=1.54 node=#7
+  [nav tick 240] robot 0 -> Potato: dist=1.54 best=1.54 node=#7
+Robot 0 stalled (dist=1.54); switching to goal node #8 for Potato
+  [nav tick 260] robot 0 -> Potato: dist=1.79 best=1.79 node=#8
+  [nav tick 280] robot 0 -> Potato: dist=1.54 best=1.54 node=#8
+Robot 0 stalled (dist=1.54); switching to goal node #9 for Potato
+  [nav tick 300] robot 0 -> Potato: dist=0.75 best=0.75 node=#9
+Robot 0 stalled (dist=0.94); switching to goal node #10 for Potato
+  [nav tick 320] robot 0 -> Potato: dist=1.04 best=1.04 node=#10
+  [nav tick 340] robot 0 -> Potato: dist=1.04 best=1.04 node=#10
+Robot 0 stalled (dist=1.04); switching to goal node #11 for Potato
+  [nav tick 360] robot 0 -> Potato: dist=0.83 best=0.83 node=#11
+  [nav tick 380] robot 0 -> Potato: dist=0.55 best=0.55 node=#11
+Robot 0 stalled (dist=0.52); switching to goal node #12 for Potato
+  [nav tick 420] robot 0 -> Potato: dist=1.39 best=1.39 node=#12
+NAV FAIL: robot 0 cannot reach Potato after 12 goal nodes
+GoToObject(Potato) completed with navigation failures: robot1
+Reached:  Potato
+PIcking:  Potato
+Picking Up  Potato|-01.80|+00.91|+00.52 {'x': -1.801037311553955, 'y': 0.9173721075057983, 'z': 0.5217834711074829}
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.4807932376861572, 'y': 1.606137990951538, 'z': 2.1844160556793213}
+  [nav tick 0] robot 0 -> Microwave: dist=1.14 best=1.14 node=#0
+  [nav tick 20] robot 0 -> Microwave: dist=1.14 best=1.14 node=#0
+Robot 0 stalled (dist=1.14); switching to goal node #1 for Microwave
+  [nav tick 40] robot 0 -> Microwave: dist=0.69 best=0.69 node=#1
+Robot 0 stalled (dist=0.93); switching to goal node #2 for Microwave
+  [nav tick 60] robot 0 -> Microwave: dist=0.69 best=0.69 node=#2
+Robot 0 stalled (dist=0.69); switching to goal node #3 for Microwave
+Robot 0 arrived at goal for Microwave (dist=0.14)
+Reached:  Microwave
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.48, 'y': 1.43, 'z': 2.18}
+  [nav tick 0] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=1.39 best=1.39 node=#0
+  [nav tick 20] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.75 best=0.75 node=#0
+  [nav tick 40] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.31 best=0.31 node=#0
+Robot 0 stalled (dist=0.31); switching to goal node #1 for Microwave|-03.48|+01.43|+02.18
+  [nav tick 60] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.29 best=0.29 node=#1
+Robot 0 arrived at goal for Microwave|-03.48|+01.43|+02.18 (dist=0.04)
+Reached:  Microwave|-03.48|+01.43|+02.18
+Switching On:  Microwave
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.48, 'y': 1.43, 'z': 2.18}
+  [nav tick 0] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.52 best=0.52 node=#0
+  [nav tick 20] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.52 best=0.52 node=#0
+Robot 0 stalled (dist=0.52); switching to goal node #1 for Microwave|-03.48|+01.43|+02.18
+Robot 0 arrived at goal for Microwave|-03.48|+01.43|+02.18 (dist=0.04)
+Reached:  Microwave|-03.48|+01.43|+02.18
+Switching Off:  Microwave
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.48, 'y': 1.43, 'z': 2.18}
+  [nav tick 0] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.52 best=0.52 node=#0
+  [nav tick 20] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.52 best=0.52 node=#0
+Robot 0 stalled (dist=0.52); switching to goal node #1 for Microwave|-03.48|+01.43|+02.18
+Robot 0 arrived at goal for Microwave|-03.48|+01.43|+02.18 (dist=0.04)
+Reached:  Microwave|-03.48|+01.43|+02.18
+Going to  Microwave|-03.48|+01.43|+02.18 {'x': -3.48, 'y': 1.43, 'z': 2.18}
+  [nav tick 0] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.52 best=0.52 node=#0
+  [nav tick 20] robot 0 -> Microwave|-03.48|+01.43|+02.18: dist=0.30 best=0.30 node=#0
+Robot 0 arrived at goal for Microwave|-03.48|+01.43|+02.18 (dist=0.10)
+Reached:  Microwave|-03.48|+01.43|+02.18
+PIcking:  Potato
+Picking Up  Potato|-01.80|+00.91|+00.52 {'x': -1.801037311553955, 'y': 0.9173721075057983, 'z': 0.5217834711074829}
+Going to  Fridge|-00.44|+00.01|+04.00 {'x': -0.43213582038879395, 'y': 0.947960376739502, 'z': 3.9271628856658936}
+  [nav tick 0] robot 0 -> Fridge: dist=0.50 best=0.50 node=#0
+  [nav tick 20] robot 0 -> Fridge: dist=0.50 best=0.50 node=#0
+Robot 0 stalled (dist=0.50); switching to goal node #1 for Fridge
+  [nav tick 40] robot 0 -> Fridge: dist=0.56 best=0.56 node=#1
+Robot 0 stalled (dist=0.56); switching to goal node #2 for Fridge
+  [nav tick 60] robot 0 -> Fridge: dist=0.56 best=0.56 node=#2
+Robot 0 stalled (dist=0.56); switching to goal node #3 for Fridge
+  [nav tick 80] robot 0 -> Fridge: dist=0.71 best=0.71 node=#3
+  [nav tick 100] robot 0 -> Fridge: dist=0.71 best=0.71 node=#3
+Robot 0 stalled (dist=0.71); switching to goal node #4 for Fridge
+Robot 0 arrived at goal for Fridge (dist=0.25)
+Reached:  Fridge
+Going to  Fridge|-00.44|+00.01|+04.00 {'x': -0.44, 'y': 0.01, 'z': 4.0}
+  [nav tick 0] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.50 best=0.50 node=#0
+  [nav tick 20] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.50 best=0.50 node=#0
+Robot 0 stalled (dist=0.50); switching to goal node #1 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 40] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.56 best=0.56 node=#1
+Robot 0 stalled (dist=0.56); switching to goal node #2 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 60] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.56 best=0.56 node=#2
+Robot 0 stalled (dist=0.56); switching to goal node #3 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 80] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.71 best=0.71 node=#3
+  [nav tick 100] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.71 best=0.71 node=#3
+Robot 0 stalled (dist=0.71); switching to goal node #4 for Fridge|-00.44|+00.01|+04.00
+Robot 0 arrived at goal for Fridge|-00.44|+00.01|+04.00 (dist=0.25)
+Reached:  Fridge|-00.44|+00.01|+04.00
+Going to  Fridge|-00.44|+00.01|+04.00 {'x': -0.44, 'y': 0.01, 'z': 4.0}
+  [nav tick 0] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.50 best=0.50 node=#0
+  [nav tick 20] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.50 best=0.50 node=#0
+Robot 0 stalled (dist=0.50); switching to goal node #1 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 40] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.56 best=0.56 node=#1
+Robot 0 stalled (dist=0.56); switching to goal node #2 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 60] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.56 best=0.56 node=#2
+Robot 0 stalled (dist=0.56); switching to goal node #3 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 80] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.71 best=0.71 node=#3
+  [nav tick 100] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=0.71 best=0.71 node=#3
+Robot 0 stalled (dist=0.71); switching to goal node #4 for Fridge|-00.44|+00.01|+04.00
+Robot 0 arrived at goal for Fridge|-00.44|+00.01|+04.00 (dist=0.25)
+Reached:  Fridge|-00.44|+00.01|+04.00
+[{'name': 'Fridge', 'contains': ['Potato'], 'state': None}, {'name': 'Potato', 'contains': [], 'state': 'COOKED'}]
+['Potato'] Fridge Fridge_3a5dc7cc
+Potato Egg|-00.15|+01.01|+03.90
+2 2 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:0
+NAV_FAILURES:1 robot1->Potato
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

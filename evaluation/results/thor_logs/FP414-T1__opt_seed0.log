@@ -1,0 +1,17 @@
+Going to  Faucet|-00.43|+00.00|+00.76 {'x': -0.4437064826488495, 'y': 0.4478023052215576, 'z': 0.8464309573173523}
+  [nav tick 0] robot 0 -> Faucet: dist=2.46 best=2.46 node=#0
+  [nav tick 20] robot 0 -> Faucet: dist=1.75 best=1.75 node=#0
+  [nav tick 40] robot 0 -> Faucet: dist=0.33 best=0.33 node=#0
+Robot 0 stalled (dist=0.33); switching to goal node #1 for Faucet
+  [nav tick 80] robot 0 -> Faucet: dist=0.57 best=0.57 node=#1
+Robot 0 arrived at goal for Faucet (dist=0.08)
+Reached:  Faucet
+Switching On:  Faucet
+Going to  Faucet|-00.43|+00.00|+00.76 {'x': -0.43, 'y': 0.0, 'z': 0.76}
+Robot 0 arrived at goal for Faucet|-00.43|+00.00|+00.76 (dist=0.18)
+Reached:  Faucet|-00.43|+00.00|+00.76
+[]
+1 1 1
+SR:1, TC:1, GCR:1, Exec:1.0, RU:1
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

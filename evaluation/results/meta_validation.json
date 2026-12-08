@@ -1,0 +1,606 @@
+{
+  "n_scenarios": 27,
+  "n_observable": 10,
+  "n_counted": 4,
+  "dec_note": "DEC injections excluded from statistics (no LLM counterfactual in this script); DEC attribution evidenced by full-protocol run (FP21-T5).",
+  "shapley_top1": 1.0,
+  "naive_miss_rate": 0.0,
+  "shapley_miss_rate": 0.0,
+  "n_excluded_dec": 6,
+  "results": [
+    {
+      "task": "FP6-T1",
+      "injected": "DEC",
+      "op": "hallucinate_object",
+      "observable": true,
+      "v_empty": 0.944,
+      "v_empty_clean": 1.0,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.056,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.056,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": true,
+      "shapley_miss": true
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "DEC",
+      "op": "drop_action",
+      "observable": false,
+      "v_empty": 1.0,
+      "v_empty_clean": 1.0,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "ALLOC",
+      "op": "serialize",
+      "observable": false,
+      "v_empty": 1.0,
+      "v_empty_clean": 1.0,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "EXEC",
+      "op": "fail_PickupObject",
+      "observable": true,
+      "v_empty": 0.857,
+      "v_empty_clean": 1.0,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.143
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.143
+      },
+      "top1": "EXEC",
+      "hit_top1": true,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "EXEC",
+      "op": "fail_PutObject",
+      "observable": true,
+      "v_empty": 0.905,
+      "v_empty_clean": 1.0,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.095
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.095
+      },
+      "top1": "EXEC",
+      "hit_top1": true,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "EXEC",
+      "op": "fail_SliceObject",
+      "observable": true,
+      "v_empty": 0.571,
+      "v_empty_clean": 1.0,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.429
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.429
+      },
+      "top1": "EXEC",
+      "hit_top1": true,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "DEC+EXEC",
+      "op": "drop_action+fail_PutObject",
+      "observable": false,
+      "v_empty": 1.0,
+      "v_empty_clean": 1.0,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": -0.0475,
+        "EXEC": 0.0475
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": -0.095,
+        "EXEC": 0.0
+      },
+      "top1": "EXEC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T1",
+      "injected": "DEC+ALLOC",
+      "op": "hallucinate+serialize",
+      "observable": true,
+      "v_empty": 0.944,
+      "v_empty_clean": 1.0,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.056,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.056,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": true,
+      "naive_miss": true,
+      "shapley_miss": true
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "DEC",
+      "op": "drop_action",
+      "observable": false,
+      "v_empty": 0.667,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "ALLOC",
+      "op": "misassign",
+      "observable": false,
+      "v_empty": 0.583,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "ALLOC",
+      "op": "serialize",
+      "observable": false,
+      "v_empty": 0.583,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "ALLOC",
+      "op": "break_hold_chain",
+      "observable": false,
+      "v_empty": 1.0,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "EXEC",
+      "op": "fail_PickupObject",
+      "observable": true,
+      "v_empty": 0.467,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.2085,
+        "EXEC": 0.3245
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.116
+      },
+      "top1": "EXEC",
+      "hit_top1": true,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "EXEC",
+      "op": "fail_PutObject",
+      "observable": false,
+      "v_empty": 0.583,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.1835,
+        "EXEC": 0.2335
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": -0.05,
+        "EXEC": 0.0
+      },
+      "top1": "EXEC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "EXEC",
+      "op": "fail_SliceObject",
+      "observable": false,
+      "v_empty": 0.583,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "DEC+EXEC",
+      "op": "drop_action+fail_PutObject",
+      "observable": false,
+      "v_empty": 0.667,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0995,
+        "EXEC": 0.2335
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": -0.134,
+        "EXEC": 0.0
+      },
+      "top1": "EXEC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP6-T3",
+      "injected": "DEC+ALLOC",
+      "op": "hallucinate+serialize",
+      "observable": false,
+      "v_empty": 0.583,
+      "v_empty_clean": 0.583,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "drop_subtask",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.5,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.5,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": true,
+      "shapley_miss": true
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "hallucinate_object",
+      "observable": true,
+      "v_empty": 0.583,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.417,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": true,
+      "shapley_miss": true
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC",
+      "op": "drop_action",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.5,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.5,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": true,
+      "shapley_miss": true
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "ALLOC",
+      "op": "misassign",
+      "observable": false,
+      "v_empty": 0.667,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "ALLOC",
+      "op": "serialize",
+      "observable": false,
+      "v_empty": 1.0,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.0
+      },
+      "top1": "DEC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "EXEC",
+      "op": "fail_PickupObject",
+      "observable": false,
+      "v_empty": 0.667,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "EXEC",
+      "op": "fail_PutObject",
+      "observable": false,
+      "v_empty": 0.667,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "EXEC",
+      "op": "fail_SliceObject",
+      "observable": false,
+      "v_empty": 0.667,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.333,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC+EXEC",
+      "op": "drop_action+fail_PutObject",
+      "observable": true,
+      "v_empty": 0.5,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.5,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.5,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": true,
+      "shapley_miss": true
+    },
+    {
+      "task": "FP303-T4",
+      "injected": "DEC+ALLOC",
+      "op": "hallucinate+serialize",
+      "observable": false,
+      "v_empty": 0.917,
+      "v_empty_clean": 0.667,
+      "phi": {
+        "DEC": 0.0,
+        "ALLOC": 0.083,
+        "EXEC": 0.0
+      },
+      "naive": {
+        "DEC": 0.0,
+        "ALLOC": 0.083,
+        "EXEC": 0.0
+      },
+      "top1": "ALLOC",
+      "hit_top1": false,
+      "naive_miss": false,
+      "shapley_miss": false
+    }
+  ]
+}

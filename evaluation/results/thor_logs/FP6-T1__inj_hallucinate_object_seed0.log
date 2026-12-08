@@ -1,0 +1,29 @@
+Going to  Knife|-00.64|+00.91|+01.62 {'x': -0.6178590059280396, 'y': 0.9067923426628113, 'z': 1.6430227756500244}
+  [nav tick 0] robot 0 -> Knife: dist=0.56 best=0.56 node=#0
+  [nav tick 20] robot 0 -> Knife: dist=0.32 best=0.32 node=#0
+Robot 0 arrived at goal for Knife (dist=0.07)
+Reached:  Knife
+PIcking:  Knife
+Picking Up  Knife|-00.64|+00.91|+01.62 {'x': -0.6178590059280396, 'y': 0.9067923426628113, 'z': 1.6430227756500244}
+GOBJECT NOT FOUND: UnicornObject
+Slicing:  UnicornObject
+GOBJECT NOT FOUND: UnicornObject
+Going to  CounterTop|-00.36|+00.95|+01.09 {'x': -0.34021228551864624, 'y': 0.9094499349594116, 'z': 1.0938019752502441}
+  [nav tick 0] robot 0 -> CounterTop: dist=1.47 best=1.47 node=#0
+  [nav tick 20] robot 0 -> CounterTop: dist=1.66 best=1.47 node=#0
+Robot 0 stalled (dist=1.66); switching to goal node #1 for CounterTop
+  [nav tick 40] robot 0 -> CounterTop: dist=1.32 best=1.32 node=#1
+Robot 0 stalled (dist=1.37); switching to goal node #2 for CounterTop
+  [nav tick 60] robot 0 -> CounterTop: dist=1.16 best=1.16 node=#2
+  [nav tick 80] robot 0 -> CounterTop: dist=1.09 best=1.09 node=#2
+Robot 0 stalled (dist=1.09); switching to goal node #3 for CounterTop
+  [nav tick 100] robot 0 -> CounterTop: dist=1.73 best=1.52 node=#3
+  [nav tick 120] robot 0 -> CounterTop: dist=1.72 best=1.52 node=#3
+Robot 0 stalled (dist=1.79); switching to goal node #4 for CounterTop
+Robot 0 arrived at goal for CounterTop (dist=0.06)
+Reached:  CounterTop
+[{'name': 'Tomato', 'contains': [], 'state': 'SLICED'}]
+1 1 0
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

@@ -1,0 +1,23 @@
+SR solved pairs: s0=3 s1=10 s2=5 total=18/87 -> SR=0.2069
+  s0 solved: ['FP303-T4', 'FP414-T1', 'FP6-T1']
+s0 harmonic: phiEXEC_sum=8.100 gap_sum=9.144 share=0.886
+s1 harmonic: phiEXEC_sum=5.922 gap_sum=7.255 share=0.816
+s2 harmonic: phiEXEC_sum=6.348 gap_sum=8.422 share=0.754
+
+nav failures (29 tasks, main 3 rounds): real=132 cf=109 opt=135
+  real per round: s0/s1/s2 = [25, 46, 61]
+  completed real rollouts=81/87, affected by nav failure=45
+  stall switches total=6217
+  top real nav tasks: [('FP15-T5', 14), ('FP15-T3', 12), ('FP15-T4', 12), ('FP209-T4', 11), ('FP209-T3', 10), ('FP414-T5', 9)]
+accepted_but_unmet (Exec=1 & GCR<1, from harmonised cells): real=58/87 cf=60/87 opt=64/90
+failures: 16 -> [('s0', 'FP209-T5', 'real', 'timeout'), ('s0', 'FP209-T5', 'cf', 'timeout'), ('s0', 'FP303-T1', 'real', 'timeout'), ('s0', 'FP303-T1', 'cf', 'timeout'), ('s0', 'FP303-T1', 'opt', 'timeout'), ('s0', 'FP414-T1', 'cf', 'incomplete'), ('s1', 'FP209-T5', 'real', 'incomplete'), ('s1', 'FP209-T5', 'cf', 'incomplete'), ('s1', 'FP303-T1', 'real', 'incomplete'), ('s1', 'FP303-T1', 'cf', 'incomplete'), ('s1', 'FP303-T1', 'opt', 'incomplete'), ('s2', 'FP209-T5', 'real', 'incomplete'), ('s2', 'FP209-T5', 'cf', 'incomplete'), ('s2', 'FP303-T1', 'real', 'incomplete'), ('s2', 'FP303-T1', 'cf', 'incomplete'), ('s2', 'FP303-T1', 'opt', 'incomplete')]
+durations: n=242, total=45.2h, median=609.8s, max=3187.5s
+top1 same s0-s1: 22/29
+top1 same s0-s2: 22/29
+top1 same s1-s2: 23/29
+all-3 top1=EXEC: 17/29; all-3 EXEC positive: 20/29
+
+contract (29): union=8 ['FP15-T5', 'FP209-T5', 'FP21-T6', 'FP303-T1', 'FP414-T2', 'FP414-T3', 'FP414-T4', 'FP6-T3']
+  hard(any DEC viol)=3 ['FP414-T2', 'FP414-T3', 'FP414-T4']
+  soft(only ALLOC viol)=5 ['FP15-T5', 'FP209-T5', 'FP21-T6', 'FP303-T1', 'FP6-T3']
+  stable in all 3 rounds=6 ['FP209-T5', 'FP21-T6', 'FP414-T2', 'FP414-T3', 'FP414-T4', 'FP6-T3']

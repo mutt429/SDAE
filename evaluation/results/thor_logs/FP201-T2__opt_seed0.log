@@ -1,0 +1,40 @@
+Going to  Pillow|-03.15|+00.68|+03.42 {'x': -3.146038770675659, 'y': 0.6724429726600647, 'z': 3.419931411743164}
+  [nav tick 0] robot 0 -> Pillow: dist=4.03 best=4.03 node=#0
+  [nav tick 20] robot 0 -> Pillow: dist=4.03 best=4.03 node=#0
+Robot 0 stalled (dist=4.03); switching to goal node #1 for Pillow
+  [nav tick 40] robot 0 -> Pillow: dist=3.91 best=3.91 node=#1
+Robot 0 stalled (dist=3.91); switching to goal node #2 for Pillow
+  [nav tick 60] robot 0 -> Pillow: dist=3.89 best=3.89 node=#2
+Robot 0 stalled (dist=3.89); switching to goal node #3 for Pillow
+  [nav tick 80] robot 0 -> Pillow: dist=3.72 best=3.72 node=#3
+  [nav tick 100] robot 0 -> Pillow: dist=3.72 best=3.72 node=#3
+Robot 0 stalled (dist=3.72); switching to goal node #4 for Pillow
+  [nav tick 120] robot 0 -> Pillow: dist=4.16 best=4.16 node=#4
+Robot 0 stalled (dist=4.16); switching to goal node #5 for Pillow
+  [nav tick 140] robot 0 -> Pillow: dist=4.07 best=4.07 node=#5
+Robot 0 stalled (dist=4.07); switching to goal node #6 for Pillow
+  [nav tick 160] robot 0 -> Pillow: dist=3.81 best=3.81 node=#6
+  [nav tick 180] robot 0 -> Pillow: dist=3.81 best=3.81 node=#6
+Robot 0 stalled (dist=3.81); switching to goal node #7 for Pillow
+  [nav tick 200] robot 0 -> Pillow: dist=2.66 best=2.66 node=#7
+Robot 0 stalled (dist=2.66); switching to goal node #8 for Pillow
+  [nav tick 220] robot 0 -> Pillow: dist=2.47 best=2.47 node=#8
+Robot 0 stalled (dist=2.47); switching to goal node #9 for Pillow
+  [nav tick 240] robot 0 -> Pillow: dist=3.55 best=3.55 node=#9
+Robot 0 stalled (dist=3.55); switching to goal node #10 for Pillow
+  [nav tick 260] robot 0 -> Pillow: dist=2.85 best=2.85 node=#10
+  [nav tick 280] robot 0 -> Pillow: dist=2.85 best=2.85 node=#10
+Robot 0 stalled (dist=2.85); switching to goal node #11 for Pillow
+  [nav tick 300] robot 0 -> Pillow: dist=2.30 best=2.30 node=#11
+Robot 0 stalled (dist=2.30); switching to goal node #12 for Pillow
+  [nav tick 320] robot 0 -> Pillow: dist=4.30 best=4.30 node=#12
+NAV FAIL: robot 0 cannot reach Pillow after 12 goal nodes
+GoToObject(Pillow) completed with navigation failures: robot1
+Reached:  Pillow
+PIcking:  Pillow
+Picking Up  Pillow|-03.15|+00.68|+03.42 {'x': -3.146038770675659, 'y': 0.6724429726600647, 'z': 3.419931411743164}
+[{'name': 'Pillow', 'contains': [], 'state': 'PICKED'}]
+1 1 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:1
+NAV_FAILURES:1 robot1->Pillow
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

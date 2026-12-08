@@ -1,0 +1,131 @@
+Going to  Going to  Watch|-02.79|+00.58|-02.07 WateringCan|-07.99|+00.00|-04.63 {'x': -2.7899975776672363, 'y': 0.5968420505523682, 'z': -2.068986415863037}
+{'x': -8.001787185668945, 'y': 0.09862761199474335, 'z': -4.629465579986572}  [nav tick 0] robot 0 -> Watch: dist=1.06 best=1.06 node=#0
+
+  [nav tick 0] robot 0 -> WateringCan: dist=4.25 best=4.25 node=#0
+  [nav tick 20] robot 0 -> WateringCan: dist=4.25 best=4.25 node=#0
+  [nav tick 20] robot 0 -> Watch: dist=1.06 best=1.06 node=#0
+Robot 0 stalled (dist=4.25); switching to goal node #1 for WateringCan
+Robot 0 stalled (dist=1.06); switching to goal node #1 for Watch
+  [nav tick 40] robot 0 -> WateringCan: dist=4.01 best=4.01 node=#1
+  [nav tick 40] robot 0 -> Watch: dist=1.25 best=1.25 node=#1
+Robot 0 stalled (dist=1.25); switching to goal node #2 for Watch
+  [nav tick 60] robot 0 -> WateringCan: dist=3.77 best=3.77 node=#1
+  [nav tick 60] robot 0 -> Watch: dist=0.68 best=0.68 node=#2
+  [nav tick 80] robot 0 -> WateringCan: dist=3.27 best=3.27 node=#1
+  [nav tick 80] robot 0 -> Watch: dist=0.44 best=0.44 node=#2
+Robot 0 arrived at goal for Watch (dist=0.19)
+Reached:  Watch
+PIcking:  Watch
+Picking Up  Watch|-02.79|+00.58|-02.07 {'x': -2.790006160736084, 'y': 0.5968418121337891, 'z': -2.0690956115722656}
+Going to  Box|-02.36|+00.25|-01.65 {'x': -2.4611172676086426, 'y': 0.1576841026544571, 'z': -1.6734962463378906}
+  [nav tick 0] robot 0 -> Box: dist=0.72 best=0.72 node=#0
+  [nav tick 100] robot 0 -> WateringCan: dist=3.03 best=3.03 node=#1
+  [nav tick 20] robot 0 -> Box: dist=1.15 best=0.72 node=#0
+Robot 0 stalled (dist=1.15); switching to goal node #1 for Box
+  [nav tick 120] robot 0 -> WateringCan: dist=2.54 best=2.54 node=#1
+  [nav tick 40] robot 0 -> Box: dist=1.42 best=1.42 node=#1
+Robot 0 stalled (dist=1.42); switching to goal node #2 for Box
+  [nav tick 140] robot 0 -> WateringCan: dist=2.29 best=2.29 node=#1
+  [nav tick 60] robot 0 -> Box: dist=0.99 best=0.99 node=#2
+  [nav tick 160] robot 0 -> WateringCan: dist=1.80 best=1.80 node=#1
+Robot 0 stalled (dist=0.99); switching to goal node #3 for Box
+  [nav tick 80] robot 0 -> Box: dist=0.65 best=0.65 node=#3
+  [nav tick 180] robot 0 -> WateringCan: dist=1.56 best=1.56 node=#1
+  [nav tick 100] robot 0 -> Box: dist=0.40 best=0.40 node=#3
+  [nav tick 200] robot 0 -> WateringCan: dist=1.31 best=1.31 node=#1
+Robot 0 stalled (dist=0.40); switching to goal node #4 for Box
+  [nav tick 120] robot 0 -> Box: dist=1.35 best=1.35 node=#4
+Robot 0 stalled (dist=1.31); switching to goal node #2 for WateringCan
+  [nav tick 220] robot 0 -> WateringCan: dist=1.29 best=1.29 node=#2
+  [nav tick 140] robot 0 -> Box: dist=1.35 best=1.35 node=#4
+Robot 0 stalled (dist=1.35); switching to goal node #5 for Box
+  [nav tick 240] robot 0 -> WateringCan: dist=1.16 best=1.16 node=#2
+  [nav tick 160] robot 0 -> Box: dist=1.10 best=1.10 node=#5
+Robot 0 stalled (dist=1.10); switching to goal node #6 for Box
+  [nav tick 260] robot 0 -> WateringCan: dist=0.68 best=0.68 node=#2
+  [nav tick 180] robot 0 -> Box: dist=0.87 best=0.87 node=#6
+  [nav tick 280] robot 0 -> WateringCan: dist=0.28 best=0.28 node=#2
+Robot 0 stalled (dist=1.12); switching to goal node #7 for Box
+  [nav tick 200] robot 0 -> Box: dist=1.69 best=1.69 node=#7
+  [nav tick 300] robot 0 -> WateringCan: dist=0.30 best=0.28 node=#2
+Robot 0 stalled (dist=0.30); switching to goal node #3 for WateringCan
+  [nav tick 220] robot 0 -> Box: dist=1.69 best=1.69 node=#7
+Robot 0 stalled (dist=1.69); switching to goal node #8 for Box
+  [nav tick 320] robot 0 -> WateringCan: dist=0.55 best=0.55 node=#3
+  [nav tick 240] robot 0 -> Box: dist=1.65 best=1.65 node=#8
+Robot 0 stalled (dist=0.55); switching to goal node #4 for WateringCan
+Robot 0 stalled (dist=1.65); switching to goal node #9 for Box
+  [nav tick 340] robot 0 -> WateringCan: dist=0.35 best=0.35 node=#4
+  [nav tick 260] robot 0 -> Box: dist=1.58 best=1.58 node=#9
+Robot 0 stalled (dist=0.35); switching to goal node #5 for WateringCan
+  [nav tick 360] robot 0 -> WateringCan: dist=0.54 best=0.54 node=#5
+Robot 0 stalled (dist=1.58); switching to goal node #10 for Box
+  [nav tick 280] robot 0 -> Box: dist=1.19 best=1.19 node=#10
+  [nav tick 380] robot 0 -> WateringCan: dist=0.51 best=0.54 node=#5
+Robot 0 stalled (dist=0.51); switching to goal node #6 for WateringCan
+  [nav tick 300] robot 0 -> Box: dist=1.19 best=1.19 node=#10
+Robot 0 stalled (dist=1.19); switching to goal node #11 for Box
+  [nav tick 400] robot 0 -> WateringCan: dist=0.26 best=0.26 node=#6
+  [nav tick 320] robot 0 -> Box: dist=1.46 best=1.46 node=#11
+Robot 0 stalled (dist=0.26); switching to goal node #7 for WateringCan
+Robot 0 stalled (dist=1.46); switching to goal node #12 for Box
+  [nav tick 420] robot 0 -> WateringCan: dist=0.83 best=0.83 node=#7
+Robot 0 arrived at goal for Box (dist=0.10)
+Reached:  Box
+Robot 0 stalled (dist=0.83); switching to goal node #8 for WateringCan
+  [nav tick 440] robot 0 -> WateringCan: dist=0.50 best=0.50 node=#8
+  [nav tick 460] robot 0 -> WateringCan: dist=0.63 best=0.50 node=#8
+Robot 0 stalled (dist=0.63); switching to goal node #9 for WateringCan
+  [nav tick 480] robot 0 -> WateringCan: dist=0.64 best=0.64 node=#9
+Robot 0 stalled (dist=0.64); switching to goal node #10 for WateringCan
+  [nav tick 500] robot 0 -> WateringCan: dist=0.60 best=0.60 node=#10
+Robot 0 stalled (dist=0.60); switching to goal node #11 for WateringCan
+  [nav tick 520] robot 0 -> WateringCan: dist=0.78 best=0.78 node=#11
+Robot 0 stalled (dist=0.75); switching to goal node #12 for WateringCan
+  [nav tick 540] robot 0 -> WateringCan: dist=0.42 best=0.42 node=#12
+  [nav tick 560] robot 0 -> WateringCan: dist=0.42 best=0.42 node=#12
+NAV FAIL: robot 0 cannot reach WateringCan after 12 goal nodes
+GoToObject(WateringCan) completed with navigation failures: robot2
+Reached:  WateringCan
+PIcking:  WateringCan
+Picking Up  WateringCan|-07.99|+00.00|-04.63 {'x': -8.001787185668945, 'y': 0.09862761199474335, 'z': -4.629465579986572}
+Going to  CoffeeTable|-02.47|+00.00|-02.49 {'x': -2.4740653038024902, 'y': 0.29043760895729065, 'z': -2.489455223083496}
+  [nav tick 0] robot 0 -> CoffeeTable: dist=5.94 best=5.94 node=#0
+  [nav tick 20] robot 0 -> CoffeeTable: dist=5.94 best=5.94 node=#0
+Robot 0 stalled (dist=5.94); switching to goal node #1 for CoffeeTable
+  [nav tick 40] robot 0 -> CoffeeTable: dist=6.03 best=6.03 node=#1
+Robot 0 stalled (dist=6.03); switching to goal node #2 for CoffeeTable
+  [nav tick 60] robot 0 -> CoffeeTable: dist=6.11 best=5.87 node=#2
+Robot 0 stalled (dist=6.11); switching to goal node #3 for CoffeeTable
+  [nav tick 80] robot 0 -> CoffeeTable: dist=4.80 best=4.80 node=#3
+  [nav tick 100] robot 0 -> CoffeeTable: dist=4.80 best=4.80 node=#3
+Robot 0 stalled (dist=4.80); switching to goal node #4 for CoffeeTable
+  [nav tick 120] robot 0 -> CoffeeTable: dist=4.91 best=4.91 node=#4
+  [nav tick 140] robot 0 -> CoffeeTable: dist=4.67 best=4.67 node=#4
+Robot 0 stalled (dist=4.67); switching to goal node #5 for CoffeeTable
+  [nav tick 160] robot 0 -> CoffeeTable: dist=4.46 best=4.46 node=#5
+Robot 0 stalled (dist=4.46); switching to goal node #6 for CoffeeTable
+  [nav tick 180] robot 0 -> CoffeeTable: dist=6.13 best=6.13 node=#6
+Robot 0 stalled (dist=6.13); switching to goal node #7 for CoffeeTable
+  [nav tick 200] robot 0 -> CoffeeTable: dist=5.80 best=5.80 node=#7
+  [nav tick 220] robot 0 -> CoffeeTable: dist=6.05 best=5.80 node=#7
+Robot 0 stalled (dist=6.05); switching to goal node #8 for CoffeeTable
+  [nav tick 240] robot 0 -> CoffeeTable: dist=5.03 best=5.03 node=#8
+Robot 0 stalled (dist=5.03); switching to goal node #9 for CoffeeTable
+  [nav tick 260] robot 0 -> CoffeeTable: dist=4.61 best=4.61 node=#9
+Robot 0 stalled (dist=4.61); switching to goal node #10 for CoffeeTable
+  [nav tick 280] robot 0 -> CoffeeTable: dist=6.18 best=6.18 node=#10
+  [nav tick 300] robot 0 -> CoffeeTable: dist=6.18 best=6.18 node=#10
+Robot 0 stalled (dist=6.18); switching to goal node #11 for CoffeeTable
+  [nav tick 320] robot 0 -> CoffeeTable: dist=6.27 best=6.27 node=#11
+Robot 0 stalled (dist=6.27); switching to goal node #12 for CoffeeTable
+  [nav tick 340] robot 0 -> CoffeeTable: dist=6.11 best=6.11 node=#12
+NAV FAIL: robot 0 cannot reach CoffeeTable after 12 goal nodes
+GoToObject(CoffeeTable) completed with navigation failures: robot2, robot2
+Reached:  CoffeeTable
+[{'name': 'Box', 'contains': ['Watch'], 'state': None}, {'name': 'CoffeeTable,', 'contains': ['WateringCan'], 'state': None}]
+['Watch'] Box Box_f8dd3835
+1 2 0
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:2.0
+NAV_FAILURES:2 robot2->WateringCan; robot2->CoffeeTable
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

@@ -1,0 +1,53 @@
+Going to  Going to  BaseballBat|-01.87|+00.68|+00.39TennisRacket|+02.23|+00.31|-01.89  {'x': -1.838464379310608, 'y': 0.4772694408893585, 'z': 0.3524821996688843}
+{'x': 2.238072395324707, 'y': 0.30265533924102783, 'z': -1.8507291078567505}
+  [nav tick 0] robot 0 -> BaseballBat: dist=1.60 best=1.60 node=#0
+  [nav tick 0] robot 0 -> TennisRacket: dist=2.24 best=2.24 node=#0
+  [nav tick 20] robot 0 -> TennisRacket: dist=1.38 best=1.38 node=#0
+  [nav tick 20] robot 0 -> BaseballBat: dist=1.60 best=1.60 node=#0
+Robot 0 stalled (dist=1.60); switching to goal node #1 for BaseballBat
+  [nav tick 40] robot 0 -> TennisRacket: dist=0.71 best=0.71 node=#0
+  [nav tick 40] robot 0 -> BaseballBat: dist=0.49 best=0.49 node=#1
+Robot 0 arrived at goal for TennisRacket (dist=0.22)
+Reached:  TennisRacket
+PIcking:  TennisRacket
+Picking Up  TennisRacket|+02.23|+00.31|-01.89 {'x': 2.238072395324707, 'y': 0.30265533924102783, 'z': -1.8507291078567505}
+Going to  Bed|-01.05|00.00|-01.85 {'x': -1.0189530849456787, 'y': 0.3232347071170807, 'z': -1.8523173332214355}
+  [nav tick 0] robot 0 -> Bed: dist=2.64 best=2.64 node=#0
+Robot 0 arrived at goal for BaseballBat (dist=0.21)
+Reached:  BaseballBat
+PIcking:  BaseballBat
+Picking Up  BaseballBat|-01.87|+00.68|+00.39 {'x': -1.838464379310608, 'y': 0.4772694408893585, 'z': 0.3524821996688843}
+Going to  Bed|-01.05|00.00|-01.85 {'x': -1.0189530849456787, 'y': 0.3232347071170807, 'z': -1.8523173332214355}
+  [nav tick 0] robot 0 -> Bed: dist=1.21 best=1.21 node=#0
+  [nav tick 20] robot 0 -> Bed: dist=2.88 best=2.64 node=#0
+  [nav tick 20] robot 0 -> Bed: dist=1.21 best=1.21 node=#0
+Robot 0 stalled (dist=2.64); switching to goal node #1 for Bed
+Robot 0 stalled (dist=1.21); switching to goal node #1 for Bed
+  [nav tick 40] robot 0 -> Bed: dist=2.40 best=2.40 node=#1
+  [nav tick 40] robot 0 -> Bed: dist=1.00 best=1.00 node=#1
+Robot 0 stalled (dist=2.64); switching to goal node #2 for Bed
+Robot 0 stalled (dist=1.24); switching to goal node #2 for Bed
+  [nav tick 60] robot 0 -> Bed: dist=2.40 best=2.40 node=#2
+  [nav tick 60] robot 0 -> Bed: dist=1.33 best=1.33 node=#2
+  [nav tick 80] robot 0 -> Bed: dist=1.83 best=1.83 node=#2
+  [nav tick 80] robot 0 -> Bed: dist=1.33 best=1.33 node=#2
+Robot 0 stalled (dist=1.33); switching to goal node #3 for Bed
+Robot 0 arrived at goal for Bed (dist=0.22)
+Reached:  Bed
+  [nav tick 100] robot 0 -> Bed: dist=0.87 best=0.87 node=#2
+Robot 0 arrived at goal for Bed (dist=0.13)
+Reached:  Bed
+[{'name': 'Bed', 'contains': ['BaseballBat', 'TennisRacket'], 'state': None}]
+['BaseballBat', 'TennisRacket'] Bed Bed_e28a560a
+BaseballBat TennisRacket|+02.23|+00.31|-01.89
+BaseballBat Pillow|-01.55|+00.48|-01.83
+BaseballBat BaseballBat|-01.87|+00.68|+00.39
+BaseballBat BaseballBat|-01.87|+00.68|+00.39
+TennisRacket TennisRacket|+02.23|+00.31|-01.89
+TennisRacket TennisRacket|+02.23|+00.31|-01.89
+TennisRacket Pillow|-01.55|+00.48|-01.83
+TennisRacket BaseballBat|-01.87|+00.68|+00.39
+1 1 0
+SR:0, TC:0, GCR:2.0, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

@@ -1,0 +1,92 @@
+{
+  "rounds": {
+    "s0": {
+      "v_empty_mean": 0.4767,
+      "phi": {
+        "DEC": 0.0108,
+        "ALLOC": 0.1714,
+        "EXEC": 0.3389
+      },
+      "exec_share": 0.6503,
+      "exec_strict_max": 8,
+      "exec_positive": 9,
+      "pos_set": [
+        "FP15-T1",
+        "FP15-T2",
+        "FP15-T3",
+        "FP15-T4",
+        "FP15-T6",
+        "FP21-T1",
+        "FP6-T1",
+        "FP6-T3"
+      ]
+    },
+    "s1": {
+      "v_empty_mean": 0.5042,
+      "phi": {
+        "DEC": 0.0254,
+        "ALLOC": 0.1468,
+        "EXEC": 0.3215
+      },
+      "exec_share": 0.6513,
+      "exec_strict_max": 7,
+      "exec_positive": 9,
+      "pos_set": [
+        "FP15-T1",
+        "FP15-T2",
+        "FP15-T3",
+        "FP15-T4",
+        "FP15-T6",
+        "FP21-T1",
+        "FP6-T1",
+        "FP6-T3"
+      ]
+    },
+    "s2": {
+      "v_empty_mean": 0.5033,
+      "phi": {
+        "DEC": 0.0431,
+        "ALLOC": 0.1717,
+        "EXEC": 0.2798
+      },
+      "exec_share": 0.5658,
+      "exec_strict_max": 5,
+      "exec_positive": 9,
+      "pos_set": [
+        "FP15-T1",
+        "FP15-T2",
+        "FP15-T3",
+        "FP15-T4",
+        "FP15-T6",
+        "FP21-T1",
+        "FP6-T1",
+        "FP6-T3"
+      ]
+    }
+  },
+  "n_tasks": 10,
+  "plan_text_identical": 1,
+  "plan_text_diff": [
+    "FP15-T1",
+    "FP15-T2",
+    "FP15-T3",
+    "FP15-T4",
+    "FP15-T5",
+    "FP15-T6",
+    "FP6-T3"
+  ],
+  "agreement": {
+    "s0-s1": {
+      "phi_exec_equal": 2,
+      "v_empty_equal": 2
+    },
+    "s0-s2": {
+      "phi_exec_equal": 5,
+      "v_empty_equal": 5
+    },
+    "s1-s2": {
+      "phi_exec_equal": 3,
+      "v_empty_equal": 4
+    }
+  }
+}

@@ -1,0 +1,4437 @@
+{
+  "seed": 0,
+  "res": 300,
+  "results": [
+    {
+      "task": "FP6-T1",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.6667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.1667
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 1,
+          "nav_switches": 19,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 16,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "nav_fail": 0,
+          "nav_switches": 16,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP6-T3",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 0.583,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 0.75,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": -0.0416,
+        "ALLOC": 0.1251,
+        "EXEC": 0.2499
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 0.75,
+          "E2E": 0.583
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 2,
+          "nav_switches": 32,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 1,
+          "nav_switches": 20,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 1,
+          "nav_switches": 20,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP15-T1",
+      "v_table": {
+        "none": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.3333,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.5
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 1,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 1,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 2,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP15-T2",
+      "v_table": {
+        "none": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.3333,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.6667
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 4,
+          "nav_switches": 53,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 4,
+          "nav_switches": 53,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 4,
+          "nav_switches": 53,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP15-T3",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.8333,
+          "GCR": 0.0,
+          "RU": 1.5,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.8333,
+          "GCR": 0.0,
+          "RU": 1.5,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.8333,
+          "GCR": 0.0,
+          "RU": 1.5,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.0555,
+        "ALLOC": 0.0555,
+        "EXEC": 0.2222
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 6,
+          "nav_switches": 78,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 1.5,
+          "Exe": 1.0,
+          "E2E": 0.8333,
+          "nav_fail": 6,
+          "nav_switches": 78,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.5,
+          "Exe": 1.0,
+          "E2E": 0.8333,
+          "nav_fail": 6,
+          "nav_switches": 77,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP21-T1",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.3333
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 0,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 0,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 0,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP15-T4",
+      "v_table": {
+        "none": {
+          "E2E": -0.3333,
+          "GCR": 0.0,
+          "RU": -2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 0.978,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.933,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 0.978,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.933,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": -0.3333,
+      "shapley": {
+        "DEC": 0.3055,
+        "ALLOC": 0.4612,
+        "EXEC": 0.5445
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 0.933,
+          "E2E": 0.978
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": -2.0,
+          "Exe": 1.0,
+          "E2E": -0.3333,
+          "nav_fail": 8,
+          "nav_switches": 111,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 7,
+          "nav_switches": 106,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 7,
+          "nav_switches": 96,
+          "duration_s": 1947.6,
+          "status": "ok"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 1947.6,
+          "nav_failures": 7,
+          "nav_stall_switches": 96,
+          "exit_code": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP15-T5",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 1.3333,
+          "GCR": 0.0,
+          "RU": 3.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 0.667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 1.3333,
+          "GCR": 0.0,
+          "RU": 3.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 0.667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": -0.1111,
+        "ALLOC": 0.5554,
+        "EXEC": -0.1109
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.667
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.667
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 4,
+          "nav_switches": 72,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 1,
+          "nav_switches": 41,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 3.0,
+          "Exe": 1.0,
+          "E2E": 1.3333,
+          "nav_fail": 8,
+          "nav_switches": 96,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP15-T6",
+      "v_table": {
+        "none": {
+          "E2E": 0.8333,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.8333,
+      "shapley": {
+        "DEC": -0.1111,
+        "ALLOC": -0.1111,
+        "EXEC": 0.3889
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.8333,
+          "nav_fail": 3,
+          "nav_switches": 45,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "nav_fail": 3,
+          "nav_switches": 36,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "nav_fail": 3,
+          "nav_switches": 48,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP21-T6",
+      "v_table": {
+        "none": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 1.1667,
+          "GCR": 0.5,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.8333,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.8333,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.5,
+      "shapley": {
+        "DEC": 0.2222,
+        "ALLOC": 0.0555,
+        "EXEC": 0.2222
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "nav_fail": 2,
+          "nav_switches": 31,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.5,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "E2E": 1.1667,
+          "nav_fail": 1,
+          "nav_switches": 26,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.8333,
+          "nav_fail": 1,
+          "nav_switches": 26,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP201-T1",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": -0.1667,
+        "EXEC": 0.5
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 1,
+          "nav_switches": 18,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 1,
+          "nav_switches": 27,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 1,
+          "nav_switches": 22,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP201-T2",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": -0.1111,
+        "ALLOC": 0.0556,
+        "EXEC": 0.3889
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 0,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 0,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 1,
+          "nav_switches": 12,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP201-T3",
+      "v_table": {
+        "none": {
+          "E2E": 0.8333,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.8333,
+      "shapley": {
+        "DEC": -0.1667,
+        "ALLOC": -0.0833,
+        "EXEC": 0.4167
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.8333,
+          "nav_fail": 1,
+          "nav_switches": 24,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 2,
+          "nav_switches": 25,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "nav_fail": 1,
+          "nav_switches": 24,
+          "duration_s": 812.2,
+          "status": "ok"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 812.2,
+          "nav_failures": 1,
+          "nav_stall_switches": 24,
+          "exit_code": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP201-T4",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": -0.1111,
+        "ALLOC": -0.1111,
+        "EXEC": 0.5556
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 12,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 12,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 1,
+          "nav_switches": 12,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP201-T5",
+      "v_table": {
+        "none": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.8333,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.8333,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.5,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.3333
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "nav_fail": 0,
+          "nav_switches": 12,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "nav_fail": 0,
+          "nav_switches": 7,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.8333,
+          "nav_fail": 0,
+          "nav_switches": 14,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP209-T1",
+      "v_table": {
+        "none": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.3333,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.5
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 1,
+          "nav_switches": 13,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 1,
+          "nav_switches": 13,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 1,
+          "nav_switches": 13,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP209-T2",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 1.0,
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 1.0,
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.1667,
+        "EXEC": 0.1667
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 3,
+          "nav_switches": 47,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 2,
+          "nav_switches": 36,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "nav_fail": 3,
+          "nav_switches": 47,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP209-T3",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 1.0,
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 1.0,
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 1.0,
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.1111,
+        "ALLOC": 0.1111,
+        "EXEC": 0.1111
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 2,
+          "nav_switches": 30,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "nav_fail": 2,
+          "nav_switches": 30,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "nav_fail": 2,
+          "nav_switches": 30,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP209-T4",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 1.0,
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 1.0,
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 1.0,
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.1111,
+        "ALLOC": 0.1111,
+        "EXEC": 0.1111
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 3,
+          "nav_switches": 48,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "nav_fail": 4,
+          "nav_switches": 48,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 2.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "nav_fail": 3,
+          "nav_switches": 48,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP209-T5",
+      "v_table": {
+        "none": {
+          "E2E": 0.0,
+          "GCR": 0,
+          "RU": 0,
+          "Exe": 0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.0,
+          "GCR": 0,
+          "RU": 0,
+          "Exe": 0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.0,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.3333,
+        "EXEC": 0.6666
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "status": "timeout"
+        },
+        "cf": {
+          "status": "timeout"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 1,
+          "nav_switches": 17,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "timeout",
+          "duration_s": 7775.5,
+          "nav_failures": null,
+          "nav_stall_switches": 37,
+          "exit_code": null,
+          "error": "timeout after 7200s"
+        },
+        "cf": {
+          "status": "timeout",
+          "duration_s": 7775.4,
+          "nav_failures": null,
+          "nav_stall_switches": 41,
+          "exit_code": null,
+          "error": "timeout after 7200s"
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP303-T1",
+      "v_table": {
+        "none": {
+          "E2E": 0.0,
+          "GCR": 0,
+          "RU": 0,
+          "Exe": 0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.0,
+          "GCR": 0,
+          "RU": 0,
+          "Exe": 0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.0,
+          "GCR": 0,
+          "RU": 0,
+          "Exe": 0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.0,
+          "GCR": 0,
+          "RU": 0,
+          "Exe": 0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.0,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 1.0
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "status": "timeout"
+        },
+        "cf": {
+          "status": "timeout"
+        },
+        "opt": {
+          "status": "timeout"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "timeout",
+          "duration_s": 7799.5,
+          "nav_failures": null,
+          "nav_stall_switches": 0,
+          "exit_code": null,
+          "error": "timeout after 7200s"
+        },
+        "cf": {
+          "status": "timeout",
+          "duration_s": 7227.7,
+          "nav_failures": null,
+          "nav_stall_switches": 0,
+          "exit_code": null,
+          "error": "timeout after 7200s"
+        },
+        "opt": {
+          "status": "timeout",
+          "duration_s": 7200.0,
+          "nav_failures": null,
+          "nav_stall_switches": 0,
+          "exit_code": null,
+          "error": "timeout after 7200s"
+        }
+      }
+    },
+    {
+      "task": "FP303-T2",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": -0.1111,
+        "ALLOC": -0.1111,
+        "EXEC": 0.5556
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 7,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 5,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 5,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP303-T3",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": -0.1667,
+        "EXEC": 0.5
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 3,
+          "nav_switches": 36,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 8,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 4,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP414-T1",
+      "v_table": {
+        "none": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.6667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 1.0,
+      "shapley": {
+        "DEC": -0.1111,
+        "ALLOC": 0.0556,
+        "EXEC": 0.0556
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "nav_fail": 0,
+          "nav_switches": 2,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 1,
+          "duration_s": 305.7,
+          "status": "ok"
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0,
+          "nav_fail": 0,
+          "nav_switches": 1,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 305.7,
+          "nav_failures": 0,
+          "nav_stall_switches": 1,
+          "exit_code": 0,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP414-T2",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": -0.1111,
+        "ALLOC": -0.1111,
+        "EXEC": 0.5556
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 7,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 3,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 2,
+          "nav_switches": 25,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP414-T3",
+      "v_table": {
+        "none": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 0.833,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.3333,
+      "shapley": {
+        "DEC": 0.139,
+        "ALLOC": 0.139,
+        "EXEC": 0.3888
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.833
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 18,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 1,
+          "nav_switches": 28,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 25,
+          "duration_s": 606.9,
+          "status": "ok"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 606.9,
+          "nav_failures": 0,
+          "nav_stall_switches": 25,
+          "exit_code": 0,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP414-T4",
+      "v_table": {
+        "none": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.3333,
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.3333,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.6667
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 0,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 0,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.3333,
+          "nav_fail": 0,
+          "nav_switches": 0,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP414-T5",
+      "v_table": {
+        "none": {
+          "E2E": 0.8333,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.8333,
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.5,
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.8333,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": -0.1667,
+        "EXEC": 0.3333
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.8333,
+          "nav_fail": 2,
+          "nav_switches": 24,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "cf": {
+          "GCR": 0.5,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 0.8333,
+          "nav_fail": 2,
+          "nav_switches": 26,
+          "duration_s": null,
+          "status": "reused"
+        },
+        "opt": {
+          "GCR": 0.5,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.5,
+          "nav_fail": 2,
+          "nav_switches": 26,
+          "duration_s": null,
+          "status": "reused"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "cf": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        },
+        "opt": {
+          "status": "reused",
+          "duration_s": null,
+          "nav_failures": null,
+          "nav_stall_switches": null,
+          "exit_code": null,
+          "error": null
+        }
+      }
+    },
+    {
+      "task": "FP303-T4",
+      "v_table": {
+        "none": {
+          "E2E": 0.6667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "real"
+        },
+        "DEC": {
+          "E2E": 0.6667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "cf"
+        },
+        "ALLOC": {
+          "E2E": 0.6667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "real"
+        },
+        "ALLOC+DEC": {
+          "E2E": 0.6667,
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "exec": "T",
+          "plan": "opt"
+        },
+        "DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "cf"
+        },
+        "ALLOC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        },
+        "ALLOC+DEC+EXEC": {
+          "E2E": 1.0,
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "exec": "S",
+          "plan": "opt"
+        }
+      },
+      "v_empty": 0.6667,
+      "shapley": {
+        "DEC": 0.0,
+        "ALLOC": 0.0,
+        "EXEC": 0.3333
+      },
+      "cf_missing": false,
+      "sym_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 1.0,
+          "Exe": 1.0,
+          "E2E": 1.0
+        }
+      },
+      "thor_scores": {
+        "real": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 1,
+          "duration_s": 132.0,
+          "status": "ok"
+        },
+        "cf": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 1,
+          "duration_s": 125.9,
+          "status": "ok"
+        },
+        "opt": {
+          "GCR": 1.0,
+          "RU": 0.0,
+          "Exe": 1.0,
+          "E2E": 0.6667,
+          "nav_fail": 0,
+          "nav_switches": 9,
+          "duration_s": 305.9,
+          "status": "ok"
+        }
+      },
+      "thor_raw": {
+        "real": {
+          "status": "ok",
+          "duration_s": 132.0,
+          "nav_failures": 0,
+          "nav_stall_switches": 1,
+          "exit_code": 0,
+          "error": null
+        },
+        "cf": {
+          "status": "ok",
+          "duration_s": 125.9,
+          "nav_failures": 0,
+          "nav_stall_switches": 1,
+          "exit_code": 0,
+          "error": null
+        },
+        "opt": {
+          "status": "ok",
+          "duration_s": 305.9,
+          "nav_failures": 0,
+          "nav_stall_switches": 9,
+          "exit_code": 0,
+          "error": null
+        }
+      }
+    }
+  ]
+}

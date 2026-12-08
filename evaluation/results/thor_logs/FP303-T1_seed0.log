@@ -1,0 +1,10 @@
+Going to  Laptop|-01.76|+00.59|-00.11 {'x': -1.7607873678207397, 'y': 0.7342371940612793, 'z': -0.11288632452487946}
+Traceback (most recent call last):
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/logs/Turn_on_the_laptop_plans_10-17-2026-06-41-20/executable_plan.py", line 650, in <module>
+    turn_on_laptop([robots[0]])
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/logs/Turn_on_the_laptop_plans_10-17-2026-06-41-20/executable_plan.py", line 645, in turn_on_laptop
+    GoToObject(robot_list[0], 'Laptop')
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/logs/Turn_on_the_laptop_plans_10-17-2026-06-41-20/executable_plan.py", line 345, in GoToObject
+    metadata = c.last_event.events[agent_id].metadata
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+IndexError: list index out of range

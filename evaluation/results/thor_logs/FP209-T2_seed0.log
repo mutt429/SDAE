@@ -1,0 +1,122 @@
+Going to  Going to  Vase|-02.61|+00.58|-02.94 Television|-00.61|+01.67|-02.60 {'x': -2.608201503753662, 'y': 0.6142493486404419, 'z': -2.940585136413574}
+{'x': -0.6414110660552979, 'y': 1.6740000247955322, 'z': -2.6029999256134033}
+  [nav tick 0] robot 0 -> Vase: dist=2.50 best=2.50 node=#0
+  [nav tick 0] robot 0 -> Television: dist=4.78 best=4.78 node=#0
+  [nav tick 20] robot 0 -> Vase: dist=2.50 best=2.50 node=#0
+  [nav tick 20] robot 0 -> Television: dist=4.78 best=4.78 node=#0
+Robot 0 stalled (dist=4.78); switching to goal node #1 for Television
+Robot 0 stalled (dist=2.50); switching to goal node #1 for Vase
+  [nav tick 40] robot 0 -> Television: dist=4.81 best=4.81 node=#1  [nav tick 40] robot 0 -> Vase: dist=2.25 best=2.25 node=#1
+
+Robot 0 stalled (dist=2.25); switching to goal node #2 for Vase
+  [nav tick 60] robot 0 -> Vase: dist=1.82 best=1.82 node=#2  [nav tick 60] robot 0 -> Television: dist=4.57 best=4.57 node=#1
+
+Robot 0 stalled (dist=1.82); switching to goal node #3 for Vase
+  [nav tick 80] robot 0 -> Vase: dist=2.75 best=2.75 node=#3  [nav tick 80] robot 0 -> Television: dist=4.47 best=4.47 node=#1
+
+  [nav tick 100] robot 0 -> Television: dist=4.38 best=4.38 node=#1
+  [nav tick 100] robot 0 -> Vase: dist=2.75 best=2.75 node=#3
+Robot 0 stalled (dist=2.75); switching to goal node #4 for Vase
+Robot 0 stalled (dist=4.38); switching to goal node #2 for Television
+  [nav tick 120] robot 0 -> Vase: dist=1.90 best=1.90 node=#4
+  [nav tick 120] robot 0 -> Television: dist=4.21 best=4.23 node=#2
+Robot 0 stalled (dist=1.90); switching to goal node #5 for Vase
+Robot 0 stalled (dist=4.21); switching to goal node #3 for Television
+  [nav tick 140] robot 0 -> Vase: dist=2.02 best=2.00 node=#5
+  [nav tick 140] robot 0 -> Television: dist=4.53 best=4.53 node=#3
+Robot 0 stalled (dist=2.06); switching to goal node #6 for Vase
+  [nav tick 160] robot 0 -> Television: dist=4.53 best=4.53 node=#3
+  [nav tick 160] robot 0 -> Vase: dist=1.90 best=1.90 node=#6
+Robot 0 stalled (dist=4.53); switching to goal node #4 for Television
+  [nav tick 180] robot 0 -> Vase: dist=1.93 best=1.90 node=#6
+  [nav tick 180] robot 0 -> Television: dist=4.07 best=4.07 node=#4
+Robot 0 stalled (dist=1.93); switching to goal node #7 for Vase
+Robot 0 stalled (dist=4.07); switching to goal node #5 for Television
+  [nav tick 200] robot 0 -> Vase: dist=2.40 best=2.40 node=#7
+  [nav tick 200] robot 0 -> Television: dist=4.19 best=4.19 node=#5
+Robot 0 stalled (dist=2.40); switching to goal node #8 for Vase
+  [nav tick 220] robot 0 -> Vase: dist=2.46 best=2.46 node=#8
+  [nav tick 220] robot 0 -> Television: dist=3.94 best=3.94 node=#5
+Robot 0 stalled (dist=2.46); switching to goal node #9 for Vase
+Robot 0 stalled (dist=3.94); switching to goal node #6 for Television
+  [nav tick 240] robot 0 -> Vase: dist=2.22 best=2.22 node=#9  [nav tick 240] robot 0 -> Television: dist=3.88 best=3.88 node=#6
+
+  [nav tick 260] robot 0 -> Television: dist=3.66 best=3.66 node=#6
+  [nav tick 260] robot 0 -> Vase: dist=1.97 best=1.97 node=#9
+Robot 0 stalled (dist=1.97); switching to goal node #10 for Vase
+Robot 0 stalled (dist=3.66); switching to goal node #7 for Television
+  [nav tick 280] robot 0 -> Vase: dist=2.53 best=2.53 node=#10
+  [nav tick 280] robot 0 -> Television: dist=3.27 best=3.27 node=#7
+  [nav tick 300] robot 0 -> Vase: dist=2.28 best=2.28 node=#10
+Robot 0 stalled (dist=3.27); switching to goal node #8 for Television
+Robot 0 stalled (dist=2.28); switching to goal node #11 for Vase
+  [nav tick 320] robot 0 -> Television: dist=3.48 best=3.48 node=#8  [nav tick 320] robot 0 -> Vase: dist=1.16 best=1.16 node=#11
+
+Robot 0 stalled (dist=3.48); switching to goal node #9 for Television
+  [nav tick 340] robot 0 -> Vase: dist=1.00 best=1.00 node=#11
+  [nav tick 340] robot 0 -> Television: dist=3.83 best=3.83 node=#9
+Robot 0 stalled (dist=1.00); switching to goal node #12 for Vase
+Robot 0 stalled (dist=3.83); switching to goal node #10 for Television
+  [nav tick 360] robot 0 -> Television: dist=2.99 best=2.97 node=#10
+  [nav tick 360] robot 0 -> Vase: dist=2.51 best=2.51 node=#12
+Robot 0 stalled (dist=2.99); switching to goal node #11 for Television
+  [nav tick 380] robot 0 -> Vase: dist=2.26 best=2.26 node=#12
+  [nav tick 380] robot 0 -> Television: dist=3.05 best=3.05 node=#11
+NAV FAIL: robot 0 cannot reach Vase after 12 goal nodes
+GoToObject(Vase) completed with navigation failures: robot1
+Reached:  Vase
+Going to  Vase|-02.61|+00.58|-02.94 {'x': -2.61, 'y': 0.58, 'z': -2.94}
+  [nav tick 0] robot 0 -> Vase|-02.61|+00.58|-02.94: dist=1.36 best=1.36 node=#0
+  [nav tick 400] robot 0 -> Television: dist=3.05 best=3.05 node=#11
+Robot 0 stalled (dist=3.05); switching to goal node #12 for Television
+  [nav tick 20] robot 0 -> Vase|-02.61|+00.58|-02.94: dist=1.13 best=1.13 node=#0
+  [nav tick 420] robot 0 -> Television: dist=3.21 best=3.21 node=#12
+NAV FAIL: robot 0 cannot reach Television after 12 goal nodes
+GoToObject(Television) completed with navigation failures: robot1, robot2
+Reached:  Television
+Switching On:  Television
+Going to  Television|-00.61|+01.67|-02.60 {'x': -0.61, 'y': 1.67, 'z': -2.6}
+  [nav tick 0] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.46 best=3.46 node=#0
+  [nav tick 40] robot 0 -> Vase|-02.61|+00.58|-02.94: dist=0.92 best=0.92 node=#0
+  [nav tick 20] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.46 best=3.46 node=#0
+  [nav tick 60] robot 0 -> Vase|-02.61|+00.58|-02.94: dist=0.73 best=0.73 node=#0
+Robot 0 stalled (dist=3.46); switching to goal node #1 for Television|-00.61|+01.67|-02.60
+Robot 0 stalled (dist=0.73); switching to goal node #1 for Vase|-02.61|+00.58|-02.94
+  [nav tick 40] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.60 best=3.60 node=#1
+  [nav tick 80] robot 0 -> Vase|-02.61|+00.58|-02.94: dist=0.48 best=0.48 node=#1
+Robot 0 arrived at goal for Vase|-02.61|+00.58|-02.94 (dist=0.24)
+Reached:  Vase|-02.61|+00.58|-02.94
+Robot 0 stalled (dist=3.60); switching to goal node #2 for Television|-00.61|+01.67|-02.60
+  [nav tick 60] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.21 best=3.21 node=#2
+Robot 0 stalled (dist=3.21); switching to goal node #3 for Television|-00.61|+01.67|-02.60
+  [nav tick 80] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.60 best=3.60 node=#3
+  [nav tick 100] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.60 best=3.60 node=#3
+Robot 0 stalled (dist=3.60); switching to goal node #4 for Television|-00.61|+01.67|-02.60
+  [nav tick 120] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.30 best=3.11 node=#4
+Robot 0 stalled (dist=3.30); switching to goal node #5 for Television|-00.61|+01.67|-02.60
+  [nav tick 140] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.43 best=3.43 node=#5
+Robot 0 stalled (dist=3.43); switching to goal node #6 for Television|-00.61|+01.67|-02.60
+  [nav tick 160] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.33 best=3.33 node=#6
+  [nav tick 180] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.33 best=3.33 node=#6
+Robot 0 stalled (dist=3.33); switching to goal node #7 for Television|-00.61|+01.67|-02.60
+  [nav tick 200] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.19 best=3.19 node=#7
+Robot 0 stalled (dist=3.19); switching to goal node #8 for Television|-00.61|+01.67|-02.60
+  [nav tick 220] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.57 best=3.57 node=#8
+Robot 0 stalled (dist=3.57); switching to goal node #9 for Television|-00.61|+01.67|-02.60
+  [nav tick 240] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.92 best=3.92 node=#9
+  [nav tick 260] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.75 best=3.75 node=#9
+Robot 0 stalled (dist=3.75); switching to goal node #10 for Television|-00.61|+01.67|-02.60
+  [nav tick 280] robot 0 -> Television|-00.61|+01.67|-02.60: dist=2.88 best=2.88 node=#10
+Robot 0 stalled (dist=2.88); switching to goal node #11 for Television|-00.61|+01.67|-02.60
+  [nav tick 300] robot 0 -> Television|-00.61|+01.67|-02.60: dist=2.90 best=2.90 node=#11
+  [nav tick 320] robot 0 -> Television|-00.61|+01.67|-02.60: dist=2.90 best=2.90 node=#11
+Robot 0 stalled (dist=2.90); switching to goal node #12 for Television|-00.61|+01.67|-02.60
+  [nav tick 340] robot 0 -> Television|-00.61|+01.67|-02.60: dist=3.05 best=3.05 node=#12
+NAV FAIL: robot 0 cannot reach Television|-00.61|+01.67|-02.60 after 12 goal nodes
+GoToObject(Television|-00.61|+01.67|-02.60) completed with navigation failures: robot1, robot2, robot2
+Reached:  Television|-00.61|+01.67|-02.60
+[{'name': 'Vase', 'contains': [], 'state': 'BROKEN'}, {'name': 'Television', 'contains': [], 'state': 'ON'}]
+1 2 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:1.0
+NAV_FAILURES:3 robot1->Vase; robot2->Television; robot2->Television|-00.61|+01.67|-02.60
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

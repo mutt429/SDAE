@@ -1,0 +1,149 @@
+{
+  "n_tasks": 31,
+  "rounds": {
+    "s0": {
+      "baseline": {
+        "GCR": 0.2097,
+        "RU": 0.9355,
+        "Exe": 0.929,
+        "E2E": 0.6914
+      },
+      "SR_tasks": 4,
+      "SR": 0.129,
+      "phi_mean": {
+        "DEC": -0.0001,
+        "ALLOC": 0.0329,
+        "EXEC": 0.2751
+      },
+      "exec_share": 0.8934,
+      "gap_mean": 0.3079,
+      "exec_strict_max": 27,
+      "exec_tied_or_strict": 31,
+      "phi_positive": {
+        "DEC": 3,
+        "ALLOC": 8,
+        "EXEC": 28
+      }
+    },
+    "s1": {
+      "baseline": {
+        "GCR": 0.4677,
+        "RU": 0.9032,
+        "Exe": 0.8804,
+        "E2E": 0.7504
+      },
+      "SR_tasks": 9,
+      "SR": 0.2903,
+      "phi_mean": {
+        "DEC": 0.0119,
+        "ALLOC": 0.0377,
+        "EXEC": 0.1992
+      },
+      "exec_share": 0.8006,
+      "gap_mean": 0.2488,
+      "exec_strict_max": 22,
+      "exec_tied_or_strict": 30,
+      "phi_positive": {
+        "DEC": 6,
+        "ALLOC": 11,
+        "EXEC": 24
+      }
+    },
+    "s2": {
+      "baseline": {
+        "GCR": 0.3548,
+        "RU": 0.9032,
+        "Exe": 0.8796,
+        "E2E": 0.7125
+      },
+      "SR_tasks": 4,
+      "SR": 0.129,
+      "phi_mean": {
+        "DEC": 0.0215,
+        "ALLOC": 0.0523,
+        "EXEC": 0.2129
+      },
+      "exec_share": 0.7426,
+      "gap_mean": 0.2867,
+      "exec_strict_max": 21,
+      "exec_tied_or_strict": 26,
+      "phi_positive": {
+        "DEC": 8,
+        "ALLOC": 12,
+        "EXEC": 26
+      }
+    }
+  },
+  "ranges": {
+    "GCR": [
+      0.0,
+      2.0
+    ],
+    "RU": [
+      0.0,
+      1.0
+    ],
+    "Exe": [
+      0,
+      1.0
+    ],
+    "E2E": [
+      0.0,
+      1.3333
+    ],
+    "phi_DEC": [
+      -0.1389,
+      0.2222
+    ],
+    "phi_DEC_mean": [
+      -0.0001,
+      0.0215
+    ],
+    "phi_ALLOC": [
+      -0.1667,
+      0.3333
+    ],
+    "phi_ALLOC_mean": [
+      0.0329,
+      0.0523
+    ],
+    "phi_EXEC": [
+      -0.3333,
+      0.6667
+    ],
+    "phi_EXEC_mean": [
+      0.1992,
+      0.2751
+    ]
+  },
+  "agreement": {
+    "s0-s1": {
+      "v_empty_equal": 13,
+      "gcr_equal": 17,
+      "phi_exec_sign_same": 25,
+      "top1_same": 24
+    },
+    "s0-s2": {
+      "v_empty_equal": 18,
+      "gcr_equal": 20,
+      "phi_exec_sign_same": 27,
+      "top1_same": 24
+    },
+    "s1-s2": {
+      "v_empty_equal": 18,
+      "gcr_equal": 22,
+      "phi_exec_sign_same": 25,
+      "top1_same": 25
+    }
+  },
+  "all3_top1_exec": 19,
+  "all3_exec_positive": 22,
+  "plan_text": {
+    "compared_tasks": 27,
+    "identical_pairs": {
+      "s0-s1": 9,
+      "s0-s2": 9,
+      "s1-s2": 11
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# 密钥与本地工作数据，绝不入库
+api_key.txt
+.workbuddy/
+
+# Python 产物
+__pycache__/
+*.pyc
+
+# 仿真执行帧（可再生，不入库）
+logs/
+evaluation/results/thor_shapley/*/agent_*/
+evaluation/results/thor_shapley/*/top_view/
+evaluation/results/thor_meta_inj/*/agent_*/
+evaluation/results/thor_meta_inj/*/top_view/
+
+# 打包产物
+*.zip

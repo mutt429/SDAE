@@ -1,0 +1,15 @@
+Going to  Pillow|-03.15|+00.68|+03.42 {'x': -3.1460390090942383, 'y': 0.672443151473999, 'z': 3.419931173324585}
+  [nav tick 0] robot 0 -> Pillow: dist=2.15 best=2.15 node=#0
+  [nav tick 20] robot 0 -> Pillow: dist=2.15 best=2.15 node=#0
+Robot 0 stalled (dist=2.15); switching to goal node #1 for Pillow
+  [nav tick 40] robot 0 -> Pillow: dist=1.38 best=1.38 node=#1
+  [nav tick 60] robot 0 -> Pillow: dist=0.88 best=0.88 node=#1
+Robot 0 arrived at goal for Pillow (dist=0.14)
+Reached:  Pillow
+PIcking:  Pillow
+Picking Up  Pillow|-03.15|+00.68|+03.42 {'x': -3.1460390090942383, 'y': 0.672443151473999, 'z': 3.419931173324585}
+[{'name': 'Pillow', 'contains': [], 'state': 'PICKED'}]
+1 1 1
+SR:1, TC:1, GCR:1.0, Exec:1.0, RU:1
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

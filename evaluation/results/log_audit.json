@@ -1,0 +1,219 @@
+{
+  "failures": [
+    {
+      "round": "s0",
+      "task": "FP209-T5",
+      "variant": "real",
+      "status": "timeout",
+      "duration_s": 7775.5,
+      "exit_code": null,
+      "error": "timeout after 7200s",
+      "nav_failures": null,
+      "nav_switches": 37
+    },
+    {
+      "round": "s0",
+      "task": "FP209-T5",
+      "variant": "cf",
+      "status": "timeout",
+      "duration_s": 7775.4,
+      "exit_code": null,
+      "error": "timeout after 7200s",
+      "nav_failures": null,
+      "nav_switches": 41
+    },
+    {
+      "round": "s0",
+      "task": "FP303-T1",
+      "variant": "real",
+      "status": "timeout",
+      "duration_s": 7799.5,
+      "exit_code": null,
+      "error": "timeout after 7200s",
+      "nav_failures": null,
+      "nav_switches": 0
+    },
+    {
+      "round": "s0",
+      "task": "FP303-T1",
+      "variant": "cf",
+      "status": "timeout",
+      "duration_s": 7227.7,
+      "exit_code": null,
+      "error": "timeout after 7200s",
+      "nav_failures": null,
+      "nav_switches": 0
+    },
+    {
+      "round": "s0",
+      "task": "FP303-T1",
+      "variant": "opt",
+      "status": "timeout",
+      "duration_s": 7200.0,
+      "exit_code": null,
+      "error": "timeout after 7200s",
+      "nav_failures": null,
+      "nav_switches": 0
+    },
+    {
+      "round": "s1",
+      "task": "FP209-T5",
+      "variant": "real",
+      "status": "incomplete",
+      "duration_s": 474.4,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 33
+    },
+    {
+      "round": "s1",
+      "task": "FP209-T5",
+      "variant": "cf",
+      "status": "incomplete",
+      "duration_s": 482.7,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 37
+    },
+    {
+      "round": "s1",
+      "task": "FP303-T1",
+      "variant": "real",
+      "status": "incomplete",
+      "duration_s": 23.5,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 0
+    },
+    {
+      "round": "s1",
+      "task": "FP303-T1",
+      "variant": "cf",
+      "status": "incomplete",
+      "duration_s": 22.9,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 0
+    },
+    {
+      "round": "s1",
+      "task": "FP303-T1",
+      "variant": "opt",
+      "status": "incomplete",
+      "duration_s": 23.6,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 0
+    },
+    {
+      "round": "s2",
+      "task": "FP209-T5",
+      "variant": "real",
+      "status": "incomplete",
+      "duration_s": 432.5,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 38
+    },
+    {
+      "round": "s2",
+      "task": "FP209-T5",
+      "variant": "cf",
+      "status": "incomplete",
+      "duration_s": 361.2,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 32
+    },
+    {
+      "round": "s2",
+      "task": "FP303-T1",
+      "variant": "real",
+      "status": "incomplete",
+      "duration_s": 25.1,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 0
+    },
+    {
+      "round": "s2",
+      "task": "FP303-T1",
+      "variant": "cf",
+      "status": "incomplete",
+      "duration_s": 21.5,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 0
+    },
+    {
+      "round": "s2",
+      "task": "FP303-T1",
+      "variant": "opt",
+      "status": "incomplete",
+      "duration_s": 22.9,
+      "exit_code": 1,
+      "error": null,
+      "nav_failures": null,
+      "nav_switches": 0
+    }
+  ],
+  "failure_summary": {
+    "s0:timeout": 5,
+    "s1:incomplete": 5,
+    "s2:incomplete": 5
+  },
+  "durations": {
+    "n": 200,
+    "total_h": 45.62,
+    "median_s": 653.3,
+    "max_s": 7799.5
+  },
+  "nav": {
+    "real": 175,
+    "cf": 142,
+    "opt": 171
+  },
+  "real_nav_per_task": {
+    "FP15-T1": 0,
+    "FP15-T2": 9,
+    "FP15-T3": 18,
+    "FP15-T4": 20,
+    "FP15-T5": 14,
+    "FP15-T6": 7,
+    "FP201-T1": 8,
+    "FP201-T2": 0,
+    "FP201-T3": 4,
+    "FP201-T4": 0,
+    "FP201-T5": 2,
+    "FP209-T1": 3,
+    "FP209-T2": 6,
+    "FP209-T3": 10,
+    "FP209-T4": 11,
+    "FP21-T1": 0,
+    "FP21-T6": 8,
+    "FP303-T2": 0,
+    "FP303-T3": 8,
+    "FP303-T4": 0,
+    "FP414-T1": 0,
+    "FP414-T2": 1,
+    "FP414-T3": 4,
+    "FP414-T4": 0,
+    "FP414-T5": 9,
+    "FP6-T1": 5,
+    "FP6-T3": 6
+  },
+  "accepted_but_unmet": {
+    "real": 60,
+    "cf": 60,
+    "opt": 68
+  }
+}

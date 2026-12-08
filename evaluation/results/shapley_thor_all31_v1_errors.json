@@ -1,0 +1,30 @@
+{
+  "seed": 0,
+  "res": 300,
+  "results": [
+    {
+      "task": "FP6-T1",
+      "error": "KeyError(('ALLOC', 'DEC'))"
+    },
+    {
+      "task": "FP6-T3",
+      "error": "KeyError(('ALLOC', 'DEC'))"
+    },
+    {
+      "task": "FP15-T1",
+      "error": "KeyError(('ALLOC', 'DEC'))"
+    },
+    {
+      "task": "FP15-T2",
+      "error": "KeyError(('ALLOC', 'DEC'))"
+    },
+    {
+      "task": "FP15-T3",
+      "error": "KeyError(('ALLOC', 'DEC'))"
+    },
+    {
+      "task": "FP21-T1",
+      "error": "KeyError(('ALLOC', 'DEC'))"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+Going to  Going to  LightSwitch|-00.64|+01.15|+00.50 Book|+00.34|+00.72|-02.65 {'x': -0.6380000114440918, 'y': 1.149999976158142, 'z': 0.4897604286670685}
+{'x': 0.33750826120376587, 'y': 0.7401875853538513, 'z': -2.6503989696502686}
+  [nav tick 0] robot 0 -> Book: dist=2.46 best=2.46 node=#0
+  [nav tick 0] robot 0 -> LightSwitch: dist=1.46 best=1.46 node=#0
+  [nav tick 20] robot 0 -> Book: dist=1.75 best=1.75 node=#0
+  [nav tick 20] robot 0 -> LightSwitch: dist=1.46 best=1.46 node=#0
+Robot 0 stalled (dist=1.46); switching to goal node #1 for LightSwitch
+  [nav tick 40] robot 0 -> Book: dist=1.06 best=1.06 node=#0
+  [nav tick 40] robot 0 -> LightSwitch: dist=1.23 best=1.23 node=#1
+Robot 0 arrived at goal for Book (dist=0.08)
+Reached:  Book
+Going to  Book|+00.34|+00.72|-02.65 {'x': 0.34, 'y': 0.72, 'z': -2.65}
+Robot 0 arrived at goal for Book|+00.34|+00.72|-02.65 (dist=0.08)
+Reached:  Book|+00.34|+00.72|-02.65
+  [nav tick 60] robot 0 -> LightSwitch: dist=0.80 best=0.80 node=#1
+Robot 0 arrived at goal for LightSwitch (dist=0.06)
+Reached:  LightSwitch
+Switching On:  LightSwitch
+Going to  LightSwitch|-00.64|+01.15|+00.50 {'x': -0.64, 'y': 1.15, 'z': 0.5}
+Robot 0 arrived at goal for LightSwitch|-00.64|+01.15|+00.50 (dist=0.19)
+Reached:  LightSwitch|-00.64|+01.15|+00.50
+[{'name': 'Book', 'contains': [], 'state': 'OPENED'}, {'name': 'LightSwitch', 'contains': [], 'state': 'ON'}]
+2 2 1
+SR:0, TC:1, GCR:1.0, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

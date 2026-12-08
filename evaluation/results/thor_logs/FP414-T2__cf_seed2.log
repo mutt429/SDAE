@@ -1,0 +1,34 @@
+Going to  Cloth|-00.46|+00.18|+01.50 {'x': -0.4598395824432373, 'y': 0.20932959020137787, 'z': 1.5053610801696777}
+  [nav tick 0] robot 0 -> Cloth: dist=1.90 best=1.90 node=#0
+  [nav tick 20] robot 0 -> Cloth: dist=1.90 best=1.90 node=#0
+Robot 0 stalled (dist=1.90); switching to goal node #1 for Cloth
+Robot 0 arrived at goal for Cloth (dist=0.25)
+Reached:  Cloth
+PIcking:  Cloth
+Picking Up  Cloth|-00.46|+00.18|+01.50 {'x': -0.4598395824432373, 'y': 0.20932959020137787, 'z': 1.5053610801696777}
+Going to  GarbageCan|-00.40|-00.03|+00.24 {'x': -0.4102923274040222, 'y': 0.29078996181488037, 'z': 0.24096132814884186}
+  [nav tick 0] robot 0 -> GarbageCan: dist=1.27 best=1.27 node=#0
+  [nav tick 20] robot 0 -> GarbageCan: dist=1.38 best=1.27 node=#0
+Robot 0 stalled (dist=1.38); switching to goal node #1 for GarbageCan
+  [nav tick 40] robot 0 -> GarbageCan: dist=1.49 best=1.15 node=#1
+Robot 0 stalled (dist=1.49); switching to goal node #2 for GarbageCan
+  [nav tick 60] robot 0 -> GarbageCan: dist=1.24 best=1.24 node=#2
+Robot 0 arrived at goal for GarbageCan (dist=0.13)
+Reached:  GarbageCan
+Going to  GarbageCan|-00.40|-00.03|+00.24 {'x': -0.4102923274040222, 'y': 0.29078996181488037, 'z': 0.24096132814884186}
+  [nav tick 0] robot 0 -> GarbageCan: dist=0.51 best=0.51 node=#0
+Robot 0 arrived at goal for GarbageCan (dist=0.13)
+Reached:  GarbageCan
+Going to  Faucet|-00.43|+00.00|+00.76 {'x': -0.4437064826488495, 'y': 0.4478023052215576, 'z': 0.8464309573173523}
+  [nav tick 0] robot 0 -> Faucet: dist=0.46 best=0.46 node=#0
+Robot 0 arrived at goal for Faucet (dist=0.22)
+Reached:  Faucet
+Switching On:  Faucet
+Going to  Faucet|-00.43|+00.00|+00.76 {'x': -0.43, 'y': 0.0, 'z': 0.76}
+Robot 0 arrived at goal for Faucet|-00.43|+00.00|+00.76 (dist=0.22)
+Reached:  Faucet|-00.43|+00.00|+00.76
+[{'name': 'trash', 'contains': ['cloth'], 'state': None}]
+2 2 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

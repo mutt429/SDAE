@@ -1,0 +1,140 @@
+{
+  "FP303-T4": {
+    "baseline_phi": {
+      "DEC": 0.0,
+      "ALLOC": 0.333,
+      "EXEC": 0.0
+    },
+    "baseline_v_empty": 0.667,
+    "perturbations": {
+      "merge": {
+        "G1": "PASS",
+        "golden_E2E": 0.667,
+        "v_empty": 0.667,
+        "phi": {
+          "DEC": -0.3335,
+          "ALLOC": 0.3335,
+          "EXEC": 0.0
+        },
+        "min_serial_groups": 1,
+        "bottleneck_stable": true,
+        "annot_consistency": "FAIL"
+      },
+      "redep": "N/A (task structure)"
+    }
+  },
+  "FP201-T1": {
+    "baseline_phi": {
+      "DEC": -0.1665,
+      "ALLOC": 0.1665,
+      "EXEC": 0.0
+    },
+    "baseline_v_empty": 1.0,
+    "perturbations": {
+      "merge": {
+        "G1": "PASS",
+        "golden_E2E": 1.0,
+        "v_empty": 1.0,
+        "phi": {
+          "DEC": 0.0,
+          "ALLOC": 0.0,
+          "EXEC": 0.0
+        },
+        "min_serial_groups": 1,
+        "bottleneck_stable": false,
+        "annot_consistency": "PASS"
+      },
+      "redep": {
+        "G1": "PASS",
+        "golden_E2E": 0.667,
+        "v_empty": 1.0,
+        "phi": {
+          "DEC": -0.1665,
+          "ALLOC": -0.1665,
+          "EXEC": 0.0
+        },
+        "min_serial_groups": 2,
+        "bottleneck_stable": false,
+        "annot_consistency": "FAIL"
+      }
+    }
+  },
+  "FP209-T2": {
+    "baseline_phi": {
+      "DEC": 0.0,
+      "ALLOC": 0.0,
+      "EXEC": 0.0
+    },
+    "baseline_v_empty": 1.0,
+    "perturbations": {
+      "merge": {
+        "G1": "PASS",
+        "golden_E2E": 1.0,
+        "v_empty": 1.0,
+        "phi": {
+          "DEC": 0.0,
+          "ALLOC": 0.0,
+          "EXEC": 0.0
+        },
+        "min_serial_groups": 1,
+        "bottleneck_stable": true,
+        "annot_consistency": "PASS"
+      },
+      "redep": {
+        "G1": "PASS",
+        "golden_E2E": 0.667,
+        "v_empty": 1.0,
+        "phi": {
+          "DEC": 0.0,
+          "ALLOC": -0.333,
+          "EXEC": 0.0
+        },
+        "min_serial_groups": 2,
+        "bottleneck_stable": true,
+        "annot_consistency": "FAIL"
+      }
+    }
+  },
+  "FP15-T3": {
+    "baseline_phi": {
+      "DEC": -0.278,
+      "ALLOC": 0.278,
+      "EXEC": 0.0
+    },
+    "baseline_v_empty": 1.0,
+    "perturbations": {
+      "merge": {
+        "G1": "PASS",
+        "golden_E2E": 1.0,
+        "v_empty": 1.0,
+        "phi": {
+          "DEC": 0.0,
+          "ALLOC": 0.0,
+          "EXEC": 0.0
+        },
+        "min_serial_groups": 1,
+        "bottleneck_stable": false,
+        "annot_consistency": "PASS"
+      },
+      "redep": {
+        "G1": "PASS",
+        "golden_E2E": 0.833,
+        "v_empty": 1.0,
+        "phi": {
+          "DEC": -0.111,
+          "ALLOC": -0.056,
+          "EXEC": 0.0
+        },
+        "min_serial_groups": 2,
+        "bottleneck_stable": false,
+        "annot_consistency": "FAIL"
+      }
+    }
+  },
+  "_summary": {
+    "n_perturbations": 7,
+    "bottleneck_stable": 3,
+    "stability_rate": 0.429,
+    "criterion": "positive-bottleneck set {k: phi_k > 0} unchanged"
+  }
+}

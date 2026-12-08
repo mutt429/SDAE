@@ -1,0 +1,71 @@
+Going to  Going to  Vase|-00.26|+00.70|+03.41 Book|-01.87|+00.68|+01.17 {'x': -0.2573011517524719, 'y': 0.7947015762329102, 'z': 3.4148683547973633}
+{'x': -1.873550295829773, 'y': 0.7101569175720215, 'z': 1.1664974689483643}
+  [nav tick 0] robot 0 -> Vase: dist=4.01 best=4.01 node=#0
+Exception in thread Thread-3 (open_book):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP201-T4/executable_plan.py", line 657, in open_book
+    GoToObject(robot_list[0], 'Book')
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP201-T4/executable_plan.py", line 345, in GoToObject
+    metadata = c.last_event.events[agent_id].metadata
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+IndexError: list index out of range
+  [nav tick 20] robot 0 -> Vase: dist=3.43 best=3.43 node=#0
+  [nav tick 40] robot 0 -> Vase: dist=2.47 best=2.47 node=#0
+  [nav tick 60] robot 0 -> Vase: dist=1.53 best=1.53 node=#0
+  [nav tick 80] robot 0 -> Vase: dist=0.74 best=0.74 node=#0
+  [nav tick 100] robot 0 -> Vase: dist=0.46 best=0.46 node=#0
+Robot 0 arrived at goal for Vase (dist=0.21)
+Reached:  Vase
+PIcking:  Vase
+Picking Up  Vase|-00.26|+00.70|+03.41 {'x': -0.2573011517524719, 'y': 0.7947015762329102, 'z': 3.4148683547973633}
+Going to  DiningTable|-02.27|-00.02|+01.42 {'x': -2.2688729763031006, 'y': 0.3407648801803589, 'z': 1.4228001832962036}
+  [nav tick 0] robot 0 -> DiningTable: dist=3.31 best=3.31 node=#0
+  [nav tick 20] robot 0 -> DiningTable: dist=3.31 best=3.31 node=#0
+Robot 0 stalled (dist=3.31); switching to goal node #1 for DiningTable
+  [nav tick 40] robot 0 -> DiningTable: dist=3.44 best=3.21 node=#1
+Robot 0 stalled (dist=3.44); switching to goal node #2 for DiningTable
+  [nav tick 60] robot 0 -> DiningTable: dist=3.57 best=3.57 node=#2
+  [nav tick 80] robot 0 -> DiningTable: dist=3.57 best=3.57 node=#2
+Robot 0 stalled (dist=3.57); switching to goal node #3 for DiningTable
+  [nav tick 100] robot 0 -> DiningTable: dist=3.36 best=3.12 node=#3
+Robot 0 stalled (dist=3.36); switching to goal node #4 for DiningTable
+  [nav tick 120] robot 0 -> DiningTable: dist=1.77 best=1.77 node=#4
+Robot 0 stalled (dist=1.77); switching to goal node #5 for DiningTable
+  [nav tick 140] robot 0 -> DiningTable: dist=2.12 best=1.98 node=#5
+  [nav tick 160] robot 0 -> DiningTable: dist=2.12 best=1.98 node=#5
+Robot 0 stalled (dist=2.12); switching to goal node #6 for DiningTable
+  [nav tick 180] robot 0 -> DiningTable: dist=2.54 best=2.54 node=#6
+  [nav tick 200] robot 0 -> DiningTable: dist=2.28 best=2.28 node=#6
+  [nav tick 220] robot 0 -> DiningTable: dist=2.28 best=2.16 node=#6
+Robot 0 stalled (dist=2.47); switching to goal node #7 for DiningTable
+  [nav tick 240] robot 0 -> DiningTable: dist=2.29 best=1.88 node=#7
+Robot 0 stalled (dist=2.26); switching to goal node #8 for DiningTable
+  [nav tick 280] robot 0 -> DiningTable: dist=0.96 best=0.96 node=#8
+  [nav tick 300] robot 0 -> DiningTable: dist=0.96 best=0.96 node=#8
+Robot 0 stalled (dist=0.96); switching to goal node #9 for DiningTable
+  [nav tick 320] robot 0 -> DiningTable: dist=2.21 best=2.15 node=#9
+Robot 0 stalled (dist=2.21); switching to goal node #10 for DiningTable
+  [nav tick 340] robot 0 -> DiningTable: dist=1.48 best=1.48 node=#10
+Robot 0 stalled (dist=1.48); switching to goal node #11 for DiningTable
+  [nav tick 360] robot 0 -> DiningTable: dist=1.99 best=1.99 node=#11
+  [nav tick 380] robot 0 -> DiningTable: dist=1.99 best=1.99 node=#11
+Robot 0 stalled (dist=1.99); switching to goal node #12 for DiningTable
+Robot 0 arrived at goal for DiningTable (dist=0.06)
+Reached:  DiningTable
+[{'name': 'DiningTable', 'contains': ['Vase'], 'state': None}, {'name': 'Book', 'contains': [], 'state': 'OPENED'}]
+['Vase'] DiningTable DiningTable_0beb798c
+Vase Laptop|-01.70|+00.68|+01.66
+Vase CreditCard|-01.94|+00.68|+01.80
+Vase Plate|-02.40|+00.68|+01.68
+Vase Book|-01.87|+00.68|+01.17
+Vase Newspaper|-02.76|+00.68|+01.18
+Vase Pencil|-02.83|+00.68|+01.51
+Vase Pen|-03.00|+00.69|+01.46
+1 1 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:1
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

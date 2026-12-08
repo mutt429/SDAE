@@ -1,0 +1,101 @@
+Going to  Box|-03.36|+00.19|+06.43 {'x': -3.3634157180786133, 'y': 0.1636495441198349, 'z': 6.257883071899414}
+  [nav tick 0] robot 0 -> Box: dist=3.29 best=3.29 node=#0
+  [nav tick 20] robot 0 -> Box: dist=2.64 best=2.64 node=#0
+  [nav tick 40] robot 0 -> Box: dist=1.04 best=1.04 node=#0
+Robot 0 arrived at goal for Box (dist=0.05)
+Reached:  Box
+PIcking:  Box
+Picking Up  Box|-03.36|+00.19|+06.43 {'x': -3.3634157180786133, 'y': 0.1636495441198349, 'z': 6.257883071899414}
+Going to  Sofa|-02.40|00.00|+03.42 {'x': -2.399996757507324, 'y': 0.5770387053489685, 'z': 3.4033007621765137}
+  [nav tick 0] robot 0 -> Sofa: dist=1.65 best=1.65 node=#0
+  [nav tick 20] robot 0 -> Sofa: dist=1.59 best=1.59 node=#0
+Robot 0 stalled (dist=1.65); switching to goal node #1 for Sofa
+  [nav tick 40] robot 0 -> Sofa: dist=1.78 best=1.78 node=#1
+  [nav tick 60] robot 0 -> Sofa: dist=1.69 best=1.69 node=#1
+Robot 0 stalled (dist=1.69); switching to goal node #2 for Sofa
+  [nav tick 80] robot 0 -> Sofa: dist=3.29 best=3.29 node=#2
+  [nav tick 100] robot 0 -> Sofa: dist=2.32 best=2.32 node=#2
+  [nav tick 120] robot 0 -> Sofa: dist=1.74 best=1.73 node=#2
+Robot 0 stalled (dist=1.74); switching to goal node #3 for Sofa
+  [nav tick 140] robot 0 -> Sofa: dist=1.73 best=1.73 node=#3
+  [nav tick 160] robot 0 -> Sofa: dist=1.74 best=1.73 node=#3
+Robot 0 stalled (dist=1.74); switching to goal node #4 for Sofa
+  [nav tick 180] robot 0 -> Sofa: dist=0.48 best=0.48 node=#4
+  [nav tick 200] robot 0 -> Sofa: dist=0.73 best=0.48 node=#4
+Robot 0 stalled (dist=0.73); switching to goal node #5 for Sofa
+Robot 0 arrived at goal for Sofa (dist=0.03)
+Reached:  Sofa
+Going to  Bowl|-02.45|+00.60|+04.79 {'x': -2.448012351989746, 'y': 0.6395652890205383, 'z': 4.7870025634765625}
+  [nav tick 0] robot 0 -> Bowl: dist=2.70 best=2.70 node=#0
+  [nav tick 20] robot 0 -> Bowl: dist=2.70 best=2.70 node=#0
+Robot 0 stalled (dist=2.70); switching to goal node #1 for Bowl
+  [nav tick 40] robot 0 -> Bowl: dist=3.40 best=3.40 node=#1
+Robot 0 stalled (dist=3.40); switching to goal node #2 for Bowl
+  [nav tick 60] robot 0 -> Bowl: dist=2.57 best=2.57 node=#2
+Robot 0 stalled (dist=2.57); switching to goal node #3 for Bowl
+  [nav tick 80] robot 0 -> Bowl: dist=3.61 best=3.61 node=#3
+  [nav tick 100] robot 0 -> Bowl: dist=3.61 best=3.61 node=#3
+Robot 0 stalled (dist=3.61); switching to goal node #4 for Bowl
+  [nav tick 120] robot 0 -> Bowl: dist=2.85 best=2.85 node=#4
+Robot 0 stalled (dist=2.85); switching to goal node #5 for Bowl
+  [nav tick 140] robot 0 -> Bowl: dist=3.20 best=3.20 node=#5
+Robot 0 stalled (dist=3.20); switching to goal node #6 for Bowl
+  [nav tick 160] robot 0 -> Bowl: dist=2.85 best=2.85 node=#6
+  [nav tick 180] robot 0 -> Bowl: dist=2.85 best=2.85 node=#6
+Robot 0 stalled (dist=2.85); switching to goal node #7 for Bowl
+  [nav tick 200] robot 0 -> Bowl: dist=2.46 best=2.46 node=#7
+Robot 0 stalled (dist=2.46); switching to goal node #8 for Bowl
+  [nav tick 220] robot 0 -> Bowl: dist=3.81 best=3.81 node=#8
+Robot 0 stalled (dist=3.81); switching to goal node #9 for Bowl
+  [nav tick 240] robot 0 -> Bowl: dist=3.82 best=3.82 node=#9
+Robot 0 stalled (dist=3.82); switching to goal node #10 for Bowl
+  [nav tick 260] robot 0 -> Bowl: dist=3.09 best=3.09 node=#10
+  [nav tick 280] robot 0 -> Bowl: dist=3.09 best=3.09 node=#10
+Robot 0 stalled (dist=3.09); switching to goal node #11 for Bowl
+  [nav tick 300] robot 0 -> Bowl: dist=3.53 best=3.53 node=#11
+  [nav tick 320] robot 0 -> Bowl: dist=2.04 best=2.04 node=#11
+  [nav tick 340] robot 0 -> Bowl: dist=1.37 best=1.37 node=#11
+  [nav tick 360] robot 0 -> Bowl: dist=1.18 best=1.16 node=#11
+  [nav tick 380] robot 0 -> Bowl: dist=1.05 best=1.05 node=#11
+Robot 0 stalled (dist=1.24); switching to goal node #12 for Bowl
+  [nav tick 400] robot 0 -> Bowl: dist=1.25 best=1.25 node=#12
+  [nav tick 420] robot 0 -> Bowl: dist=0.40 best=0.40 node=#12
+NAV FAIL: robot 0 cannot reach Bowl after 12 goal nodes
+GoToObject(Bowl) completed with navigation failures: robot2
+Reached:  Bowl
+PIcking:  Bowl
+Picking Up  Bowl|-02.45|+00.60|+04.79 {'x': -2.448012351989746, 'y': 0.6395652890205383, 'z': 4.7870025634765625}
+Going to  Box|-03.36|+00.19|+06.43 {'x': -1.6111615896224976, 'y': 0.7171351909637451, 'z': 3.6273484230041504}
+  [nav tick 0] robot 0 -> Box: dist=0.82 best=0.82 node=#0
+  [nav tick 20] robot 0 -> Box: dist=0.82 best=0.82 node=#0
+Robot 0 stalled (dist=1.04); switching to goal node #1 for Box
+  [nav tick 40] robot 0 -> Box: dist=1.54 best=0.79 node=#1
+Robot 0 stalled (dist=1.54); switching to goal node #2 for Box
+  [nav tick 60] robot 0 -> Box: dist=1.97 best=1.97 node=#2
+  [nav tick 80] robot 0 -> Box: dist=1.46 best=1.46 node=#2
+  [nav tick 100] robot 0 -> Box: dist=1.71 best=1.46 node=#2
+Robot 0 stalled (dist=1.71); switching to goal node #3 for Box
+  [nav tick 120] robot 0 -> Box: dist=0.96 best=0.96 node=#3
+Robot 0 stalled (dist=0.99); switching to goal node #4 for Box
+  [nav tick 140] robot 0 -> Box: dist=2.56 best=2.33 node=#4
+Robot 0 stalled (dist=2.33); switching to goal node #5 for Box
+  [nav tick 160] robot 0 -> Box: dist=2.43 best=2.43 node=#5
+  [nav tick 180] robot 0 -> Box: dist=1.41 best=1.41 node=#5
+  [nav tick 200] robot 0 -> Box: dist=1.48 best=1.41 node=#5
+Robot 0 stalled (dist=1.48); switching to goal node #6 for Box
+  [nav tick 220] robot 0 -> Box: dist=0.77 best=0.74 node=#6
+Robot 0 stalled (dist=1.08); switching to goal node #7 for Box
+  [nav tick 240] robot 0 -> Box: dist=0.63 best=0.63 node=#7
+Robot 0 arrived at goal for Box (dist=0.25)
+Reached:  Box
+[{'name': 'Box', 'contains': ['Bowl'], 'state': None}, {'name': 'Sofa', 'contains': ['Box'], 'state': None}]
+['Bowl'] Box Box_0370b400
+['Bowl'] Box TissueBox_55ef7114
+['Box'] Sofa Sofa_8c0941af
+Box Box|-03.36|+00.19|+06.43
+Box Box|-03.36|+00.19|+06.43
+Box Pillow|-03.15|+00.68|+03.42
+2 2 1
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:0
+NAV_FAILURES:1 robot2->Bowl
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

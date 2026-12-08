@@ -1,0 +1,145 @@
+Going to  SoapBar|-02.82|+00.92|+01.78 {'x': -2.8191401958465576, 'y': 0.9321801066398621, 'z': 1.7790567874908447}
+  [nav tick 0] robot 0 -> SoapBar: dist=2.12 best=2.12 node=#0
+  [nav tick 20] robot 0 -> SoapBar: dist=2.12 best=2.12 node=#0
+Robot 0 stalled (dist=2.12); switching to goal node #1 for SoapBar
+  [nav tick 40] robot 0 -> SoapBar: dist=1.95 best=1.95 node=#1
+Robot 0 stalled (dist=1.95); switching to goal node #2 for SoapBar
+  [nav tick 60] robot 0 -> SoapBar: dist=2.30 best=2.30 node=#2
+Robot 0 stalled (dist=2.30); switching to goal node #3 for SoapBar
+  [nav tick 80] robot 0 -> SoapBar: dist=1.80 best=1.80 node=#3
+  [nav tick 100] robot 0 -> SoapBar: dist=1.80 best=1.80 node=#3
+Robot 0 stalled (dist=1.80); switching to goal node #4 for SoapBar
+  [nav tick 120] robot 0 -> SoapBar: dist=2.50 best=2.50 node=#4
+Robot 0 stalled (dist=2.50); switching to goal node #5 for SoapBar
+  [nav tick 140] robot 0 -> SoapBar: dist=1.95 best=1.95 node=#5
+Robot 0 stalled (dist=1.95); switching to goal node #6 for SoapBar
+  [nav tick 160] robot 0 -> SoapBar: dist=1.68 best=1.68 node=#6
+  [nav tick 180] robot 0 -> SoapBar: dist=1.68 best=1.68 node=#6
+Robot 0 stalled (dist=1.68); switching to goal node #7 for SoapBar
+  [nav tick 200] robot 0 -> SoapBar: dist=1.77 best=1.77 node=#7
+Robot 0 stalled (dist=1.77); switching to goal node #8 for SoapBar
+  [nav tick 220] robot 0 -> SoapBar: dist=2.15 best=2.15 node=#8
+Robot 0 stalled (dist=2.15); switching to goal node #9 for SoapBar
+  [nav tick 240] robot 0 -> SoapBar: dist=1.60 best=1.60 node=#9
+Robot 0 stalled (dist=1.60); switching to goal node #10 for SoapBar
+  [nav tick 260] robot 0 -> SoapBar: dist=2.36 best=2.36 node=#10
+  [nav tick 280] robot 0 -> SoapBar: dist=2.36 best=2.36 node=#10
+Robot 0 stalled (dist=2.36); switching to goal node #11 for SoapBar
+  [nav tick 300] robot 0 -> SoapBar: dist=1.58 best=1.58 node=#11
+Robot 0 stalled (dist=1.58); switching to goal node #12 for SoapBar
+  [nav tick 320] robot 0 -> SoapBar: dist=1.46 best=1.46 node=#12
+NAV FAIL: robot 0 cannot reach SoapBar after 12 goal nodes
+GoToObject(SoapBar) completed with navigation failures: robot1
+Reached:  SoapBar
+PIcking:  SoapBar
+Picking Up  SoapBar|-02.82|+00.92|+01.78 {'x': -2.8191401958465576, 'y': 0.9321801066398621, 'z': 1.7790567874908447}
+Going to  Sink|-02.72|+00.86|+02.23 {'x': -2.648437023162842, 'y': 0.9443130493164062, 'z': 2.2319998741149902}
+  [nav tick 0] robot 0 -> Sink: dist=1.80 best=1.80 node=#0
+  [nav tick 20] robot 0 -> Sink: dist=1.80 best=1.80 node=#0
+Robot 0 stalled (dist=1.80); switching to goal node #1 for Sink
+  [nav tick 40] robot 0 -> Sink: dist=1.95 best=1.95 node=#1
+Robot 0 stalled (dist=1.95); switching to goal node #2 for Sink
+  [nav tick 60] robot 0 -> Sink: dist=1.68 best=1.68 node=#2
+Robot 0 stalled (dist=1.68); switching to goal node #3 for Sink
+  [nav tick 80] robot 0 -> Sink: dist=2.12 best=2.12 node=#3
+  [nav tick 100] robot 0 -> Sink: dist=2.12 best=2.12 node=#3
+Robot 0 stalled (dist=2.12); switching to goal node #4 for Sink
+  [nav tick 120] robot 0 -> Sink: dist=1.58 best=1.58 node=#4
+Robot 0 stalled (dist=1.58); switching to goal node #5 for Sink
+  [nav tick 140] robot 0 -> Sink: dist=1.60 best=1.60 node=#5
+Robot 0 stalled (dist=1.60); switching to goal node #6 for Sink
+  [nav tick 160] robot 0 -> Sink: dist=1.77 best=1.77 node=#6
+  [nav tick 180] robot 0 -> Sink: dist=1.77 best=1.77 node=#6
+Robot 0 stalled (dist=1.77); switching to goal node #7 for Sink
+  [nav tick 200] robot 0 -> Sink: dist=1.46 best=1.46 node=#7
+Robot 0 stalled (dist=1.46); switching to goal node #8 for Sink
+  [nav tick 220] robot 0 -> Sink: dist=2.30 best=2.30 node=#8
+Robot 0 stalled (dist=2.30); switching to goal node #9 for Sink
+  [nav tick 240] robot 0 -> Sink: dist=1.52 best=1.52 node=#9
+Robot 0 stalled (dist=1.52); switching to goal node #10 for Sink
+  [nav tick 260] robot 0 -> Sink: dist=1.95 best=1.95 node=#10
+  [nav tick 280] robot 0 -> Sink: dist=1.95 best=1.95 node=#10
+Robot 0 stalled (dist=1.95); switching to goal node #11 for Sink
+  [nav tick 300] robot 0 -> Sink: dist=1.35 best=1.35 node=#11
+Robot 0 stalled (dist=1.35); switching to goal node #12 for Sink
+  [nav tick 320] robot 0 -> Sink: dist=1.41 best=1.41 node=#12
+NAV FAIL: robot 0 cannot reach Sink after 12 goal nodes
+GoToObject(Sink) completed with navigation failures: robot1, robot1
+Reached:  Sink
+Going to  DishSponge|-02.90|+01.07|+00.78 {'x': -2.89700984954834, 'y': 1.0811833143234253, 'z': 0.783273458480835}
+  [nav tick 0] robot 0 -> DishSponge: dist=2.50 best=2.50 node=#0
+  [nav tick 20] robot 0 -> DishSponge: dist=2.50 best=2.50 node=#0
+Robot 0 stalled (dist=2.50); switching to goal node #1 for DishSponge
+  [nav tick 40] robot 0 -> DishSponge: dist=2.80 best=2.80 node=#1
+Robot 0 stalled (dist=2.80); switching to goal node #2 for DishSponge
+  [nav tick 60] robot 0 -> DishSponge: dist=2.30 best=2.30 node=#2
+Robot 0 stalled (dist=2.30); switching to goal node #3 for DishSponge
+  [nav tick 80] robot 0 -> DishSponge: dist=2.57 best=2.57 node=#3
+  [nav tick 100] robot 0 -> DishSponge: dist=2.57 best=2.57 node=#3
+Robot 0 stalled (dist=2.57); switching to goal node #4 for DishSponge
+  [nav tick 120] robot 0 -> DishSponge: dist=3.02 best=3.02 node=#4
+Robot 0 stalled (dist=3.02); switching to goal node #5 for DishSponge
+  [nav tick 140] robot 0 -> DishSponge: dist=2.36 best=2.36 node=#5
+Robot 0 stalled (dist=2.36); switching to goal node #6 for DishSponge
+  [nav tick 160] robot 0 -> DishSponge: dist=3.25 best=3.25 node=#6
+  [nav tick 180] robot 0 -> DishSponge: dist=3.25 best=3.25 node=#6
+Robot 0 stalled (dist=3.25); switching to goal node #7 for DishSponge
+  [nav tick 200] robot 0 -> DishSponge: dist=2.12 best=2.12 node=#7
+Robot 0 stalled (dist=2.12); switching to goal node #8 for DishSponge
+  [nav tick 220] robot 0 -> DishSponge: dist=2.15 best=2.15 node=#8
+Robot 0 stalled (dist=2.15); switching to goal node #9 for DishSponge
+  [nav tick 240] robot 0 -> DishSponge: dist=2.69 best=2.69 node=#9
+Robot 0 stalled (dist=2.69); switching to goal node #10 for DishSponge
+  [nav tick 260] robot 0 -> DishSponge: dist=2.46 best=2.46 node=#10
+  [nav tick 280] robot 0 -> DishSponge: dist=2.46 best=2.46 node=#10
+Robot 0 stalled (dist=2.46); switching to goal node #11 for DishSponge
+  [nav tick 300] robot 0 -> DishSponge: dist=2.93 best=2.93 node=#11
+Robot 0 stalled (dist=2.93); switching to goal node #12 for DishSponge
+  [nav tick 320] robot 0 -> DishSponge: dist=2.24 best=2.24 node=#12
+NAV FAIL: robot 0 cannot reach DishSponge after 12 goal nodes
+GoToObject(DishSponge) completed with navigation failures: robot1, robot1, robot1
+Reached:  DishSponge
+PIcking:  DishSponge
+Picking Up  DishSponge|-02.90|+01.07|+00.78 {'x': -2.89700984954834, 'y': 1.0811833143234253, 'z': 0.783273458480835}
+Going to  Sink|-02.72|+00.86|+02.23 {'x': -2.648437023162842, 'y': 0.9443130493164062, 'z': 2.2319998741149902}
+  [nav tick 0] robot 0 -> Sink: dist=1.80 best=1.80 node=#0
+  [nav tick 20] robot 0 -> Sink: dist=1.80 best=1.80 node=#0
+Robot 0 stalled (dist=1.80); switching to goal node #1 for Sink
+  [nav tick 40] robot 0 -> Sink: dist=1.95 best=1.95 node=#1
+Robot 0 stalled (dist=1.95); switching to goal node #2 for Sink
+  [nav tick 60] robot 0 -> Sink: dist=1.68 best=1.68 node=#2
+Robot 0 stalled (dist=1.68); switching to goal node #3 for Sink
+  [nav tick 80] robot 0 -> Sink: dist=2.12 best=2.12 node=#3
+  [nav tick 100] robot 0 -> Sink: dist=2.12 best=2.12 node=#3
+Robot 0 stalled (dist=2.12); switching to goal node #4 for Sink
+  [nav tick 120] robot 0 -> Sink: dist=1.58 best=1.58 node=#4
+Robot 0 stalled (dist=1.58); switching to goal node #5 for Sink
+  [nav tick 140] robot 0 -> Sink: dist=1.60 best=1.60 node=#5
+Robot 0 stalled (dist=1.60); switching to goal node #6 for Sink
+  [nav tick 160] robot 0 -> Sink: dist=1.77 best=1.77 node=#6
+  [nav tick 180] robot 0 -> Sink: dist=1.77 best=1.77 node=#6
+Robot 0 stalled (dist=1.77); switching to goal node #7 for Sink
+  [nav tick 200] robot 0 -> Sink: dist=1.46 best=1.46 node=#7
+Robot 0 stalled (dist=1.46); switching to goal node #8 for Sink
+  [nav tick 220] robot 0 -> Sink: dist=2.30 best=2.30 node=#8
+Robot 0 stalled (dist=2.30); switching to goal node #9 for Sink
+  [nav tick 240] robot 0 -> Sink: dist=1.52 best=1.52 node=#9
+Robot 0 stalled (dist=1.52); switching to goal node #10 for Sink
+  [nav tick 260] robot 0 -> Sink: dist=1.95 best=1.95 node=#10
+  [nav tick 280] robot 0 -> Sink: dist=1.95 best=1.95 node=#10
+Robot 0 stalled (dist=1.95); switching to goal node #11 for Sink
+  [nav tick 300] robot 0 -> Sink: dist=1.35 best=1.35 node=#11
+Robot 0 stalled (dist=1.35); switching to goal node #12 for Sink
+  [nav tick 320] robot 0 -> Sink: dist=1.41 best=1.41 node=#12
+NAV FAIL: robot 0 cannot reach Sink after 12 goal nodes
+GoToObject(Sink) completed with navigation failures: robot1, robot1, robot1, robot1
+Reached:  Sink
+[{'name': 'Sink', 'contains': ['SoapBar', 'ScrubBrush'], 'state': None}]
+['SoapBar', 'ScrubBrush'] Sink Sink_623a50c3
+['SoapBar', 'ScrubBrush'] Sink SinkBasin_2e79e29d
+SoapBar Faucet|-02.93|+00.98|+02.23
+ScrubBrush Faucet|-02.93|+00.98|+02.23
+2 2 2
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:1
+NAV_FAILURES:4 robot1->SoapBar; robot1->Sink; robot1->DishSponge; robot1->Sink
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

@@ -1,0 +1,48 @@
+Going to  FloorLamp|-04.82|+00.00|-05.12 {'x': -4.821235179901123, 'y': 0.9498249888420105, 'z': -5.118630409240723}
+  [nav tick 0] robot 0 -> FloorLamp: dist=1.27 best=1.27 node=#0
+  [nav tick 20] robot 0 -> FloorLamp: dist=1.27 best=1.27 node=#0
+Robot 0 stalled (dist=1.27); switching to goal node #1 for FloorLamp
+  [nav tick 40] robot 0 -> FloorLamp: dist=1.03 best=1.03 node=#1
+Robot 0 stalled (dist=1.03); switching to goal node #2 for FloorLamp
+  [nav tick 60] robot 0 -> FloorLamp: dist=1.00 best=1.00 node=#2
+Robot 0 stalled (dist=1.00); switching to goal node #3 for FloorLamp
+  [nav tick 80] robot 0 -> FloorLamp: dist=1.12 best=1.12 node=#3
+  [nav tick 100] robot 0 -> FloorLamp: dist=1.12 best=1.12 node=#3
+Robot 0 stalled (dist=1.12); switching to goal node #4 for FloorLamp
+  [nav tick 120] robot 0 -> FloorLamp: dist=1.03 best=1.03 node=#4
+  [nav tick 140] robot 0 -> FloorLamp: dist=0.56 best=0.56 node=#4
+  [nav tick 160] robot 0 -> FloorLamp: dist=0.50 best=0.43 node=#4
+Robot 0 stalled (dist=0.60); switching to goal node #5 for FloorLamp
+  [nav tick 180] robot 0 -> FloorLamp: dist=0.84 best=0.84 node=#5
+Robot 0 stalled (dist=0.84); switching to goal node #6 for FloorLamp
+  [nav tick 200] robot 0 -> FloorLamp: dist=0.45 best=0.45 node=#6
+Robot 0 stalled (dist=0.45); switching to goal node #7 for FloorLamp
+  [nav tick 220] robot 0 -> FloorLamp: dist=0.42 best=0.42 node=#7
+  [nav tick 240] robot 0 -> FloorLamp: dist=0.45 best=0.32 node=#7
+Robot 0 stalled (dist=0.45); switching to goal node #8 for FloorLamp
+  [nav tick 260] robot 0 -> FloorLamp: dist=0.28 best=0.28 node=#8
+Robot 0 stalled (dist=0.28); switching to goal node #9 for FloorLamp
+  [nav tick 280] robot 0 -> FloorLamp: dist=0.62 best=0.37 node=#9
+Robot 0 stalled (dist=0.62); switching to goal node #10 for FloorLamp
+  [nav tick 300] robot 0 -> FloorLamp: dist=0.48 best=0.48 node=#10
+  [nav tick 320] robot 0 -> FloorLamp: dist=0.48 best=0.48 node=#10
+Robot 0 stalled (dist=0.48); switching to goal node #11 for FloorLamp
+  [nav tick 340] robot 0 -> FloorLamp: dist=0.46 best=0.46 node=#11
+Robot 0 stalled (dist=0.46); switching to goal node #12 for FloorLamp
+  [nav tick 360] robot 0 -> FloorLamp: dist=0.89 best=0.89 node=#12
+NAV FAIL: robot 0 cannot reach FloorLamp after 12 goal nodes
+GoToObject(FloorLamp) completed with navigation failures: robot1
+Reached:  FloorLamp
+Switching Off:  FloorLamp
+Going to  FloorLamp|-04.82|+00.00|-05.12 {'x': -4.82, 'y': 0.0, 'z': -5.12}
+  [nav tick 0] robot 0 -> FloorLamp|-04.82|+00.00|-05.12: dist=0.88 best=0.88 node=#0
+  [nav tick 20] robot 0 -> FloorLamp|-04.82|+00.00|-05.12: dist=0.88 best=0.88 node=#0
+Robot 0 stalled (dist=0.88); switching to goal node #1 for FloorLamp|-04.82|+00.00|-05.12
+  [nav tick 40] robot 0 -> FloorLamp|-04.82|+00.00|-05.12: dist=0.36 best=0.36 node=#1
+Robot 0 arrived at goal for FloorLamp|-04.82|+00.00|-05.12 (dist=0.11)
+Reached:  FloorLamp|-04.82|+00.00|-05.12
+[{'name': 'FloorLamp', 'contains': [], 'state': 'OFF'}]
+1 1 0
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:0
+NAV_FAILURES:1 robot1->FloorLamp
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

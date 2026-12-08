@@ -1,0 +1,125 @@
+Going to  Going to  Book|+00.34|+00.72|-02.65 CellPhone|+00.59|+00.72|-02.67 {'x': 0.33750826120376587, 'y': 0.7401875853538513, 'z': -2.6503989696502686}
+{'x': 0.585846483707428, 'y': 0.7282057404518127, 'z': -2.666968584060669}  [nav tick 0] robot 0 -> Book: dist=1.00 best=1.00 node=#0
+
+  [nav tick 0] robot 0 -> CellPhone: dist=0.35 best=0.35 node=#0
+Robot 0 arrived at goal for CellPhone (dist=0.11)
+Reached:  CellPhone
+PIcking:  CellPhone
+Picking Up  CellPhone|+00.59|+00.72|-02.67 {'x': 0.585846483707428, 'y': 0.7282057404518127, 'z': -2.666968584060669}
+  [nav tick 20] robot 0 -> Book: dist=0.25 best=0.25 node=#0
+Switching On:  CellPhone
+Going to  CellPhone|+00.59|+00.72|-02.67 {'x': 0.59, 'y': 0.72, 'z': -2.67}
+Robot 0 arrived at goal for CellPhone|+00.59|+00.72|-02.67 (dist=0.11)
+Reached:  CellPhone|+00.59|+00.72|-02.67
+Robot 0 arrived at goal for Book (dist=0.09)
+Reached:  Book
+PIcking:  Book
+Picking Up  Book|+00.34|+00.72|-02.65 {'x': 0.33750826120376587, 'y': 0.7401875853538513, 'z': -2.6503989696502686}
+Going to  Box|+02.00|+00.28|-01.04 {'x': 2.1026415824890137, 'y': 0.237269788980484, 'z': -1.003549337387085}
+  [nav tick 0] robot 0 -> Box: dist=1.66 best=1.66 node=#0
+  [nav tick 20] robot 0 -> Box: dist=1.66 best=1.66 node=#0
+Robot 0 stalled (dist=1.66); switching to goal node #1 for Box
+  [nav tick 40] robot 0 -> Box: dist=1.52 best=1.52 node=#1
+  [nav tick 60] robot 0 -> Box: dist=1.52 best=1.52 node=#1
+Robot 0 stalled (dist=1.52); switching to goal node #2 for Box
+  [nav tick 80] robot 0 -> Box: dist=1.95 best=1.95 node=#2
+Robot 0 stalled (dist=1.95); switching to goal node #3 for Box
+  [nav tick 100] robot 0 -> Box: dist=1.35 best=1.35 node=#3
+Robot 0 stalled (dist=1.35); switching to goal node #4 for Box
+  [nav tick 120] robot 0 -> Box: dist=1.60 best=1.60 node=#4
+Robot 0 stalled (dist=1.60); switching to goal node #5 for Box
+  [nav tick 140] robot 0 -> Box: dist=2.30 best=2.30 node=#5
+  [nav tick 160] robot 0 -> Box: dist=2.30 best=2.30 node=#5
+Robot 0 stalled (dist=2.30); switching to goal node #6 for Box
+  [nav tick 180] robot 0 -> Box: dist=1.27 best=1.27 node=#6
+Robot 0 stalled (dist=1.27); switching to goal node #7 for Box
+  [nav tick 200] robot 0 -> Box: dist=1.77 best=1.77 node=#7
+Robot 0 stalled (dist=1.77); switching to goal node #8 for Box
+  [nav tick 220] robot 0 -> Box: dist=1.50 best=1.50 node=#8
+  [nav tick 240] robot 0 -> Box: dist=1.50 best=1.50 node=#8
+Robot 0 stalled (dist=1.50); switching to goal node #9 for Box
+  [nav tick 260] robot 0 -> Box: dist=2.12 best=2.12 node=#9
+Robot 0 stalled (dist=2.12); switching to goal node #10 for Box
+  [nav tick 280] robot 0 -> Box: dist=1.25 best=1.25 node=#10
+Robot 0 stalled (dist=1.25); switching to goal node #11 for Box
+  [nav tick 300] robot 0 -> Box: dist=1.12 best=1.12 node=#11
+  [nav tick 320] robot 0 -> Box: dist=1.12 best=1.12 node=#11
+Robot 0 stalled (dist=1.12); switching to goal node #12 for Box
+  [nav tick 340] robot 0 -> Box: dist=1.41 best=1.41 node=#12
+NAV FAIL: robot 0 cannot reach Box after 12 goal nodes
+GoToObject(Box) completed with navigation failures: robot1
+Reached:  Box
+Going to  Box|+02.00|+00.28|-01.04 {'x': 2.0, 'y': 0.28, 'z': -1.04}
+  [nav tick 0] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.46 best=1.46 node=#0
+  [nav tick 20] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.46 best=1.46 node=#0
+Robot 0 stalled (dist=1.46); switching to goal node #1 for Box|+02.00|+00.28|-01.04
+  [nav tick 40] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.52 best=1.52 node=#1
+Robot 0 stalled (dist=1.52); switching to goal node #2 for Box|+02.00|+00.28|-01.04
+  [nav tick 60] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.35 best=1.35 node=#2
+Robot 0 stalled (dist=1.35); switching to goal node #3 for Box|+02.00|+00.28|-01.04
+  [nav tick 80] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.60 best=1.60 node=#3
+  [nav tick 100] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.60 best=1.60 node=#3
+Robot 0 stalled (dist=1.60); switching to goal node #4 for Box|+02.00|+00.28|-01.04
+  [nav tick 120] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.95 best=1.95 node=#4
+Robot 0 stalled (dist=1.95); switching to goal node #5 for Box|+02.00|+00.28|-01.04
+  [nav tick 140] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.27 best=1.27 node=#5
+Robot 0 stalled (dist=1.27); switching to goal node #6 for Box|+02.00|+00.28|-01.04
+  [nav tick 160] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.77 best=1.77 node=#6
+  [nav tick 180] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.77 best=1.77 node=#6
+Robot 0 stalled (dist=1.77); switching to goal node #7 for Box|+02.00|+00.28|-01.04
+  [nav tick 200] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.25 best=1.25 node=#7
+Robot 0 stalled (dist=1.25); switching to goal node #8 for Box|+02.00|+00.28|-01.04
+  [nav tick 220] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.50 best=1.50 node=#8
+Robot 0 stalled (dist=1.50); switching to goal node #9 for Box|+02.00|+00.28|-01.04
+  [nav tick 240] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.12 best=1.12 node=#9
+Robot 0 stalled (dist=1.12); switching to goal node #10 for Box|+02.00|+00.28|-01.04
+  [nav tick 260] robot 0 -> Box|+02.00|+00.28|-01.04: dist=2.30 best=2.30 node=#10
+  [nav tick 280] robot 0 -> Box|+02.00|+00.28|-01.04: dist=2.30 best=2.30 node=#10
+Robot 0 stalled (dist=2.30); switching to goal node #11 for Box|+02.00|+00.28|-01.04
+  [nav tick 300] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.41 best=1.41 node=#11
+Robot 0 stalled (dist=1.41); switching to goal node #12 for Box|+02.00|+00.28|-01.04
+  [nav tick 320] robot 0 -> Box|+02.00|+00.28|-01.04: dist=2.12 best=2.12 node=#12
+NAV FAIL: robot 0 cannot reach Box|+02.00|+00.28|-01.04 after 12 goal nodes
+GoToObject(Box|+02.00|+00.28|-01.04) completed with navigation failures: robot1, robot1
+Reached:  Box|+02.00|+00.28|-01.04
+Going to  Box|+02.00|+00.28|-01.04 {'x': 2.0, 'y': 0.28, 'z': -1.04}
+  [nav tick 0] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.46 best=1.46 node=#0
+  [nav tick 20] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.46 best=1.46 node=#0
+Robot 0 stalled (dist=1.46); switching to goal node #1 for Box|+02.00|+00.28|-01.04
+  [nav tick 40] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.52 best=1.52 node=#1
+Robot 0 stalled (dist=1.52); switching to goal node #2 for Box|+02.00|+00.28|-01.04
+  [nav tick 60] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.35 best=1.35 node=#2
+Robot 0 stalled (dist=1.35); switching to goal node #3 for Box|+02.00|+00.28|-01.04
+  [nav tick 80] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.60 best=1.60 node=#3
+  [nav tick 100] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.60 best=1.60 node=#3
+Robot 0 stalled (dist=1.60); switching to goal node #4 for Box|+02.00|+00.28|-01.04
+  [nav tick 120] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.95 best=1.95 node=#4
+Robot 0 stalled (dist=1.95); switching to goal node #5 for Box|+02.00|+00.28|-01.04
+  [nav tick 140] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.27 best=1.27 node=#5
+Robot 0 stalled (dist=1.27); switching to goal node #6 for Box|+02.00|+00.28|-01.04
+  [nav tick 160] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.77 best=1.77 node=#6
+  [nav tick 180] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.77 best=1.77 node=#6
+Robot 0 stalled (dist=1.77); switching to goal node #7 for Box|+02.00|+00.28|-01.04
+  [nav tick 200] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.25 best=1.25 node=#7
+Robot 0 stalled (dist=1.25); switching to goal node #8 for Box|+02.00|+00.28|-01.04
+  [nav tick 220] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.50 best=1.50 node=#8
+Robot 0 stalled (dist=1.50); switching to goal node #9 for Box|+02.00|+00.28|-01.04
+  [nav tick 240] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.12 best=1.12 node=#9
+Robot 0 stalled (dist=1.12); switching to goal node #10 for Box|+02.00|+00.28|-01.04
+  [nav tick 260] robot 0 -> Box|+02.00|+00.28|-01.04: dist=2.30 best=2.30 node=#10
+  [nav tick 280] robot 0 -> Box|+02.00|+00.28|-01.04: dist=2.30 best=2.30 node=#10
+Robot 0 stalled (dist=2.30); switching to goal node #11 for Box|+02.00|+00.28|-01.04
+  [nav tick 300] robot 0 -> Box|+02.00|+00.28|-01.04: dist=1.41 best=1.41 node=#11
+Robot 0 stalled (dist=1.41); switching to goal node #12 for Box|+02.00|+00.28|-01.04
+  [nav tick 320] robot 0 -> Box|+02.00|+00.28|-01.04: dist=2.12 best=2.12 node=#12
+NAV FAIL: robot 0 cannot reach Box|+02.00|+00.28|-01.04 after 12 goal nodes
+GoToObject(Box|+02.00|+00.28|-01.04) completed with navigation failures: robot1, robot1, robot1
+Reached:  Box|+02.00|+00.28|-01.04
+[{'name': 'Box', 'contains': ['Book'], 'state': None}, {'name': 'CellPhone ', 'contains': [], 'state': 'ON'}]
+['Book'] Box Box_8056c4ad
+Book Book|+00.34|+00.72|-02.65
+Book Book|+00.34|+00.72|-02.65
+1 1 1
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:1
+NAV_FAILURES:3 robot1->Box; robot1->Box|+02.00|+00.28|-01.04; robot1->Box|+02.00|+00.28|-01.04
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

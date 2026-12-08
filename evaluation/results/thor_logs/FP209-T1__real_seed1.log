@@ -1,0 +1,18 @@
+Going to  FloorLamp|-04.82|+00.00|-05.12 {'x': -4.821235179901123, 'y': 0.9498249888420105, 'z': -5.118630409240723}
+  [nav tick 0] robot 0 -> FloorLamp: dist=1.52 best=1.52 node=#0
+  [nav tick 20] robot 0 -> FloorLamp: dist=1.52 best=1.52 node=#0
+Robot 0 stalled (dist=1.52); switching to goal node #1 for FloorLamp
+  [nav tick 40] robot 0 -> FloorLamp: dist=0.79 best=0.79 node=#1
+  [nav tick 60] robot 0 -> FloorLamp: dist=0.32 best=0.32 node=#1
+Robot 0 arrived at goal for FloorLamp (dist=0.09)
+Reached:  FloorLamp
+Switching Off:  FloorLamp
+Going to  FloorLamp|-04.82|+00.00|-05.12 {'x': -4.82, 'y': 0.0, 'z': -5.12}
+  [nav tick 0] robot 0 -> FloorLamp|-04.82|+00.00|-05.12: dist=0.57 best=0.57 node=#0
+Robot 0 arrived at goal for FloorLamp|-04.82|+00.00|-05.12 (dist=0.08)
+Reached:  FloorLamp|-04.82|+00.00|-05.12
+[{'name': 'FloorLamp', 'contains': [], 'state': 'OFF'}]
+1 1 1
+SR:1, TC:1, GCR:1.0, Exec:1.0, RU:1
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

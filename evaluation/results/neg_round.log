@@ -1,0 +1,33 @@
+[1/6] FP15-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.6665, 'EXEC': 0.0002} v(empty)=0.3333 cf_missing=False
+[2/6] FP201-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.1111, 'ALLOC': -0.2639, 'EXEC': 0.4861} v(empty)=0.6667 cf_missing=False
+[3/6] FP201-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.1667, 'ALLOC': -0.0833, 'EXEC': 0.4167} v(empty)=0.8333 cf_missing=False
+[4/6] FP21-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0277, 'ALLOC': -0.0279, 'EXEC': 0.3888} v(empty)=0.6667 cf_missing=False
+[5/6] FP21-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0815, 'ALLOC': 0.1601, 'EXEC': 0.6991} v(empty)=0.2222 cf_missing=False
+[6/6] FP414-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.2499, 'ALLOC': -0.2222, 'EXEC': 0.4721} v(empty)=1.0 cf_missing=False
+saved -> evaluation/results/shapley_neg_seed3.json
+[1/6] FP15-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': 0.0, 'ALLOC': 0.6665, 'EXEC': 0.0002} v(empty)=0.3333 cf_missing=False
+[2/6] FP201-T1: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0278, 'ALLOC': -0.1528, 'EXEC': 0.5139} v(empty)=0.6667 cf_missing=False
+[3/6] FP201-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.2222, 'ALLOC': -0.1389, 'EXEC': 0.3611} v(empty)=1.0 cf_missing=False
+[4/6] FP21-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0277, 'ALLOC': -0.0279, 'EXEC': 0.3888} v(empty)=0.6667 cf_missing=False
+[5/6] FP21-T5: 3 THOR rollouts + symbolic scoring
+resume: 4 tasks already done
+[1/2] FP21-T5: 3 THOR rollouts + symbolic scoring
+resume: 4 tasks already done
+[1/1] FP21-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0186, 'ALLOC': 0.1398, 'EXEC': 0.6788} v(empty)=0.2 cf_missing=False
+saved -> evaluation/results/shapley_neg_seed4.json
+[1/2] FP21-T3: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0277, 'ALLOC': -0.0279, 'EXEC': 0.3888} v(empty)=0.6667 cf_missing=False
+[2/2] FP21-T5: 3 THOR rollouts + symbolic scoring
+    phi={'DEC': -0.0908, 'ALLOC': 0.1925, 'EXEC': 0.6482} v(empty)=0.25 cf_missing=False
+saved -> evaluation/results/shapley_neg_seed5.json

@@ -1,0 +1,132 @@
+Going to  Knife|+00.74|+00.76|-00.19 {'x': 0.714172899723053, 'y': 0.7575371265411377, 'z': -0.21821321547031403}
+  [nav tick 0] robot 0 -> Knife: dist=2.00 best=2.00 node=#0
+  [nav tick 20] robot 0 -> Knife: dist=2.00 best=2.00 node=#0
+Robot 0 stalled (dist=2.00); switching to goal node #1 for Knife
+  [nav tick 40] robot 0 -> Knife: dist=2.02 best=2.02 node=#1
+Robot 0 stalled (dist=2.02); switching to goal node #2 for Knife
+  [nav tick 60] robot 0 -> Knife: dist=2.02 best=2.02 node=#2
+Robot 0 stalled (dist=2.02); switching to goal node #3 for Knife
+  [nav tick 80] robot 0 -> Knife: dist=2.06 best=2.06 node=#3
+  [nav tick 100] robot 0 -> Knife: dist=2.06 best=2.06 node=#3
+Robot 0 stalled (dist=2.06); switching to goal node #4 for Knife
+  [nav tick 120] robot 0 -> Knife: dist=1.75 best=1.75 node=#4
+Robot 0 stalled (dist=1.75); switching to goal node #5 for Knife
+  [nav tick 140] robot 0 -> Knife: dist=1.77 best=1.77 node=#5
+Robot 0 stalled (dist=1.77); switching to goal node #6 for Knife
+  [nav tick 160] robot 0 -> Knife: dist=1.77 best=1.77 node=#6
+  [nav tick 180] robot 0 -> Knife: dist=1.77 best=1.77 node=#6
+Robot 0 stalled (dist=1.77); switching to goal node #7 for Knife
+  [nav tick 200] robot 0 -> Knife: dist=1.82 best=1.82 node=#7
+Robot 0 stalled (dist=1.82); switching to goal node #8 for Knife
+  [nav tick 220] robot 0 -> Knife: dist=2.14 best=2.14 node=#8
+Robot 0 stalled (dist=2.14); switching to goal node #9 for Knife
+  [nav tick 240] robot 0 -> Knife: dist=1.50 best=1.50 node=#9
+Robot 0 stalled (dist=1.50); switching to goal node #10 for Knife
+  [nav tick 260] robot 0 -> Knife: dist=1.52 best=1.52 node=#10
+  [nav tick 280] robot 0 -> Knife: dist=1.52 best=1.52 node=#10
+Robot 0 stalled (dist=1.52); switching to goal node #11 for Knife
+  [nav tick 300] robot 0 -> Knife: dist=1.52 best=1.52 node=#11
+Robot 0 stalled (dist=1.52); switching to goal node #12 for Knife
+  [nav tick 320] robot 0 -> Knife: dist=1.90 best=1.90 node=#12
+NAV FAIL: robot 0 cannot reach Knife after 12 goal nodes
+GoToObject(Knife) completed with navigation failures: robot1
+Reached:  Knife
+PIcking:  Knife
+Picking Up  Knife|+00.74|+00.76|-00.19 {'x': 0.714172899723053, 'y': 0.7575371265411377, 'z': -0.21821321547031403}
+Going to  Apple|-01.90|+00.87|-01.40 {'x': -1.8985345363616943, 'y': 0.8740527629852295, 'z': -1.398831844329834}
+  [nav tick 0] robot 0 -> Apple: dist=0.90 best=0.90 node=#0
+  [nav tick 20] robot 0 -> Apple: dist=0.90 best=0.90 node=#0
+Robot 0 stalled (dist=0.90); switching to goal node #1 for Apple
+  [nav tick 40] robot 0 -> Apple: dist=2.02 best=2.02 node=#1
+Robot 0 stalled (dist=2.02); switching to goal node #2 for Apple
+  [nav tick 60] robot 0 -> Apple: dist=2.00 best=2.00 node=#2
+Robot 0 stalled (dist=2.00); switching to goal node #3 for Apple
+  [nav tick 80] robot 0 -> Apple: dist=1.82 best=1.82 node=#3
+  [nav tick 100] robot 0 -> Apple: dist=1.82 best=1.82 node=#3
+Robot 0 stalled (dist=1.82); switching to goal node #4 for Apple
+  [nav tick 120] robot 0 -> Apple: dist=1.46 best=1.46 node=#4
+Robot 0 stalled (dist=1.46); switching to goal node #5 for Apple
+  [nav tick 140] robot 0 -> Apple: dist=0.35 best=0.35 node=#5
+Robot 0 stalled (dist=0.35); switching to goal node #6 for Apple
+  [nav tick 160] robot 0 -> Apple: dist=1.25 best=1.25 node=#6
+  [nav tick 180] robot 0 -> Apple: dist=1.25 best=1.25 node=#6
+Robot 0 stalled (dist=1.25); switching to goal node #7 for Apple
+Robot 0 arrived at goal for Apple (dist=0.25)
+Reached:  Apple
+Slicing:  Apple
+Going to  Apple|-01.90|+00.87|-01.40 {'x': -1.9, 'y': 0.87, 'z': -1.4}
+  [nav tick 0] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=0.90 best=0.90 node=#0
+  [nav tick 20] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=0.90 best=0.90 node=#0
+Robot 0 stalled (dist=0.90); switching to goal node #1 for Apple|-01.90|+00.87|-01.40
+  [nav tick 40] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=2.02 best=2.02 node=#1
+Robot 0 stalled (dist=2.02); switching to goal node #2 for Apple|-01.90|+00.87|-01.40
+  [nav tick 60] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=2.00 best=2.00 node=#2
+Robot 0 stalled (dist=2.00); switching to goal node #3 for Apple|-01.90|+00.87|-01.40
+  [nav tick 80] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=1.82 best=1.82 node=#3
+  [nav tick 100] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=1.82 best=1.82 node=#3
+Robot 0 stalled (dist=1.82); switching to goal node #4 for Apple|-01.90|+00.87|-01.40
+  [nav tick 120] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=0.35 best=0.35 node=#4
+Robot 0 stalled (dist=0.35); switching to goal node #5 for Apple|-01.90|+00.87|-01.40
+  [nav tick 140] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=1.46 best=1.46 node=#5
+Robot 0 stalled (dist=1.46); switching to goal node #6 for Apple|-01.90|+00.87|-01.40
+  [nav tick 160] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=1.25 best=1.25 node=#6
+  [nav tick 180] robot 0 -> Apple|-01.90|+00.87|-01.40: dist=1.25 best=1.25 node=#6
+Robot 0 stalled (dist=1.25); switching to goal node #7 for Apple|-01.90|+00.87|-01.40
+Robot 0 arrived at goal for Apple|-01.90|+00.87|-01.40 (dist=0.25)
+Reached:  Apple|-01.90|+00.87|-01.40
+Going to  Apple|-01.90|+00.87|-01.40 {'x': -1.8985345363616943, 'y': 0.8740527629852295, 'z': -1.398831844329834}
+  [nav tick 0] robot 0 -> Apple: dist=0.71 best=0.71 node=#0
+  [nav tick 20] robot 0 -> Apple: dist=0.71 best=0.71 node=#0
+Robot 0 stalled (dist=0.71); switching to goal node #1 for Apple
+  [nav tick 40] robot 0 -> Apple: dist=1.77 best=1.77 node=#1
+Robot 0 stalled (dist=1.77); switching to goal node #2 for Apple
+  [nav tick 60] robot 0 -> Apple: dist=1.75 best=1.75 node=#2
+Robot 0 stalled (dist=1.75); switching to goal node #3 for Apple
+  [nav tick 80] robot 0 -> Apple: dist=1.58 best=1.58 node=#3
+  [nav tick 100] robot 0 -> Apple: dist=1.58 best=1.58 node=#3
+Robot 0 stalled (dist=1.58); switching to goal node #4 for Apple
+  [nav tick 120] robot 0 -> Apple: dist=1.25 best=1.25 node=#4
+Robot 0 stalled (dist=1.25); switching to goal node #5 for Apple
+Robot 0 arrived at goal for Apple (dist=0.25)
+Reached:  Apple
+PIcking:  Apple
+Picking Up  Apple|-01.90|+00.87|-01.40 {'x': -1.8985345363616943, 'y': 0.8740527629852295, 'z': -1.398831844329834}
+Going to  GarbageCan|-01.26|-00.03|-03.61 {'x': -1.261000156402588, 'y': 0.29651230573654175, 'z': -3.610997200012207}
+  [nav tick 0] robot 0 -> GarbageCan: dist=2.55 best=2.55 node=#0
+  [nav tick 20] robot 0 -> GarbageCan: dist=2.55 best=2.55 node=#0
+Robot 0 stalled (dist=2.55); switching to goal node #1 for GarbageCan
+  [nav tick 40] robot 0 -> GarbageCan: dist=2.61 best=2.61 node=#1
+Robot 0 stalled (dist=2.61); switching to goal node #2 for GarbageCan
+  [nav tick 60] robot 0 -> GarbageCan: dist=2.69 best=2.69 node=#2
+Robot 0 stalled (dist=2.69); switching to goal node #3 for GarbageCan
+  [nav tick 80] robot 0 -> GarbageCan: dist=2.30 best=2.30 node=#3
+  [nav tick 100] robot 0 -> GarbageCan: dist=2.30 best=2.30 node=#3
+Robot 0 stalled (dist=2.30); switching to goal node #4 for GarbageCan
+  [nav tick 120] robot 0 -> GarbageCan: dist=2.26 best=2.26 node=#4
+Robot 0 stalled (dist=2.26); switching to goal node #5 for GarbageCan
+  [nav tick 140] robot 0 -> GarbageCan: dist=2.37 best=2.37 node=#5
+Robot 0 stalled (dist=2.37); switching to goal node #6 for GarbageCan
+  [nav tick 160] robot 0 -> GarbageCan: dist=2.80 best=2.80 node=#6
+  [nav tick 180] robot 0 -> GarbageCan: dist=2.80 best=2.80 node=#6
+Robot 0 stalled (dist=2.80); switching to goal node #7 for GarbageCan
+  [nav tick 200] robot 0 -> GarbageCan: dist=2.25 best=2.25 node=#7
+Robot 0 stalled (dist=2.25); switching to goal node #8 for GarbageCan
+  [nav tick 220] robot 0 -> GarbageCan: dist=2.46 best=2.46 node=#8
+Robot 0 stalled (dist=2.46); switching to goal node #9 for GarbageCan
+  [nav tick 240] robot 0 -> GarbageCan: dist=3.35 best=3.35 node=#9
+Robot 0 stalled (dist=3.35); switching to goal node #10 for GarbageCan
+  [nav tick 260] robot 0 -> GarbageCan: dist=3.13 best=3.13 node=#10
+  [nav tick 280] robot 0 -> GarbageCan: dist=3.13 best=3.13 node=#10
+Robot 0 stalled (dist=3.13); switching to goal node #11 for GarbageCan
+  [nav tick 300] robot 0 -> GarbageCan: dist=2.06 best=2.06 node=#11
+Robot 0 stalled (dist=2.06); switching to goal node #12 for GarbageCan
+  [nav tick 320] robot 0 -> GarbageCan: dist=2.26 best=2.26 node=#12
+NAV FAIL: robot 0 cannot reach GarbageCan after 12 goal nodes
+GoToObject(GarbageCan) completed with navigation failures: robot1, robot2
+Reached:  GarbageCan
+[{'name': 'Apple', 'contains': [], 'state': 'SLICED'}, {'name': 'GarbageCan', 'contains': ['Apple'], 'state': None}]
+['Apple'] GarbageCan GarbageCan_dbc6730b
+2 2 1
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:0
+NAV_FAILURES:2 robot1->Knife; robot2->GarbageCan
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

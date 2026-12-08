@@ -1,0 +1,76 @@
+Going to  Spatula|-02.31|+00.91|+00.33 {'x': -2.382673501968384, 'y': 0.908653974533081, 'z': 0.37930333614349365}
+  [nav tick 0] robot 0 -> Spatula: dist=2.92 best=2.92 node=#0
+  [nav tick 20] robot 0 -> Spatula: dist=2.92 best=2.92 node=#0
+Robot 0 stalled (dist=2.92); switching to goal node #1 for Spatula
+  [nav tick 40] robot 0 -> Spatula: dist=2.80 best=2.80 node=#1
+Robot 0 stalled (dist=2.80); switching to goal node #2 for Spatula
+  [nav tick 60] robot 0 -> Spatula: dist=3.05 best=3.05 node=#2
+Robot 0 stalled (dist=3.05); switching to goal node #3 for Spatula
+  [nav tick 80] robot 0 -> Spatula: dist=2.69 best=2.69 node=#3
+  [nav tick 100] robot 0 -> Spatula: dist=2.69 best=2.69 node=#3
+Robot 0 stalled (dist=2.69); switching to goal node #4 for Spatula
+  [nav tick 120] robot 0 -> Spatula: dist=3.20 best=3.20 node=#4
+Robot 0 stalled (dist=3.20); switching to goal node #5 for Spatula
+  [nav tick 140] robot 0 -> Spatula: dist=2.70 best=2.70 node=#5
+Robot 0 stalled (dist=2.70); switching to goal node #6 for Spatula
+  [nav tick 160] robot 0 -> Spatula: dist=2.57 best=2.57 node=#6
+  [nav tick 180] robot 0 -> Spatula: dist=2.57 best=2.57 node=#6
+Robot 0 stalled (dist=2.57); switching to goal node #7 for Spatula
+  [nav tick 200] robot 0 -> Spatula: dist=2.61 best=2.61 node=#7
+Robot 0 stalled (dist=2.61); switching to goal node #8 for Spatula
+  [nav tick 220] robot 0 -> Spatula: dist=2.85 best=2.85 node=#8
+Robot 0 stalled (dist=2.85); switching to goal node #9 for Spatula
+  [nav tick 240] robot 0 -> Spatula: dist=2.46 best=2.46 node=#9
+Robot 0 stalled (dist=2.46); switching to goal node #10 for Spatula
+  [nav tick 260] robot 0 -> Spatula: dist=3.36 best=3.36 node=#10
+  [nav tick 280] robot 0 -> Spatula: dist=3.36 best=3.36 node=#10
+Robot 0 stalled (dist=3.36); switching to goal node #11 for Spatula
+  [nav tick 300] robot 0 -> Spatula: dist=3.01 best=3.01 node=#11
+Robot 0 stalled (dist=3.01); switching to goal node #12 for Spatula
+  [nav tick 320] robot 0 -> Spatula: dist=2.55 best=2.55 node=#12
+NAV FAIL: robot 0 cannot reach Spatula after 12 goal nodes
+GoToObject(Spatula) completed with navigation failures: robot2
+Reached:  Spatula
+PIcking:  Spatula
+Picking Up  Spatula|-02.31|+00.91|+00.33 {'x': -2.382673501968384, 'y': 0.908653974533081, 'z': 0.37930333614349365}
+Going to  GarbageCan|+01.65|00.00|+00.68 {'x': 1.647135853767395, 'y': 0.2730896472930908, 'z': 0.6800856590270996}
+  [nav tick 0] robot 0 -> GarbageCan: dist=2.06 best=2.06 node=#0
+  [nav tick 20] robot 0 -> GarbageCan: dist=2.06 best=2.06 node=#0
+Robot 0 stalled (dist=2.06); switching to goal node #1 for GarbageCan
+  [nav tick 40] robot 0 -> GarbageCan: dist=2.37 best=2.37 node=#1
+Robot 0 stalled (dist=2.37); switching to goal node #2 for GarbageCan
+  [nav tick 60] robot 0 -> GarbageCan: dist=1.77 best=1.77 node=#2
+Robot 0 stalled (dist=1.77); switching to goal node #3 for GarbageCan
+  [nav tick 80] robot 0 -> GarbageCan: dist=1.52 best=1.52 node=#3
+  [nav tick 100] robot 0 -> GarbageCan: dist=1.52 best=1.52 node=#3
+Robot 0 stalled (dist=1.52); switching to goal node #4 for GarbageCan
+  [nav tick 120] robot 0 -> GarbageCan: dist=2.30 best=2.30 node=#4
+Robot 0 stalled (dist=2.30); switching to goal node #5 for GarbageCan
+  [nav tick 140] robot 0 -> GarbageCan: dist=2.02 best=2.02 node=#5
+Robot 0 stalled (dist=2.02); switching to goal node #6 for GarbageCan
+  [nav tick 160] robot 0 -> GarbageCan: dist=2.61 best=2.61 node=#6
+  [nav tick 180] robot 0 -> GarbageCan: dist=2.61 best=2.61 node=#6
+Robot 0 stalled (dist=2.61); switching to goal node #7 for GarbageCan
+  [nav tick 200] robot 0 -> GarbageCan: dist=2.26 best=2.26 node=#7
+Robot 0 stalled (dist=2.26); switching to goal node #8 for GarbageCan
+  [nav tick 220] robot 0 -> GarbageCan: dist=2.55 best=2.55 node=#8
+Robot 0 stalled (dist=2.55); switching to goal node #9 for GarbageCan
+  [nav tick 240] robot 0 -> GarbageCan: dist=2.00 best=2.00 node=#9
+Robot 0 stalled (dist=2.00); switching to goal node #10 for GarbageCan
+  [nav tick 260] robot 0 -> GarbageCan: dist=1.25 best=1.25 node=#10
+  [nav tick 280] robot 0 -> GarbageCan: dist=1.25 best=1.25 node=#10
+Robot 0 stalled (dist=1.25); switching to goal node #11 for GarbageCan
+  [nav tick 300] robot 0 -> GarbageCan: dist=2.51 best=2.51 node=#11
+Robot 0 stalled (dist=2.51); switching to goal node #12 for GarbageCan
+  [nav tick 320] robot 0 -> GarbageCan: dist=2.25 best=2.25 node=#12
+NAV FAIL: robot 0 cannot reach GarbageCan after 12 goal nodes
+GoToObject(GarbageCan) completed with navigation failures: robot2, robot2
+Reached:  GarbageCan
+[{'name': 'GarbageCan', 'contains': ['Spatula'], 'state': 'None'}]
+['Spatula'] GarbageCan GarbageCan_7fad81fa
+Spatula Spatula|-02.31|+00.91|+00.33
+Spatula Spatula|-02.31|+00.91|+00.33
+1 1 1
+SR:1, TC:1, GCR:1.0, Exec:1.0, RU:1
+NAV_FAILURES:2 robot2->Spatula; robot2->GarbageCan
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

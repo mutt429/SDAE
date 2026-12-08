@@ -1,0 +1,42 @@
+Going to Going to   Plunger|-02.84|+00.00|+00.13LightSwitch|-01.68|+01.44|+03.61  {'x': -2.837317943572998, 'y': 0.27142244577407837, 'z': 0.1319180727005005}{'x': -1.6760001182556152, 'y': 1.4420000314712524, 'z': 3.5919666290283203}
+
+Exception in thread Thread-2 (s1)  [nav tick 0] robot 0 -> LightSwitch: dist=3.09 best=3.09 node=#0
+:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP414-T4/executable_plan.py", line 722, in s1
+    GoToObject(robot_list[0], 'Plunger')
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP414-T4/executable_plan.py", line 376, in GoToObject
+    metadata = c.last_event.events[agent_id].metadata
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+IndexError: list index out of range
+  [nav tick 20] robot 0 -> LightSwitch: dist=2.65 best=2.65 node=#0
+  [nav tick 40] robot 0 -> LightSwitch: dist=2.11 best=2.11 node=#0
+Robot 0 stalled (dist=2.16); switching to goal node #1 for LightSwitch
+  [nav tick 60] robot 0 -> LightSwitch: dist=2.16 best=2.16 node=#1
+  [nav tick 80] robot 0 -> LightSwitch: dist=2.16 best=2.16 node=#1
+Robot 0 stalled (dist=2.16); switching to goal node #2 for LightSwitch
+  [nav tick 100] robot 0 -> LightSwitch: dist=2.11 best=2.11 node=#2
+Robot 0 stalled (dist=2.19); switching to goal node #3 for LightSwitch
+  [nav tick 120] robot 0 -> LightSwitch: dist=2.18 best=2.18 node=#3
+Robot 0 stalled (dist=2.18); switching to goal node #4 for LightSwitch
+  [nav tick 140] robot 0 -> LightSwitch: dist=1.86 best=1.91 node=#4
+  [nav tick 160] robot 0 -> LightSwitch: dist=1.86 best=1.91 node=#4
+Robot 0 stalled (dist=1.86); switching to goal node #5 for LightSwitch
+  [nav tick 180] robot 0 -> LightSwitch: dist=1.53 best=1.53 node=#5
+  [nav tick 200] robot 0 -> LightSwitch: dist=0.30 best=0.30 node=#5
+Robot 0 arrived at goal for LightSwitch (dist=0.06)
+Reached:  LightSwitch
+Switching Off:  LightSwitch
+Going to  LightSwitch|-01.68|+01.44|+03.61 {'x': -1.68, 'y': 1.44, 'z': 3.61}
+  [nav tick 0] robot 0 -> LightSwitch|-01.68|+01.44|+03.61: dist=0.42 best=0.42 node=#0
+Robot 0 arrived at goal for LightSwitch|-01.68|+01.44|+03.61 (dist=0.04)
+Reached:  LightSwitch|-01.68|+01.44|+03.61
+[{'name': 'cabinet', 'contains': [], 'state': None}, {'name': 'LightSwitch', 'contains': [], 'state': 'OFF'}]
+2 2 0
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

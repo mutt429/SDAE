@@ -1,0 +1,21 @@
+Going to  Mug|+00.79|+00.66|+00.55 {'x': 0.7738498449325562, 'y': 0.7079668045043945, 'z': 0.5487093329429626}
+  [nav tick 0] robot 0 -> Mug: dist=2.61 best=2.61 node=#0
+  [nav tick 20] robot 0 -> Mug: dist=1.74 best=1.74 node=#0
+  [nav tick 40] robot 0 -> Mug: dist=1.31 best=1.31 node=#0
+Robot 0 arrived at goal for Mug (dist=0.07)
+Reached:  Mug
+PIcking:  Mug
+Picking Up  Mug|+00.79|+00.66|+00.55 {'x': 0.7738498449325562, 'y': 0.7079668045043945, 'z': 0.5487093329429626}
+Going to  CoffeeMachine|+00.87|+00.87|-01.26 {'x': 0.8091155290603638, 'y': 1.0742864608764648, 'z': -1.2551820278167725}
+  [nav tick 0] robot 0 -> CoffeeMachine: dist=1.19 best=1.19 node=#0
+  [nav tick 20] robot 0 -> CoffeeMachine: dist=0.79 best=0.79 node=#0
+Robot 0 arrived at goal for CoffeeMachine (dist=0.04)
+Reached:  CoffeeMachine
+[{'name': 'CoffeeMachine', 'contains': ['Mug'], 'state': None}]
+['Mug'] CoffeeMachine CoffeeMachine_ecf5b2e4
+Mug Mug|+00.79|+00.66|+00.55
+Mug Mug|+00.79|+00.66|+00.55
+1 1 1
+SR:1, TC:1, GCR:1.0, Exec:1.0, RU:1
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

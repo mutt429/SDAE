@@ -1,0 +1,176 @@
+Going to Going to   Apple|-03.24|+00.97|+02.94LightSwitch|+00.25|+01.38|+02.09  {'x': 0.23191595077514648, 'y': 1.3814234733581543, 'z': 2.0859999656677246}
+{'x': -3.2419326305389404, 'y': 0.9667198657989502, 'z': 2.951723098754883}
+  [nav tick 0] robot 0 -> LightSwitch: dist=2.51 best=2.51 node=#0  [nav tick 0] robot 0 -> Apple: dist=2.80 best=2.80 node=#0
+
+  [nav tick 20] robot 0 -> Apple: dist=2.80 best=2.80 node=#0
+  [nav tick 20] robot 0 -> LightSwitch: dist=2.51 best=2.51 node=#0
+Robot 0 stalled (dist=2.80); switching to goal node #1 for Apple
+Robot 0 stalled (dist=2.51); switching to goal node #1 for LightSwitch
+  [nav tick 40] robot 0 -> Apple: dist=2.55 best=2.55 node=#1
+  [nav tick 40] robot 0 -> LightSwitch: dist=2.55 best=2.55 node=#1
+Robot 0 stalled (dist=2.55); switching to goal node #2 for Apple
+Robot 0 stalled (dist=2.55); switching to goal node #2 for LightSwitch
+  [nav tick 60] robot 0 -> Apple: dist=2.76 best=2.76 node=#2
+  [nav tick 60] robot 0 -> LightSwitch: dist=2.50 best=2.50 node=#2
+  [nav tick 80] robot 0 -> Apple: dist=2.37 best=2.37 node=#2
+  [nav tick 80] robot 0 -> LightSwitch: dist=2.35 best=2.35 node=#2
+Robot 0 stalled (dist=2.35); switching to goal node #3 for LightSwitch
+  [nav tick 100] robot 0 -> Apple: dist=2.14 best=2.14 node=#2
+  [nav tick 100] robot 0 -> LightSwitch: dist=2.16 best=2.16 node=#3
+  [nav tick 120] robot 0 -> Apple: dist=1.66 best=1.66 node=#2
+  [nav tick 120] robot 0 -> LightSwitch: dist=1.91 best=1.91 node=#3
+  [nav tick 140] robot 0 -> Apple: dist=1.42 best=1.42 node=#2
+  [nav tick 140] robot 0 -> LightSwitch: dist=1.43 best=1.43 node=#3
+  [nav tick 160] robot 0 -> Apple: dist=1.17 best=1.17 node=#2
+  [nav tick 160] robot 0 -> LightSwitch: dist=1.22 best=1.22 node=#3
+  [nav tick 180] robot 0 -> Apple: dist=0.44 best=0.44 node=#2  [nav tick 180] robot 0 -> LightSwitch: dist=0.98 best=0.98 node=#3
+
+  [nav tick 200] robot 0 -> Apple: dist=0.30 best=0.30 node=#2
+  [nav tick 200] robot 0 -> LightSwitch: dist=0.80 best=0.80 node=#3
+Robot 0 stalled (dist=0.25); switching to goal node #3 for Apple
+  [nav tick 220] robot 0 -> LightSwitch: dist=0.60 best=0.60 node=#3
+  [nav tick 220] robot 0 -> Apple: dist=0.40 best=0.40 node=#3
+Robot 0 stalled (dist=0.60); switching to goal node #4 for LightSwitch
+Robot 0 arrived at goal for LightSwitch (dist=0.12)
+Reached:  LightSwitch
+Switching Off:  LightSwitch
+Going to  LightSwitch|+00.25|+01.38|+02.09 {'x': 0.25, 'y': 1.38, 'z': 2.09}
+  [nav tick 0] robot 0 -> LightSwitch|+00.25|+01.38|+02.09: dist=0.37 best=0.37 node=#0
+  [nav tick 240] robot 0 -> Apple: dist=0.40 best=0.40 node=#3
+Robot 0 stalled (dist=0.40); switching to goal node #4 for Apple
+  [nav tick 20] robot 0 -> LightSwitch|+00.25|+01.38|+02.09: dist=0.30 best=0.30 node=#0
+  [nav tick 260] robot 0 -> Apple: dist=0.62 best=0.62 node=#4
+Robot 0 stalled (dist=0.62); switching to goal node #5 for Apple
+Robot 0 stalled (dist=0.34); switching to goal node #1 for LightSwitch|+00.25|+01.38|+02.09
+Robot 0 arrived at goal for LightSwitch|+00.25|+01.38|+02.09 (dist=0.10)
+Reached:  LightSwitch|+00.25|+01.38|+02.09
+  [nav tick 280] robot 0 -> Apple: dist=0.50 best=0.50 node=#5
+Robot 0 stalled (dist=0.52); switching to goal node #6 for Apple
+  [nav tick 300] robot 0 -> Apple: dist=0.50 best=0.50 node=#6
+  [nav tick 320] robot 0 -> Apple: dist=0.44 best=0.44 node=#6
+Robot 0 stalled (dist=0.44); switching to goal node #7 for Apple
+  [nav tick 340] robot 0 -> Apple: dist=0.37 best=0.37 node=#7
+Robot 0 stalled (dist=0.37); switching to goal node #8 for Apple
+  [nav tick 360] robot 0 -> Apple: dist=0.78 best=0.78 node=#8
+  [nav tick 380] robot 0 -> Apple: dist=0.78 best=0.78 node=#8
+  [nav tick 400] robot 0 -> Apple: dist=0.65 best=0.65 node=#8
+Robot 0 stalled (dist=0.65); switching to goal node #9 for Apple
+  [nav tick 420] robot 0 -> Apple: dist=0.59 best=0.59 node=#9
+Robot 0 stalled (dist=0.59); switching to goal node #10 for Apple
+  [nav tick 440] robot 0 -> Apple: dist=0.86 best=0.86 node=#10
+  [nav tick 460] robot 0 -> Apple: dist=0.86 best=0.86 node=#10
+Robot 0 stalled (dist=0.86); switching to goal node #11 for Apple
+  [nav tick 480] robot 0 -> Apple: dist=0.75 best=0.76 node=#11
+Robot 0 stalled (dist=0.75); switching to goal node #12 for Apple
+  [nav tick 500] robot 0 -> Apple: dist=0.28 best=0.28 node=#12
+NAV FAIL: robot 0 cannot reach Apple after 12 goal nodes
+GoToObject(Apple) completed with navigation failures: robot1
+Reached:  Apple
+PIcking:  Apple
+Picking Up  Apple|-03.24|+00.97|+02.94 {'x': -3.2419326305389404, 'y': 0.9667198657989502, 'z': 2.951723098754883}
+Going to  Fridge|-00.44|+00.01|+04.00 {'x': -0.43213582038879395, 'y': 0.947960376739502, 'z': 3.9271628856658936}
+  [nav tick 0] robot 0 -> Fridge: dist=1.80 best=1.80 node=#0
+  [nav tick 20] robot 0 -> Fridge: dist=1.80 best=1.80 node=#0
+Robot 0 stalled (dist=1.80); switching to goal node #1 for Fridge
+  [nav tick 40] robot 0 -> Fridge: dist=2.29 best=2.05 node=#1
+Robot 0 stalled (dist=2.29); switching to goal node #2 for Fridge
+  [nav tick 60] robot 0 -> Fridge: dist=1.79 best=1.79 node=#2
+Robot 0 stalled (dist=1.79); switching to goal node #3 for Fridge
+  [nav tick 80] robot 0 -> Fridge: dist=1.54 best=1.54 node=#3
+  [nav tick 100] robot 0 -> Fridge: dist=1.54 best=1.54 node=#3
+Robot 0 stalled (dist=1.54); switching to goal node #4 for Fridge
+  [nav tick 120] robot 0 -> Fridge: dist=2.03 best=2.03 node=#4
+  [nav tick 140] robot 0 -> Fridge: dist=1.78 best=1.78 node=#4
+Robot 0 stalled (dist=1.78); switching to goal node #5 for Fridge
+  [nav tick 160] robot 0 -> Fridge: dist=2.03 best=2.03 node=#5
+Robot 0 stalled (dist=2.03); switching to goal node #6 for Fridge
+  [nav tick 180] robot 0 -> Fridge: dist=1.53 best=1.53 node=#6
+Robot 0 stalled (dist=1.78); switching to goal node #7 for Fridge
+  [nav tick 220] robot 0 -> Fridge: dist=1.29 best=1.29 node=#7
+Robot 0 stalled (dist=1.29); switching to goal node #8 for Fridge
+  [nav tick 240] robot 0 -> Fridge: dist=1.53 best=1.53 node=#8
+Robot 0 stalled (dist=1.53); switching to goal node #9 for Fridge
+  [nav tick 260] robot 0 -> Fridge: dist=2.05 best=2.05 node=#9
+  [nav tick 280] robot 0 -> Fridge: dist=1.80 best=1.80 node=#9
+Robot 0 stalled (dist=1.80); switching to goal node #10 for Fridge
+  [nav tick 320] robot 0 -> Fridge: dist=2.04 best=2.04 node=#10
+Robot 0 stalled (dist=2.04); switching to goal node #11 for Fridge
+  [nav tick 340] robot 0 -> Fridge: dist=1.55 best=1.55 node=#11
+Robot 0 stalled (dist=1.55); switching to goal node #12 for Fridge
+  [nav tick 360] robot 0 -> Fridge: dist=1.28 best=1.03 node=#12
+NAV FAIL: robot 0 cannot reach Fridge after 12 goal nodes
+GoToObject(Fridge) completed with navigation failures: robot1, robot1
+Reached:  Fridge
+Going to  Fridge|-00.44|+00.01|+04.00 {'x': -0.44, 'y': 0.01, 'z': 4.0}
+  [nav tick 0] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.04 best=2.04 node=#0
+  [nav tick 20] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.04 best=2.04 node=#0
+Robot 0 stalled (dist=2.04); switching to goal node #1 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 40] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.29 best=2.29 node=#1
+Robot 0 stalled (dist=2.29); switching to goal node #2 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 60] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.55 best=1.55 node=#2
+  [nav tick 80] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.55 best=1.55 node=#2
+Robot 0 stalled (dist=1.55); switching to goal node #3 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 100] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.31 best=1.31 node=#3
+Robot 0 stalled (dist=1.31); switching to goal node #4 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 120] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.78 best=1.78 node=#4
+Robot 0 stalled (dist=1.78); switching to goal node #5 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 140] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.28 best=2.03 node=#5
+Robot 0 stalled (dist=2.28); switching to goal node #6 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 160] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.78 best=1.78 node=#6
+  [nav tick 180] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.78 best=1.78 node=#6
+Robot 0 stalled (dist=1.78); switching to goal node #7 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 200] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.29 best=1.29 node=#7
+Robot 0 stalled (dist=1.29); switching to goal node #8 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 220] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.28 best=1.28 node=#8
+  [nav tick 240] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.28 best=1.28 node=#8
+Robot 0 stalled (dist=1.28); switching to goal node #9 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 260] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.80 best=1.80 node=#9
+Robot 0 stalled (dist=1.80); switching to goal node #10 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 280] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.04 best=2.04 node=#10
+Robot 0 stalled (dist=2.04); switching to goal node #11 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 300] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.28 best=1.03 node=#11
+Robot 0 stalled (dist=1.28); switching to goal node #12 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 320] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.80 best=1.80 node=#12
+  [nav tick 340] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.80 best=1.80 node=#12
+NAV FAIL: robot 0 cannot reach Fridge|-00.44|+00.01|+04.00 after 12 goal nodes
+GoToObject(Fridge|-00.44|+00.01|+04.00) completed with navigation failures: robot1, robot1, robot1
+Reached:  Fridge|-00.44|+00.01|+04.00
+Going to  Fridge|-00.44|+00.01|+04.00 {'x': -0.44, 'y': 0.01, 'z': 4.0}
+  [nav tick 0] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.04 best=2.04 node=#0
+  [nav tick 20] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.04 best=2.04 node=#0
+Robot 0 stalled (dist=2.04); switching to goal node #1 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 40] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.05 best=2.05 node=#1
+Robot 0 stalled (dist=2.05); switching to goal node #2 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 60] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.55 best=1.55 node=#2
+Robot 0 stalled (dist=1.55); switching to goal node #3 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 100] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.31 best=1.31 node=#3
+Robot 0 stalled (dist=1.31); switching to goal node #4 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 120] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.03 best=1.78 node=#4
+Robot 0 stalled (dist=2.03); switching to goal node #5 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 140] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.28 best=2.28 node=#5
+Robot 0 stalled (dist=2.28); switching to goal node #6 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 160] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.78 best=1.78 node=#6
+  [nav tick 180] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.78 best=1.78 node=#6
+Robot 0 stalled (dist=1.78); switching to goal node #7 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 200] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.06 best=1.06 node=#7
+Robot 0 stalled (dist=1.06); switching to goal node #8 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 240] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.28 best=1.28 node=#8
+Robot 0 stalled (dist=1.28); switching to goal node #9 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 260] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.80 best=1.80 node=#9
+Robot 0 stalled (dist=1.80); switching to goal node #10 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 280] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=2.29 best=2.04 node=#10
+Robot 0 stalled (dist=2.29); switching to goal node #11 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 300] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.28 best=1.28 node=#11
+  [nav tick 320] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.28 best=1.28 node=#11
+Robot 0 stalled (dist=1.28); switching to goal node #12 for Fridge|-00.44|+00.01|+04.00
+  [nav tick 340] robot 0 -> Fridge|-00.44|+00.01|+04.00: dist=1.80 best=1.80 node=#12
+NAV FAIL: robot 0 cannot reach Fridge|-00.44|+00.01|+04.00 after 12 goal nodes
+GoToObject(Fridge|-00.44|+00.01|+04.00) completed with navigation failures: robot1, robot1, robot1, robot1
+Reached:  Fridge|-00.44|+00.01|+04.00
+[{'name': 'Fridge', 'contains': ['Apple'], 'state': None}, {'name': 'LightSwitch', 'contains': [], 'state': 'OFF'}]
+['Apple'] Fridge Fridge_3a5dc7cc
+Apple Egg|-00.15|+01.01|+03.90
+2 2 1
+SR:0, TC:0, GCR:0.0, Exec:1.0, RU:0
+NAV_FAILURES:4 robot1->Apple; robot1->Fridge; robot1->Fridge|-00.44|+00.01|+04.00; robot1->Fridge|-00.44|+00.01|+04.00
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

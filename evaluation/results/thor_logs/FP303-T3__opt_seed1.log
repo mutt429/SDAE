@@ -1,0 +1,35 @@
+Going to Going to   Book|+00.34|+00.72|-02.65CellPhone|+00.59|+00.72|-02.67  {'x': 0.585846483707428, 'y': 0.7282057404518127, 'z': -2.666968584060669}
+{'x': 0.33750826120376587, 'y': 0.7401875853538513, 'z': -2.6503989696502686}
+  [nav tick 0] robot 0 -> CellPhone: dist=0.35 best=0.35 node=#0
+  [nav tick 0] robot 0 -> Book: dist=1.00 best=1.00 node=#0
+Robot 0 arrived at goal for CellPhone (dist=0.11)
+Reached:  CellPhone
+Switching On:  CellPhone
+Going to  CellPhone|+00.59|+00.72|-02.67 {'x': 0.59, 'y': 0.72, 'z': -2.67}
+Robot 0 arrived at goal for CellPhone|+00.59|+00.72|-02.67 (dist=0.11)
+Reached:  CellPhone|+00.59|+00.72|-02.67
+  [nav tick 20] robot 0 -> Book: dist=0.25 best=0.25 node=#0
+Robot 0 arrived at goal for Book (dist=0.09)
+Reached:  Book
+PIcking:  Book
+Picking Up  Book|+00.34|+00.72|-02.65 {'x': 0.33750826120376587, 'y': 0.7401875853538513, 'z': -2.6503989696502686}
+Going to  Box|+02.00|+00.28|-01.04 {'x': 2.1026415824890137, 'y': 0.237269788980484, 'z': -1.003549337387085}
+  [nav tick 0] robot 0 -> Box: dist=1.66 best=1.66 node=#0
+  [nav tick 20] robot 0 -> Box: dist=1.66 best=1.66 node=#0
+Robot 0 stalled (dist=1.66); switching to goal node #1 for Box
+  [nav tick 40] robot 0 -> Box: dist=1.52 best=1.52 node=#1
+Robot 0 stalled (dist=1.52); switching to goal node #2 for Box
+  [nav tick 60] robot 0 -> Box: dist=1.95 best=1.95 node=#2
+  [nav tick 80] robot 0 -> Box: dist=0.96 best=0.96 node=#2
+  [nav tick 100] robot 0 -> Box: dist=0.37 best=0.37 node=#2
+Robot 0 stalled (dist=0.48); switching to goal node #3 for Box
+Robot 0 arrived at goal for Box (dist=0.19)
+Reached:  Box
+[{'name': 'Box', 'contains': ['Book'], 'state': None}, {'name': 'CellPhone ', 'contains': [], 'state': 'ON'}]
+['Book'] Box Box_8056c4ad
+Book Book|+00.34|+00.72|-02.65
+Book Book|+00.34|+00.72|-02.65
+1 1 0
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:0
+NAV_FAILURES:0
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

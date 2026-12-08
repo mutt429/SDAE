@@ -1,0 +1,52 @@
+{
+  "seed": 0,
+  "res": 300,
+  "results": [
+    {
+      "task": "FP303-T4",
+      "seed": 0,
+      "exit_code": 0,
+      "error": null,
+      "duration_s": 317.1,
+      "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP303-T4_seed0.log",
+      "SR": 0,
+      "TC": 0,
+      "GCR": 0.5,
+      "Exec": 1.0,
+      "RU": 0.0,
+      "nav_failures": 0,
+      "nav_failure_detail": "",
+      "no_trans_gt": 2,
+      "max_trans": 2,
+      "no_trans": 1,
+      "nav_stall_switches": 1,
+      "action_errors": 0,
+      "n_arrived": 4,
+      "n_nav_fail": 0,
+      "status": "ok"
+    },
+    {
+      "task": "FP15-T4",
+      "seed": 0,
+      "exit_code": 0,
+      "error": null,
+      "duration_s": 2613.4,
+      "log": "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_logs/FP15-T4_seed0.log",
+      "SR": 0,
+      "TC": 0,
+      "GCR": 0.0,
+      "Exec": 1.0,
+      "RU": -2.0,
+      "nav_failures": 8,
+      "nav_failure_detail": "robot1->CounterTop; robot1->Pan; robot1->StoveBurner; robot1->StoveKnob|-03.60|+01.11|+02.02; robot1->Potato; robot1->Fridge; robot1->Fridge|-00.44|+00.01|+04.00; robot1->Fridge|-00.44|+00.01|+04.00",
+      "no_trans_gt": 1,
+      "max_trans": 2,
+      "no_trans": 4,
+      "nav_stall_switches": 122,
+      "action_errors": 0,
+      "n_arrived": 7,
+      "n_nav_fail": 8,
+      "status": "ok"
+    }
+  ]
+}

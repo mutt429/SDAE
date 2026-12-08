@@ -1,0 +1,86 @@
+Going to Going to   Faucet|-00.43|+00.00|+00.76ToiletPaper|-02.93|+01.20|+01.46  {'x': -2.927177667617798, 'y': 1.2567285299301147, 'z': 1.4589654207229614}
+{'x': -0.4437064826488495, 'y': 0.4478023052215576, 'z': 0.8464309573173523}
+  [nav tick 0] robot 0 -> ToiletPaper: dist=1.52 best=1.52 node=#0
+  [nav tick 0] robot 0 -> Faucet: dist=1.41 best=1.41 node=#0
+  [nav tick 20] robot 0 -> ToiletPaper: dist=1.52 best=1.52 node=#0  [nav tick 20] robot 0 -> Faucet: dist=1.41 best=1.41 node=#0
+
+Robot 0 stalled (dist=1.52); switching to goal node #1 for ToiletPaperRobot 0 stalled (dist=1.41); switching to goal node #1 for Faucet
+
+  [nav tick 40] robot 0 -> ToiletPaper: dist=1.77 best=1.77 node=#1
+  [nav tick 40] robot 0 -> Faucet: dist=1.60 best=1.60 node=#1
+Robot 0 stalled (dist=1.77); switching to goal node #2 for ToiletPaperRobot 0 stalled (dist=1.60); switching to goal node #2 for Faucet
+
+  [nav tick 60] robot 0 -> Faucet: dist=1.00 best=1.00 node=#2
+  [nav tick 60] robot 0 -> ToiletPaper: dist=1.27 best=1.27 node=#2
+Robot 0 stalled (dist=1.27); switching to goal node #3 for ToiletPaper
+Robot 0 arrived at goal for Faucet (dist=0.07)
+  [nav tick 80] robot 0 -> ToiletPaper: dist=1.03 best=1.03 node=#3
+Reached:  Faucet
+Switching On:  Faucet
+Going to  Faucet|-00.43|+00.00|+00.76 {'x': -0.43, 'y': 0.0, 'z': 0.76}
+Robot 0 arrived at goal for Faucet|-00.43|+00.00|+00.76 (dist=0.20)
+Reached:  Faucet|-00.43|+00.00|+00.76
+  [nav tick 100] robot 0 -> ToiletPaper: dist=1.03 best=1.03 node=#3
+Robot 0 stalled (dist=1.03); switching to goal node #4 for ToiletPaper
+  [nav tick 120] robot 0 -> ToiletPaper: dist=1.50 best=1.50 node=#4
+Robot 0 stalled (dist=1.50); switching to goal node #5 for ToiletPaper
+  [nav tick 140] robot 0 -> ToiletPaper: dist=1.75 best=1.75 node=#5
+Robot 0 stalled (dist=1.75); switching to goal node #6 for ToiletPaper
+  [nav tick 160] robot 0 -> ToiletPaper: dist=1.25 best=1.25 node=#6
+  [nav tick 180] robot 0 -> ToiletPaper: dist=1.25 best=1.25 node=#6
+Robot 0 stalled (dist=1.25); switching to goal node #7 for ToiletPaper
+  [nav tick 200] robot 0 -> ToiletPaper: dist=0.79 best=0.79 node=#7
+Robot 0 stalled (dist=0.79); switching to goal node #8 for ToiletPaper
+  [nav tick 220] robot 0 -> ToiletPaper: dist=2.00 best=2.00 node=#8
+Robot 0 stalled (dist=2.00); switching to goal node #9 for ToiletPaper
+  [nav tick 240] robot 0 -> ToiletPaper: dist=1.00 best=1.00 node=#9
+Robot 0 stalled (dist=1.00); switching to goal node #10 for ToiletPaper
+  [nav tick 260] robot 0 -> ToiletPaper: dist=2.25 best=2.25 node=#10
+  [nav tick 280] robot 0 -> ToiletPaper: dist=2.25 best=2.25 node=#10
+Robot 0 stalled (dist=2.25); switching to goal node #11 for ToiletPaper
+  [nav tick 300] robot 0 -> ToiletPaper: dist=0.56 best=0.56 node=#11
+Robot 0 stalled (dist=0.56); switching to goal node #12 for ToiletPaper
+  [nav tick 320] robot 0 -> ToiletPaper: dist=0.75 best=0.75 node=#12
+NAV FAIL: robot 0 cannot reach ToiletPaper after 12 goal nodes
+GoToObject(ToiletPaper) completed with navigation failures: robot3
+Reached:  ToiletPaper
+PIcking:  ToiletPaper
+Picking Up  ToiletPaper|-02.93|+01.20|+01.46 {'x': -2.927177667617798, 'y': 1.2567285299301147, 'z': 1.4589654207229614}
+Going to  GarbageCan|-00.40|-00.03|+00.24 {'x': -0.4102923274040222, 'y': 0.29078996181488037, 'z': 0.24096132814884186}
+  [nav tick 0] robot 0 -> GarbageCan: dist=2.85 best=2.85 node=#0
+  [nav tick 20] robot 0 -> GarbageCan: dist=2.85 best=2.85 node=#0
+Robot 0 stalled (dist=2.85); switching to goal node #1 for GarbageCan
+  [nav tick 40] robot 0 -> GarbageCan: dist=2.61 best=2.61 node=#1
+Robot 0 stalled (dist=2.61); switching to goal node #2 for GarbageCan
+  [nav tick 60] robot 0 -> GarbageCan: dist=2.37 best=2.37 node=#2
+Robot 0 stalled (dist=2.37); switching to goal node #3 for GarbageCan
+  [nav tick 80] robot 0 -> GarbageCan: dist=2.80 best=2.80 node=#3
+  [nav tick 100] robot 0 -> GarbageCan: dist=2.80 best=2.80 node=#3
+Robot 0 stalled (dist=2.80); switching to goal node #4 for GarbageCan
+  [nav tick 120] robot 0 -> GarbageCan: dist=2.55 best=2.55 node=#4
+Robot 0 stalled (dist=2.55); switching to goal node #5 for GarbageCan
+  [nav tick 140] robot 0 -> GarbageCan: dist=2.30 best=2.30 node=#5
+Robot 0 stalled (dist=2.30); switching to goal node #6 for GarbageCan
+  [nav tick 160] robot 0 -> GarbageCan: dist=2.76 best=2.76 node=#6
+  [nav tick 180] robot 0 -> GarbageCan: dist=2.76 best=2.76 node=#6
+Robot 0 stalled (dist=2.76); switching to goal node #7 for GarbageCan
+  [nav tick 200] robot 0 -> GarbageCan: dist=2.51 best=2.51 node=#7
+Robot 0 stalled (dist=2.51); switching to goal node #8 for GarbageCan
+  [nav tick 220] robot 0 -> GarbageCan: dist=2.06 best=2.06 node=#8
+Robot 0 stalled (dist=2.06); switching to goal node #9 for GarbageCan
+  [nav tick 240] robot 0 -> GarbageCan: dist=2.26 best=2.26 node=#9
+Robot 0 stalled (dist=2.26); switching to goal node #10 for GarbageCan
+  [nav tick 260] robot 0 -> GarbageCan: dist=1.82 best=1.82 node=#10
+  [nav tick 280] robot 0 -> GarbageCan: dist=1.82 best=1.82 node=#10
+Robot 0 stalled (dist=1.82); switching to goal node #11 for GarbageCan
+  [nav tick 300] robot 0 -> GarbageCan: dist=2.02 best=2.02 node=#11
+Robot 0 stalled (dist=2.02); switching to goal node #12 for GarbageCan
+  [nav tick 320] robot 0 -> GarbageCan: dist=2.75 best=2.75 node=#12
+NAV FAIL: robot 0 cannot reach GarbageCan after 12 goal nodes
+GoToObject(GarbageCan) completed with navigation failures: robot3, robot3
+Reached:  GarbageCan
+[{'name': 'Faucet', 'contains': [], 'state': 'ON'}, {'name': 'GarbageCan ', 'contains': ['ToiletPaper'], 'state': None}]
+1 1 1
+SR:0, TC:0, GCR:0.5, Exec:1.0, RU:1
+NAV_FAILURES:2 robot3->ToiletPaper; robot3->GarbageCan
+video generation skipped: [Errno 2] No such file or directory: 'ffmpeg'

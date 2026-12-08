@@ -1,0 +1,125 @@
+Going to  Vase|-02.61|+00.58|-02.94 {'x': -2.6082146167755127, 'y': 0.6142457723617554, 'z': -2.940580368041992}
+  [nav tick 0] robot 0 -> Vase: dist=2.25 best=2.25 node=#0
+  [nav tick 0] robot 1 -> Vase: dist=0.90 best=0.90 node=#0
+  [nav tick 20] robot 0 -> Vase: dist=2.25 best=2.25 node=#0
+  [nav tick 20] robot 1 -> Vase: dist=0.90 best=0.90 node=#0
+Robot 0 stalled (dist=2.25); switching to goal node #1 for Vase
+Robot 1 stalled (dist=0.90); switching to goal node #1 for Vase
+  [nav tick 40] robot 0 -> Vase: dist=2.26 best=2.26 node=#1
+  [nav tick 40] robot 1 -> Vase: dist=0.81 best=0.81 node=#1
+Robot 0 stalled (dist=2.26); switching to goal node #2 for Vase
+  [nav tick 60] robot 0 -> Vase: dist=1.78 best=1.78 node=#2
+  [nav tick 60] robot 1 -> Vase: dist=0.48 best=0.48 node=#1
+Robot 1 stalled (dist=0.48); switching to goal node #2 for Vase
+  [nav tick 80] robot 0 -> Vase: dist=1.61 best=1.61 node=#2
+  [nav tick 80] robot 1 -> Vase: dist=1.20 best=1.20 node=#2
+  [nav tick 100] robot 0 -> Vase: dist=1.40 best=1.40 node=#2
+  [nav tick 100] robot 1 -> Vase: dist=0.95 best=0.95 node=#2
+Robot 1 stalled (dist=0.95); switching to goal node #3 for Vase
+  [nav tick 120] robot 0 -> Vase: dist=1.15 best=1.15 node=#2
+  [nav tick 120] robot 1 -> Vase: dist=0.61 best=0.61 node=#3
+Robot 1 stalled (dist=0.61); switching to goal node #4 for Vase
+  [nav tick 140] robot 0 -> Vase: dist=0.41 best=0.41 node=#2
+  [nav tick 140] robot 1 -> Vase: dist=0.42 best=0.42 node=#4
+Robot 0 arrived at goal for Vase (dist=0.19)
+  [nav tick 160] robot 1 -> Vase: dist=0.28 best=0.28 node=#4
+  [nav tick 180] robot 1 -> Vase: dist=0.28 best=0.28 node=#4
+Robot 1 stalled (dist=0.28); switching to goal node #5 for Vase
+  [nav tick 200] robot 1 -> Vase: dist=1.03 best=1.03 node=#5
+Robot 1 stalled (dist=1.03); switching to goal node #6 for Vase
+  [nav tick 220] robot 1 -> Vase: dist=0.29 best=0.29 node=#6
+Robot 1 stalled (dist=0.29); switching to goal node #7 for Vase
+  [nav tick 240] robot 1 -> Vase: dist=1.34 best=1.34 node=#7
+  [nav tick 260] robot 1 -> Vase: dist=1.34 best=1.34 node=#7
+Robot 1 stalled (dist=1.34); switching to goal node #8 for Vase
+  [nav tick 280] robot 1 -> Vase: dist=1.58 best=1.44 node=#8
+Robot 1 stalled (dist=1.58); switching to goal node #9 for Vase
+  [nav tick 300] robot 1 -> Vase: dist=1.08 best=1.08 node=#9
+Robot 1 stalled (dist=1.21); switching to goal node #10 for Vase
+  [nav tick 320] robot 1 -> Vase: dist=0.27 best=0.27 node=#10
+Robot 1 stalled (dist=0.27); switching to goal node #11 for Vase
+  [nav tick 340] robot 1 -> Vase: dist=0.74 best=0.74 node=#11
+  [nav tick 360] robot 1 -> Vase: dist=0.74 best=0.74 node=#11
+Robot 1 stalled (dist=0.74); switching to goal node #12 for Vase
+  [nav tick 380] robot 1 -> Vase: dist=0.40 best=0.40 node=#12
+NAV FAIL: robot 1 cannot reach Vase after 12 goal nodes
+GoToObject(Vase) completed with navigation failures: robot2
+Reached:  Vase
+PIcking:  Vase
+Picking Up  Vase|-02.61|+00.58|-02.94 {'x': -2.6082146167755127, 'y': 0.6142457723617554, 'z': -2.940580368041992}
+PIcking:  Vase
+Picking Up  Vase|-02.61|+00.58|-02.94 {'x': -2.6082146167755127, 'y': 0.6142457723617554, 'z': -2.940580368041992}
+Going to  Sofa|-04.36|+00.01|-02.09 {'x': -4.358823299407959, 'y': 0.4098852276802063, 'z': -2.089601993560791}
+  [nav tick 0] robot 0 -> Sofa: dist=1.73 best=1.73 node=#0
+  [nav tick 0] robot 1 -> Sofa: dist=0.84 best=0.84 node=#0
+  [nav tick 20] robot 0 -> Sofa: dist=1.66 best=1.66 node=#0
+  [nav tick 20] robot 1 -> Sofa: dist=0.84 best=0.84 node=#0
+Robot 1 stalled (dist=0.84); switching to goal node #1 for Sofa
+Robot 0 stalled (dist=1.71); switching to goal node #1 for Sofa
+  [nav tick 40] robot 0 -> Sofa: dist=1.46 best=1.47 node=#1
+  [nav tick 40] robot 1 -> Sofa: dist=2.54 best=2.54 node=#1
+Robot 1 stalled (dist=2.54); switching to goal node #2 for Sofa
+Robot 0 stalled (dist=1.46); switching to goal node #2 for Sofa
+  [nav tick 60] robot 0 -> Sofa: dist=2.56 best=2.56 node=#2
+  [nav tick 60] robot 1 -> Sofa: dist=2.09 best=2.09 node=#2
+  [nav tick 80] robot 0 -> Sofa: dist=2.56 best=2.56 node=#2
+  [nav tick 80] robot 1 -> Sofa: dist=2.09 best=2.09 node=#2
+Robot 0 stalled (dist=2.56); switching to goal node #3 for Sofa
+Robot 1 stalled (dist=2.09); switching to goal node #3 for Sofa
+  [nav tick 100] robot 0 -> Sofa: dist=2.40 best=2.40 node=#3
+  [nav tick 100] robot 1 -> Sofa: dist=1.57 best=1.57 node=#3
+Robot 0 stalled (dist=2.40); switching to goal node #4 for Sofa
+Robot 1 stalled (dist=1.57); switching to goal node #4 for Sofa
+  [nav tick 120] robot 0 -> Sofa: dist=1.96 best=1.96 node=#4
+  [nav tick 120] robot 1 -> Sofa: dist=2.54 best=2.54 node=#4
+Robot 0 stalled (dist=1.96); switching to goal node #5 for Sofa
+Robot 1 stalled (dist=2.54); switching to goal node #5 for Sofa
+  [nav tick 140] robot 0 -> Sofa: dist=1.00 best=1.00 node=#5
+  [nav tick 140] robot 1 -> Sofa: dist=0.40 best=0.40 node=#5
+Robot 0 stalled (dist=1.00); switching to goal node #6 for Sofa
+  [nav tick 160] robot 1 -> Sofa: dist=0.40 best=0.40 node=#5
+Robot 1 stalled (dist=0.40); switching to goal node #6 for Sofa
+  [nav tick 180] robot 0 -> Sofa: dist=2.63 best=2.63 node=#6
+  [nav tick 180] robot 1 -> Sofa: dist=1.80 best=1.80 node=#6
+Robot 0 stalled (dist=2.63); switching to goal node #7 for Sofa
+Robot 1 stalled (dist=1.80); switching to goal node #7 for Sofa
+  [nav tick 200] robot 0 -> Sofa: dist=2.22 best=2.22 node=#7
+  [nav tick 200] robot 1 -> Sofa: dist=1.12 best=1.12 node=#7
+Robot 0 stalled (dist=2.29); switching to goal node #8 for Sofa
+Robot 1 stalled (dist=1.36); switching to goal node #8 for Sofa
+  [nav tick 220] robot 0 -> Sofa: dist=1.82 best=1.82 node=#8
+  [nav tick 220] robot 1 -> Sofa: dist=1.12 best=1.12 node=#8
+Robot 0 stalled (dist=1.82); switching to goal node #9 for Sofa
+  [nav tick 240] robot 0 -> Sofa: dist=2.80 best=2.80 node=#9
+  [nav tick 240] robot 1 -> Sofa: dist=1.12 best=1.12 node=#8
+Robot 1 stalled (dist=1.12); switching to goal node #9 for Sofa
+  [nav tick 260] robot 0 -> Sofa: dist=2.58 best=2.58 node=#9
+  [nav tick 260] robot 1 -> Sofa: dist=2.68 best=2.43 node=#9
+Robot 0 stalled (dist=2.58); switching to goal node #10 for Sofa
+Robot 1 stalled (dist=2.68); switching to goal node #10 for Sofa
+  [nav tick 280] robot 0 -> Sofa: dist=0.26 best=0.26 node=#10
+  [nav tick 280] robot 1 -> Sofa: dist=2.55 best=2.55 node=#10
+Robot 0 stalled (dist=0.26); switching to goal node #11 for Sofa
+Robot 1 stalled (dist=2.61); switching to goal node #11 for Sofa
+  [nav tick 300] robot 0 -> Sofa: dist=1.84 best=1.84 node=#11
+  [nav tick 300] robot 1 -> Sofa: dist=1.53 best=1.53 node=#11
+  [nav tick 320] robot 0 -> Sofa: dist=1.84 best=1.84 node=#11
+  [nav tick 320] robot 1 -> Sofa: dist=1.53 best=1.53 node=#11
+Robot 0 stalled (dist=1.84); switching to goal node #12 for Sofa
+Robot 1 stalled (dist=1.53); switching to goal node #12 for Sofa
+  [nav tick 340] robot 0 -> Sofa: dist=1.02 best=1.02 node=#12
+  [nav tick 340] robot 1 -> Sofa: dist=0.79 best=0.79 node=#12
+NAV FAIL: robot 1 cannot reach Sofa after 12 goal nodes
+  [nav tick 360] robot 0 -> Sofa: dist=0.88 best=0.88 node=#12
+NAV FAIL: robot 0 cannot reach Sofa after 12 goal nodes
+GoToObject(Sofa) completed with navigation failures: robot2, robot2, robot1
+Reached:  Sofa
+Traceback (most recent call last):
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP209-T5/executable_plan.py", line 734, in <module>
+    put_vase_on_sofa([robots[0], robots[1]])
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP209-T5/executable_plan.py", line 731, in put_vase_on_sofa
+    PutObject(robot_list, 'Vase', 'Sofa')
+  File "/mnt/c/Users/29958/Desktop/SMART-LLM-master-pro/evaluation/results/thor_shapley/FP209-T5/executable_plan.py", line 486, in PutObject
+    robot_name = robot['name']
+                 ~~~~~^^^^^^^^
+TypeError: list indices must be integers or slices, not str
